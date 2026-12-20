@@ -1,6 +1,6 @@
 # R²D Formal Foundations
 
-**Version 0.1.0** · Josh E. Baker · Lean 4.19.0
+**[Version 0.1.0](https://github.com/r2dscience/r2d-lean/releases/tag/v0.1.0)** · Josh E. Baker · Lean 4.19.0 · [DOI 10.5281/zenodo.25457718](https://doi.org/10.5281/zenodo.25457718)
 
 An enclosing identity can persist through replacement even when its occupied expression changes. This collection formalizes the distinction in Lean. It studies which additional comparisons determine occurrence, occupancy, efficiency, recurrence and background growth in finite models of recursively realized distinguishability (R²D).
 
@@ -49,7 +49,7 @@ See [reproduction and audit details](VERIFYING.md), the [local verification reco
 
 ## Citation and provenance
 
-Baker, Josh E. *R²D Formal Foundations*. Version 0.1.0. Computer software. [Citation metadata](CITATION.cff).
+Baker, Josh E. *R²D Formal Foundations*. Version 0.1.0. Computer software. Zenodo, 2026. [10.5281/zenodo.25457718](https://doi.org/10.5281/zenodo.25457718) · [Citation metadata](CITATION.cff).
 
 Josh E. Baker is the author of the software. Josh E. Baker and Julie A. Ellsworth are the authors of the [R²D canon](https://r2dscience.github.io/r2d-canon-publication/). The [source record](Sources.md) fixes the canon revision used for this comparison. Part I governs the primitive definitions. The formalizations are a separate research companion.
 

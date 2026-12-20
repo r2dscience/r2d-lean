@@ -3,9 +3,12 @@ message: "Please cite this version of the software when using its formalizations
 type: software
 title: "R²D Formal Foundations"
 version: "0.1.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25457718"
 authors:
   - family-names: Baker
     given-names: "Josh E."
+    orcid: "https://orcid.org/0000-0002-2101-5215"
 repository-code: "https://github.com/r2dscience/r2d-lean"
 abstract: >-
   Lean 4 formalizations of foundational counting and recursive replacement
