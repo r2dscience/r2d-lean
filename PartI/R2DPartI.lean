@@ -1,0 +1,86 @@
+import R2DPartI.ResolvedRecords
+import R2DPartI.MatchedExtensions
+import R2DPartI.LegConsistency
+import R2DPartI.OpposedExchange
+import R2DPartI.RecurrenceClosure
+import R2DPartI.BackgroundRoutes
+import R2DPartI.TerminalPath
+import R2DPartI.OrientationSource
+import R2DPartI.JointRealization
+import R2DPartI.CountControls
+import R2DPartI.StructuralExample
+import R2DPartI.FivePlaces
+import R2DPartI.MajorityDepth
+import R2DPartI.CountedChanges
+import R2DPartI.SimultaneousChoices
+import R2DPartI.PositionWeights
+import R2DPartI.ExchangeTest
+import R2DPartI.ProfileLaw
+import R2DPartI.EnclosingCover
+import R2DPartI.PreservedExpression
+import R2DPartI.CoverExample
+import R2DPartI.AcrossPassages
+import R2DPartI.NetMarks
+import R2DPartI.NetReduction
+import R2DPartI.CarriedIdentity
+import R2DPartI.OtherPassage
+import R2DPartI.SharedEnclosure
+import R2DPartI.PartialPassages
+import R2DPartI.BlockOccupancy
+import R2DPartI.WholeCounts
+import R2DPartI.OccurrenceCuts
+import R2DPartI.StableReading
+import R2DPartI.ContinuationCounts
+import R2DPartI.Alternating
+import R2DPartI.OneComparison
+import R2DPartI.CountRules
+import R2DPartI.RuleConsequences
+import R2DPartI.JointReading
+import R2DPartI.TwoReadings
+import R2DPartI.SlotChoice
+import R2DPartI.PairedChoice
+import R2DPartI.ComparisonGraph
+import R2DPartI.BackgroundChoice
+import R2DPartI.OrientationTest
+import R2DPartI.Occupied
+import R2DPartI.RealizedSymmetry
+import R2DPartI.ExtensionTests
+import R2DPartI.RankTest
+import R2DPartI.Minimum
+import R2DPartI.BinaryLegs
+import R2DPartI.RecurrenceMeasure
+import R2DPartI.RecurrenceTests
+import R2DPartI.Background
+import R2DPartI.TerminalOrientation
+import R2DPartI.Hierarchy
+import R2DPartI.WorkedCycle
+import R2DPartI.FiniteCuts
+import R2DPartI.ReturnCriterion
+import R2DPartI.Convergence
+import R2DPartI.Inherited
+import R2DPartI.Survival
+import R2DPartI.CarryExample
+import R2DPartI.Divisions
+import R2DPartI.CutBalance
+import R2DPartI.Adjacent
+import R2DPartI.ReplacementBalance
+import R2DPartI.RealizationExamples
+import R2DPartI.Returns
+import R2DPartI.Limits
+import R2DPartI.Boundary
+import R2DPartI.Identity
+import R2DPartI.Composition
+import R2DPartI.Compatibility
+import R2DPartI.Readings
+import R2DPartI.Carry
+import R2DPartI.Coins
+import R2DPartI.CoinBoundary
+import R2DPartI.Realization
+import R2DPartI.Support
+
+/-!
+# R²D Part I • Foundational counting architecture
+
+This root imports the checked modules. See README.md for the assumptions,
+the correspondence with Appendix A, and the worked example from Appendix B.
+-/

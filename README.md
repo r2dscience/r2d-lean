@@ -1,2 +1,58 @@
-# r2d-lean
-Lean 4 proofs and finite models for R²D Part I, recursive replacement and selected addenda.
+# R²D Formal Foundations
+
+**Version 0.1.0** · Josh E. Baker · Lean 4.19.0
+
+An enclosing identity can persist through replacement even when its occupied expression changes. This collection formalizes the distinction in Lean. It studies which additional comparisons determine occurrence, occupancy, efficiency, recurrence and background growth in finite models of recursively realized distinguishability (R²D).
+
+**[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
+
+## A starting example
+
+Five places are occupied by members of two classes. Both classes must appear and A must be in the majority. The enclosing identity permits two profiles.
+
+| Occupied A | Occupied B | Compatible assignments | Allowed changes of one place |
+|---:|---:|---:|---:|
+| 4 | 1 | 5 | 4 |
+| 3 | 2 | 10 | 2 |
+
+If any compatible assignment can replace any other, each assignment has fourteen alternatives. That comparison leaves the occupied profile undetermined. If the enclosure permits changes of one place at a time, the number of possible changes distinguishes the profiles. Individual places remain interchangeable within each profile.
+
+[Read the example](PartI/OccupiedExpression.md) · [Inspect the proof](PartI/R2DPartI/FivePlaces.lean)
+
+## Scope
+
+The [six-postulate study](PartI/SixPostulates.md) gives conditions sufficient for P1–P5, converses in specified models and counterexamples when assumptions are weakened. One construction combines the five equations with a two-level hierarchy and a supplied terminal order. The proof explains how an orientation propagates under specified links. Its physical origin in P6 remains a premise.
+
+| Lean project | Named theorems | Examples | Entry point |
+|---|---:|---:|---|
+| [Part I and selected addenda](PartI/README.md) | 878 | 88 | [Proof map](PartI/SixPostulates.md) |
+| [Addendum 181](Addendum181/README.md) | 28 | 10 | [The two-switch experiment](Addendum181/R2D181.lean) |
+| **Total** | **906** | **98** | [All declarations](Index.md) |
+
+The totals include supporting lemmas. Five additional Python checks enumerate finite cases separately. The [coverage notes](Coverage.md) distinguish formal results, model assumptions and open work. Parts II–IV have no dedicated formalization here.
+
+## Verify locally
+
+Install [Lean via Elan](https://lean-lang.org/install/), Git and Python 3.9 or newer. From this directory run the following command.
+
+```sh
+python3 verify.py --get-cache
+```
+
+The first run requires network access to fetch the pinned toolchain, packages and precompiled Mathlib dependencies. Use `python3 verify.py` for a configured checkout. On Windows, the Python launcher can be invoked with `py -3`. The script builds both Lean projects, checks the examples, compares both dependency audits with their saved reports and runs five finite enumerations. A successful run ends with the following line.
+
+```text
+PASS. 906 named theorems, 98 Lean examples and five separate Python checks.
+```
+
+See [reproduction and audit details](VERIFYING.md), the [local verification record](Verification.txt) and the [release notes](RELEASE.md).
+
+## Citation and provenance
+
+Baker, Josh E. *R²D Formal Foundations*. Version 0.1.0. Computer software. [Citation metadata](CITATION.cff).
+
+Josh E. Baker is the author of the software. Josh E. Baker and Julie A. Ellsworth are the authors of the [R²D canon](https://r2dscience.github.io/r2d-canon-publication/). The [source record](Sources.md) fixes the canon revision used for this comparison. Part I governs the primitive definitions. The formalizations are a separate research companion.
+
+AI assisted with formalization, documentation and testing. The Lean checks establish the stated implications under their hypotheses. Whether the models describe a physical system is a separate scientific question.
+
+Copyright © 2026 Josh E. Baker. All rights reserved for the software, reports and documentation. See the [rights notice](LICENSE).

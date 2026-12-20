@@ -1,0 +1,29 @@
+R²D Formal Foundations v0.1.0
+20 December 2026
+
+Clean local checkout of both Lean projects, tests and release verifier.
+Lean 4.19.0 (6caaee842e94), Mathlib v4.19.0, Python 3.12.16.
+Local Lake override for the pinned dependency sources and cached Mathlib.
+ProofWidgets assets installed locally with automatic release fetching disabled.
+Warnings treated as errors. Both logical dependency audits passed.
+All 85 Lean files match R2D-Six-Postulates.zip byte for byte.
+The five Python checks are separate from Lean kernel verification.
+The standard online bootstrap and GitHub-hosted workflow were not run end to end.
+Citation metadata validated against the CFF 1.2.0 schema. Workflow lint passed.
+
+Addendum181 passed. 28 named theorems and 10 examples. Audit matches.
+PartI passed. 878 named theorems and 88 examples. Audit matches.
+Passages 4320   Misses per nonzero pattern 288
+Named first returns 4320   Length patterns 71
+Named passages 4320   Minimum blocks 5  Divisions per passage 16
+  Passages 720   Equal-length divisions 1   Words per net mark, sorted (5, 5, 5, 5, 5)   Labelings up to renaming 1
+  Passages 3600   Equal-length divisions 0   Words per net mark, sorted (4, 5, 5, 5, 5)   Labelings up to renaming 4
+One labeling across all passages. Words 3805   Per mark 761  Anchors and forced rounds [5, 2240, 1560]
+Named passages 4320   Primary counts 1 each  Flipped counts 3 each
+Site profiles per passage {11: 3600, 16: 720}   Rank 15  Nullity 0  Minimum nonnegative rows 3
+Count tables 64   Distinct outcomes 64
+Forward-closed selections 1079   P3 and P5 3   P5 alone 164   Neither 912
+Pair graphs 1099   Forcing equal totals 582
+Joint parameter tuples 4096
+Six-postulate finite cross-checks passed.
+PASS. 906 named theorems, 98 Lean examples and five separate Python checks.

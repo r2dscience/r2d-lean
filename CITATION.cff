@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this version of the software when using its formalizations or verification results."
+type: software
+title: "R²D Formal Foundations"
+version: "0.1.0"
+authors:
+  - family-names: Baker
+    given-names: "Josh E."
+repository-code: "https://github.com/r2dscience/r2d-lean"
+abstract: >-
+  Lean 4 formalizations of foundational counting and recursive replacement
+  in R²D Part I and selected addenda. Finite constructions and counterexamples
+  establish conditions for five quantitative realization laws and distinguish
+  terminal openness and propagation of orientation from its physical origin.
+  A separate project formalizes the deterministic prediction examples in
+  Addendum 181. The distribution includes tests, proof dependency audits
+  and five independent Python enumerations.
+keywords:
+  - "R²D"
+  - "recursive replacement"
+  - "formal verification"
+  - "Lean 4"
+  - "finite counting"
+  - "multiplicity"

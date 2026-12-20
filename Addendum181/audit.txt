@@ -1,0 +1,36 @@
+R2D.stable_iff_update {X Y A O : Type} (s : R2D.System X A O) (p : X → Y) :
+  R2D.Stable s p ↔ ∃ u, ∀ (x : X) (a : A), u (p x) a = p (s.step x a)
+R2D.can_merge_iff {X A O : Type} (s : R2D.System X A O) (x y : X) :
+  (∃ Z t e, R2D.Exact s t e ∧ e x = e y) ↔ R2D.Same s x y
+R2D.Stairs.least_presentations :
+  R2D.Stairs.Least R2D.Stairs.reversals R2D.Stairs.lightOnly R2D.Stairs.light ∧
+    R2D.Stairs.Least R2D.Stairs.extended R2D.Stairs.extended id
+R2D.Stairs.addendum181 : R2D.Stairs.Minimum R2D.Stairs.reversals 2 ∧ R2D.Stairs.Minimum R2D.Stairs.extended 4
+'R2D.stable_iff_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.exact_of_step' does not depend on any axioms
+'R2D.stable_predicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Exact.same_of_merge' does not depend on any axioms
+'R2D.Same.after_step' does not depend on any axioms
+'R2D.profile_exact' does not depend on any axioms
+'R2D.profile_coarsest' depends on axioms: [Quot.sound]
+'R2D.can_merge_iff' depends on axioms: [Quot.sound]
+'R2D.profiles_covered' depends on axioms: [Quot.sound]
+'R2D.Stairs.old_experiments_preserved' does not depend on any axioms
+'R2D.Stairs.flip_light' does not depend on any axioms
+'R2D.Stairs.light_exact' does not depend on any axioms
+'R2D.Stairs.reversal_class' does not depend on any axioms
+'R2D.Stairs.both_off_split' does not depend on any axioms
+'R2D.Stairs.light_not_stable' does not depend on any axioms
+'R2D.Stairs.recover_positions' does not depend on any axioms
+'R2D.Stairs.extended_class' does not depend on any axioms
+'R2D.Stairs.extended_separates' does not depend on any axioms
+'R2D.Stairs.with_movement' does not depend on any axioms
+'R2D.Stairs.least_presentations' does not depend on any axioms
+'R2D.Stairs.two_suffice' depends on axioms: [propext]
+'R2D.Stairs.two_necessary' depends on axioms: [propext, Quot.sound]
+'R2D.Stairs.code_roundtrip' depends on axioms: [propext]
+'R2D.Stairs.four_suffice' depends on axioms: [propext]
+'R2D.Stairs.four_necessary' depends on axioms: [propext, Quot.sound]
+'R2D.Stairs.reversal_minimum' depends on axioms: [propext, Quot.sound]
+'R2D.Stairs.extended_minimum' depends on axioms: [propext, Quot.sound]
+'R2D.Stairs.addendum181' depends on axioms: [propext, Quot.sound]
