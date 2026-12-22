@@ -1,0 +1,8 @@
+'R2DFormalGen.Profiles.sgn_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.Profiles.join_exact_iff' does not depend on any axioms
+'R2DFormalGen.Profiles.squareFiberSum_closed' depends on axioms: [propext]
+'R2DFormalGen.Profiles.center_diagonal_disjoint' depends on axioms: [propext, Quot.sound]
+'R2DFormalGen.Profiles.center_sufficient_read_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.Profiles.radial_grid_counts' depends on axioms: [propext]
+'R2DFormalGen.Profiles.bilayer_grid_counts' does not depend on any axioms
+'R2DFormalGen.Profiles.bilayer_joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

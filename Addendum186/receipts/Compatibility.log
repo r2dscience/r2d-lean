@@ -1,0 +1,7 @@
+'R2DFormalGen.exclusion_sound' depends on axioms: [propext, Quot.sound]
+'R2DFormalGen.sgn_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.sgn_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.sgn_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.paper_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.positive_strain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2DFormalGen.zero_damage' depends on axioms: [propext, Classical.choice, Quot.sound]

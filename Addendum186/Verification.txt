@@ -1,0 +1,29 @@
+R²D Formal Foundations · Addendum 186
+Enclosing Compatibility Before Compositional Design
+Local compilation and named theorem audit · December 22, 2026
+
+Lean version: 4.19.0 (x86_64-unknown-linux-gnu, commit 6caaee842e94, Release).
+Mathlib: matching local v4.19.0 dependencies. All computations were local.
+No dependency resolution, remote CAS, or publication was undertaken.
+
+Fresh compilation of Compatibility, Profiles, all fifteen certificate files,
+Continuation, BoundaryComposition, BambooCounts, and the root import succeeded.
+Audit.lean then queried the dependencies of every named theorem.
+805 named theorem declarations: 55 core/supporting results, 375 verified replay
+statements, and 375 associated exclusion statements. 12,404 certificate steps.
+Thirteen results depend on no axioms. All remaining named results depend only
+on a subset of the standard Lean axioms propext, Classical.choice, Quot.sound.
+No use of sorryAx or project logical axioms was found.
+
+See receipts/ for the successful direct Lean invocation outputs, including the
+full 805-result axiom audit. Each certificate batch was rechecked, rather than
+simply copying its previous receipt.
+
+Reproduce with the supplied verify_local.sh using Lean 4.19.0, locally built
+Mathlib v4.19.0, and Python 3. The conventional lakefile is also supplied; we
+did not perform a new network-dependent Lake setup or fresh Lake build.
+
+Scope: the finite sign certificates establish the contradictions of the
+encoded finite relations. The entire originating model-to-relation compiler
+and the symbolic projection compiler are not kernel-verified. Their separate
+numerical/symbolic audits and benchmarks are in the research archives.

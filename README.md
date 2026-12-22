@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 186 · Enclosing compatibility before compositional design
+
+[Lean project](Addendum186/README.md) · [Proof guide](Addendum186/Theorems.md) · [Theorem index](Addendum186/Index.md) · [Verification record](Addendum186/Verification.txt)
+
+[Addendum 186](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-186-enclosing-compatibility-before-compositional-design.html) establishes exact composition of enclosing continuation profiles, the distinctions that must survive replacement, and conditional native multiplicity composition under an explicit domain factorization. The FormalGen benchmark provides a computational application.
+
+The companion contains 805 named theorem declarations, including 375 replay checks and 375 corresponding finite exclusion theorems (12,404 certificate steps). All were checked locally using Lean 4.19.0 and matching Mathlib, and the named-theorem audit found no unsupported axioms. The source-model translator, symbolic compiler, and timing experiments are independently tested, not universally kernel-certified. The local reproduction script and original research checkpoints are included.
+
 ## Recovery and substitutions at the two horizons
 
 [Lean project](HorizonSubstitutions/README.md) · [Proof guide](HorizonSubstitutions/Theorems.md) · [Theorem index](HorizonSubstitutions/Index.md) · [Verification record](HorizonSubstitutions/Verification.txt)
@@ -44,7 +52,7 @@ The project adds 142 public theorems and lemmas in 13 modules. Run `python3 Repl
 
 This development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
 
-These five companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
+These six companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
 
 ## A starting example
 
