@@ -6,13 +6,19 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Enclosing compatibility and the spectral value
+
+[Open the Lean proofs](SpectralCompatibility/README.md) · [Proof guide](SpectralCompatibility/Guide.md) · [Theorem index](SpectralCompatibility/Index.md) · [Verification record](SpectralCompatibility/Verification.txt)
+
+This companion follows Addendum 182. It formalizes the joint test for spectral values and the two sharp bounds from shared labels under explicit comparison and calibration hypotheses. It includes a two-site linear model over any field and the eight-switch example with 6,305 partial assignments. The project has 116 public theorems and 20 private supporting theorems. Run `python3 SpectralCompatibility/verify.py --get-cache` from the repository root with Lean 4.19.0 and Python 3.10 or later.
+
 ## Addendum 182 · Counting before the shared index
 
 [Open the new Lean project](ArithmeticTensorGeometry/README.md) · [Theorem index](ArithmeticTensorGeometry/Index.md) · [Verification record](ArithmeticTensorGeometry/Verification.txt)
 
-The new development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
+This development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
 
-The project was added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
+These two companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
 
 ## A starting example
 

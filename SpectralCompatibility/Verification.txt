@@ -1,0 +1,54 @@
+R²D Formal Foundations · Enclosing compatibility and the spectral value
+Local clean build · 22 December 2026
+
+A fresh source directory was built against the pinned Lean 4.19.0
+toolchain and local copies of the dependencies in lake-manifest.json.
+The driver used --packages for the local package paths. No path override
+is needed in a normal checkout. The display below omits local paths.
+The source inventory counts named theorems. The axiom audit includes
+Lean-generated declarations and checks all transitive proof dependencies.
+The internal unsafe declarations are compiler artifacts. None occurs
+among the axioms used by a proof.
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build
+✔ [1798/1826] Built R2DSpectral.Switches
+✔ [1812/1826] Built R2DSpectral.Integers
+✔ [1814/1885] Built R2DSpectral.Extension
+✔ [1871/1885] Built R2DSpectral.Penalty
+✔ [1872/1885] Built R2DSpectral.Joint
+✔ [1873/1885] Built R2DSpectral.Prices
+✔ [1874/1885] Built R2DSpectral.Grammar
+✔ [1875/1885] Built R2DSpectral.Whole
+✔ [1876/1885] Built R2DSpectral.LogEval
+✔ [1877/1885] Built R2DSpectral.Expansion
+✔ [1878/1885] Built R2DSpectral.RankExample
+✔ [1879/1885] Built R2DSpectral.Reference
+✔ [1880/1885] Built R2DSpectral.Bounds
+✔ [1881/1885] Built R2DSpectral.Extrema
+✔ [1882/1885] Built R2DSpectral.RankExtrema
+✔ [1883/1885] Built R2DSpectral.Transfer
+✔ [1884/1885] Built R2DSpectral
+Build completed successfully.
++ lake env lean -DwarningAsError=true Audit.lean
+17 modules including the root. 25 internal unsafe compiler declarations.
+Checked 331 project theorem declarations including generated lemmas.
+Axioms used: [Classical.choice, Quot.sound, propext]
+Bounds.lean: 7 public and 3 private.
+Expansion.lean: 4 public and 7 private.
+Extension.lean: 12 public and 3 private.
+Extrema.lean: 5 public and 0 private.
+Grammar.lean: 5 public and 0 private.
+Integers.lean: 7 public and 0 private.
+Joint.lean: 5 public and 1 private.
+LogEval.lean: 7 public and 0 private.
+Penalty.lean: 4 public and 0 private.
+Prices.lean: 9 public and 1 private.
+RankExample.lean: 6 public and 0 private.
+RankExtrema.lean: 2 public and 0 private.
+Reference.lean: 1 public and 3 private.
+Switches.lean: 29 public and 2 private.
+Transfer.lean: 4 public and 0 private.
+Whole.lean: 9 public and 0 private.
+PASS. 16 modules, 116 public theorems, 20 private supporting theorems.
