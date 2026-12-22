@@ -1,0 +1,49 @@
+R²D Formal Foundations · Recursive replacement and the limit of successive distinctions
+Local clean build · 22 December 2026
+
+The verification script used Lean 4.19.0 and local copies of the packages
+pinned by lake-manifest.json. A normal checkout can use the following
+command from the repository root.
+
+python3 ReplacementClosure/verify.py --get-cache
+
+The clean build used --packages to select the local dependencies.
+The audit counts include prior dependencies and generated helpers.
+The 142 indexed statements exclude the four earlier support modules.
+The 13 example checks are separate from the imported proofs.
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2DPartI R2DProofs
+✔ [722/734] Built R2DPartI.Carry
+✔ [724/734] Built R2DPartI.Boundary
+✔ [725/734] Built R2DProofs.JointCapacity
+✔ [726/736] Built R2DProofs.FixedRead
+✔ [727/739] Built R2DPartI.Inherited
+✔ [729/762] Built R2DProofs.Exhaustion
+✔ [752/767] Built R2DPartI.StableReading
+✔ [753/767] Built R2DPartI
+✔ [755/775] Built R2DProofs.ConservedSplits
+✔ [855/877] Built R2DProofs.CountedContext
+✔ [858/877] Built R2DProofs.NativeContexts
+✔ [865/877] Built R2DProofs.CycleCuts
+✔ [866/877] Built R2DProofs.LocalComparisons
+✔ [867/877] Built R2DProofs.CarryCapacity
+✔ [868/877] Built R2DProofs.RefinementLimit
+✔ [869/877] Built R2DProofs.PeerTests
+✔ [870/877] Built R2DProofs.RepeatedMark
+✔ [871/877] Built R2DProofs.CompatibleLimits
+✔ [872/877] Built R2DProofs.FiniteCycles
+✔ [873/877] Built R2DProofs.ReplacementClosure
+✔ [874/877] Built R2DProofs.AllPatterns
+✔ [875/877] Built R2DProofs.IndividualCycles
+✔ [876/877] Built R2DProofs
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including root = 22
+Theorem declarations including generated helpers = 401
+Of these, in R2DProofs = 310
+Declarations in that set with no axiom dependencies = 72
+PASS. No project logical axioms or proof dependencies outside propext, Quot.sound and Classical.choice.
+PASS. 13 new modules, 142 indexed statements, 13 application checks. Audit matches.

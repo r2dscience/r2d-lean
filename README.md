@@ -6,6 +6,16 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Recursive replacement and the limit of successive distinctions
+
+[Lean project](ReplacementClosure/README.md) · [Proof guide](ReplacementClosure/Results.md) · [Theorem index](ReplacementClosure/Theorems.md) · [Verification record](ReplacementClosure/Verification.txt)
+
+Two positions in the cycles of Addendum 171 share the readings 1 and 2. The next cut is 13 in one cycle and 3 in the other. [Lean checks all 20 positions](ReplacementClosure/R2DProofs/CycleCuts.lean). The current cut distinguishes 15 classes, one successor distinguishes 19, and two distinguish all 20.
+
+The companion proves when successive comparisons must stop separating earlier classes. Each stage can preserve every old ratio while introducing new distinctions. For nested finite classes with every parent represented, splitting eventually stops exactly when one assignment of positive integer counts is consistent across all stages.
+
+The project adds 142 public theorems and lemmas in 13 modules. Run `python3 ReplacementClosure/verify.py --get-cache` with Lean 4.19.0 and Python 3.10 or later.
+
 ## Addendum 183 · Enclosing compatibility and the spectral value
 
 [Open the Lean proofs](SpectralCompatibility/README.md) · [Proof guide](SpectralCompatibility/Guide.md) · [Theorem index](SpectralCompatibility/Index.md) · [Verification record](SpectralCompatibility/Verification.txt)
@@ -18,7 +28,7 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 This development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
 
-These two companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
+These three companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
 
 ## A starting example
 
