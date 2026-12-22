@@ -1,0 +1,67 @@
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake build
+✔ [2/7] Built R2DATG.Counting
+✔ [3/7] Built R2DATG.Direction
+✔ [4/7] Built R2DATG.SharedIndex
+✔ [5/7] Built R2DATG.Products
+✔ [6/7] Built R2DATG
+Build completed successfully.
++ lake env lean Audit.lean
+Checked 345 theorem declarations including generated lemmas. Axioms used: [Quot.sound, Classical.choice, propext]
+Counting.lean: 48 public and 0 private theorems.
+Direction.lean: 32 public and 15 private theorems.
+Products.lean: 16 public and 0 private theorems.
+SharedIndex.lean: 26 public and 5 private theorems.
++ python3 checks/r2d_atg_checks.py
+All 127 cuts agree for even and odd. After record 129: common classes 1, rank counts {2: 8, 3: 119}
+Unordered three-block partitions: 966 | both rules: four fibers of 32, d^2 = 1/2, calibrated cost = 3/2
+Aggregate completions: 45 then 165. Rank bounds checked on all 729 ternary 3-by-2 tables.
+Paired differences and the signed second moment passed.
+Tagged copies: all complete words up to n=7 agree with both counting formulas.
+n=   1: largest branch-histogram value per copy 1.00000000
+n=   2: largest branch-histogram value per copy 2.00000000
+n=   4: largest branch-histogram value per copy 2.29248125
+n=   8: largest branch-histogram value per copy 2.53232075
+n=  16: largest branch-histogram value per copy 2.70646555
+n=  32: largest branch-histogram value per copy 2.82268642
+n= 128: largest branch-histogram value per copy 2.94017866
+n= 512: largest branch-histogram value per copy 2.98114667
+n=2048: largest branch-histogram value per copy 2.99431062
+Exact 3. Native weighted 2.8365916681. Critical squared-error exponent 0.0849625007.
+S3: 216 records each, 108 shared. Pair cuts: (6,18,6) versus (18,6,6).
+Square spectral value 5.7477398755
+Square spectral value 5.1699250014
+All finite checks passed.
++ python3 checks/r2d_direction_checks.py
+2 switches: 3 ordered triples per output, 3 agree with the output net, 1 distinct net vectors.
+4 switches: 15 ordered triples per output, 15 agree with the output net, 1 distinct net vectors.
+6 switches: 93 ordered triples per output, 57 agree with the output net, 7 distinct net vectors.
+8 switches: 639 ordered triples per output, 207 agree with the output net, 73 distinct net vectors.
+2 switches: all 65 interior profiles for r=3..12 verified.
+4 switches: all 2,925 interior profiles for r=3..12 verified.
+6 switches: all 6,824 interior profiles for r=3..7 verified.
+8 switches: all 9,269 interior profiles for r=3..5 verified.
+19,083 profile tests at length at least three.
+Six-mark completions 1860; fixed nine-mark hierarchy 50625; flat 195426.
+All checks passed.
++ python3 checks/r2d_recurrence_checks.py
+Checked all 18,564 four-position histograms with at most 12 cycles.
+Six-switch matched tables:
+  balanced 135 136 145 146 235 236 245 246
+  biased   136 136 145 145 235 235 246 246
+Complement, integer lattice, inversion and sharpness checks passed through 16 positions.
+ 2 positions,   2 patterns: net order 1, pair-total order 0
+ 4 positions,   6 patterns: net order 1, pair-total order 2
+ 6 positions,  20 patterns: net order 3, pair-total order 2
+ 8 positions,  70 patterns: net order 3, pair-total order 4
+All 28 rank tests passed.
++ python3 checks/r2d_shared_index.py
+90 histories by 36 contexts, 1,350 permissions, six response classes.
+2 sites, all 1,296 entries checked, total 1,350, diagonal size 6.
+3 sites, all 46,656 entries checked, total 20,250, diagonal size 6.
+19 distinct contexts after merging duplicates. Existence determinant 7.
+2 sites, signed 19-term expansion verified.
+3 sites, signed 19-term expansion verified.
+Overlapping indices and a seven-value three-site restriction passed.
+PASS. 122 public theorems, 20 private supporting theorems, four Python checks.

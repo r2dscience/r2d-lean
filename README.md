@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 182 · Counting before the shared index
+
+[Open the new Lean project](ArithmeticTensorGeometry/README.md) · [Theorem index](ArithmeticTensorGeometry/Index.md) · [Verification record](ArithmeticTensorGeometry/Verification.txt)
+
+The new development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
+
+The project was added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
+
 ## A starting example
 
 Five places are occupied by members of two classes. Both classes must appear and A must be in the majority. The enclosing identity permits two profiles.
@@ -19,7 +27,7 @@ If any compatible assignment can replace any other, each assignment has fourteen
 
 [Read the example](PartI/OccupiedExpression.md) · [Inspect the proof](PartI/R2DPartI/FivePlaces.lean)
 
-## Scope
+## Scope of v0.1.0
 
 The [six-postulate study](PartI/SixPostulates.md) gives conditions sufficient for P1–P5, converses in specified models and counterexamples when assumptions are weakened. One construction combines the five equations with a two-level hierarchy and a supplied terminal order. The proof explains how an orientation propagates under specified links. Its physical origin in P6 remains a premise.
 
@@ -56,3 +64,4 @@ Josh E. Baker is the author of the software. Josh E. Baker and Julie A. Ellswort
 AI assisted with formalization, documentation and testing. The Lean checks establish the stated implications under their hypotheses. Whether the models describe a physical system is a separate scientific question.
 
 Copyright © 2026 Josh E. Baker. All rights reserved for the software, reports and documentation. See the [rights notice](LICENSE).
+
