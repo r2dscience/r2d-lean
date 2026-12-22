@@ -1,0 +1,66 @@
+R²D Formal Foundations · Addendum 185
+Recursive Replacement, Finite Resolving Power, and the Two Readability Horizons
+Local clean build · December 22, 2026
+
+The verification script used Lean 4.19.0 and local copies of the packages
+pinned by lake-manifest.json. With Elan, Git and Python 3.10 or later,
+run this command from the repository root.
+
+python3 Addendum185/verify.py --get-cache
+
+The clean build used --packages to select the local dependencies.
+The audit counts include earlier dependencies and generated helpers.
+The 141 public results indexed here comprise 20 statements in Addendum185
+and Recovery185 and 121 in eleven additional supporting modules.
+The 12 application checks run separately from the imported proofs.
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2DPartI R2DProofs
+✔ [1538/1705] Built R2DPartI.Carry
+✔ [1731/1769] Built R2DPartI.Boundary
+✔ [1732/1769] Built R2DProofs.JointCapacity
+✔ [1733/1769] Built R2DPartI.Readings
+✔ [1734/1769] Built R2DProofs.FixedRead
+✔ [1735/1769] Built R2DProofs.CarryCapacity
+✔ [1736/1769] Built R2DPartI.Inherited
+✔ [1737/1769] Built R2DProofs.Exhaustion
+✔ [1738/1769] Built R2DProofs.ConservedSplits
+✔ [1739/1769] Built R2DPartI.Limits
+✔ [1740/1769] Built R2DProofs.PeerTests
+✔ [1741/1769] Built R2DPartI.StableReading
+✔ [1742/1769] Built R2DPartI
+✔ [1744/1769] Built R2DProofs.NativeContexts
+✔ [1745/1769] Built R2DProofs.Horizons
+✔ [1746/1769] Built R2DProofs.CountedContext
+✔ [1747/1769] Built R2DProofs.CycleCuts
+✔ [1748/1769] Built R2DProofs.LocalComparisons
+✔ [1749/1769] Built R2DProofs.Relative
+✔ [1750/1769] Built R2DProofs.RefinementLimit
+✔ [1751/1769] Built R2DProofs.CompatibleLimits
+✔ [1752/1769] Built R2DProofs.RepeatedMark
+✔ [1753/1769] Built R2DProofs.Resolution
+✔ [1754/1769] Built R2DProofs.ReplacementClosure
+✔ [1755/1769] Built R2DProofs.FiniteCycles
+✔ [1756/1769] Built R2DProofs.AllPatterns
+✔ [1757/1769] Built R2DProofs.Finish
+✔ [1758/1769] Built R2DProofs.IndividualCycles
+✔ [1759/1769] Built R2DProofs.History
+✔ [1760/1769] Built R2DProofs.Completions
+✔ [1761/1769] Built R2DProofs.Span
+✔ [1762/1769] Built R2DProofs.MetricRead
+✔ [1763/1769] Built R2DProofs.Receiver
+✔ [1764/1769] Built R2DProofs.Recovery185
+✔ [1765/1769] Built R2DProofs.Uniform
+✔ [1766/1769] Built R2DProofs.BoundaryFamily
+✔ [1767/1769] Built R2DProofs.Addendum185
+✔ [1768/1769] Built R2DProofs
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including root = 37
+Theorem declarations including generated helpers = 721
+Of these, in R2DProofs = 594
+Declarations in that set with no axiom dependencies = 114
+PASS. No project logical axioms or proof dependencies outside propext, Quot.sound and Classical.choice.
+PASS. 13 added modules, 141 indexed results including 20 for Addendum 185, 12 application checks. Audit matches.
