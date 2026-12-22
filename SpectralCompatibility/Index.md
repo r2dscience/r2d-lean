@@ -1,6 +1,6 @@
 # Theorem index
 
-The 116 public theorems and 20 private supporting theorems below link directly to the verified sources. Private entries are marked. The dependency audit also checks generated declarations.
+The 133 public theorems and 20 private supporting theorems below link directly to the verified sources. Private entries are marked. The dependency audit also checks generated declarations.
 
 [Overview](README.md) · [Proof guide](Guide.md) · [Verification record](Verification.txt)
 
@@ -37,6 +37,26 @@ The 116 public theorems and 20 private supporting theorems below link directly t
 - [`R2DSpectral.Switches.diagonal_equivalences`](R2DSpectral/Switches.lean#L364)
 - [`R2DSpectral.Switches.spectral_values`](R2DSpectral/Switches.lean#L371)
 - [`R2DSpectral.Switches.eight_switch_separation`](R2DSpectral/Switches.lean#L379)
+
+## ParityConverse · The three possible tables of positive multiplicities
+
+- [`R2DSpectral.ParityConverse.parity_off`](R2DSpectral/ParityConverse.lean#L32)
+- [`R2DSpectral.ParityConverse.parity_on`](R2DSpectral/ParityConverse.lean#L35)
+- [`R2DSpectral.ParityConverse.parity_sign`](R2DSpectral/ParityConverse.lean#L38)
+- [`R2DSpectral.ParityConverse.flip`](R2DSpectral/ParityConverse.lean#L47)
+- [`R2DSpectral.ParityConverse.family_edges`](R2DSpectral/ParityConverse.lean#L52)
+- [`R2DSpectral.ParityConverse.determined`](R2DSpectral/ParityConverse.lean#L59)
+- [`R2DSpectral.ParityConverse.classification`](R2DSpectral/ParityConverse.lean#L87)
+- [`R2DSpectral.ParityConverse.coefficient_unique`](R2DSpectral/ParityConverse.lean#L115)
+- [`R2DSpectral.ParityConverse.eight_switches`](R2DSpectral/ParityConverse.lean#L120)
+- [`R2DSpectral.ParityConverse.reverse_first`](R2DSpectral/ParityConverse.lean#L128)
+- [`R2DSpectral.ParityConverse.fixed`](R2DSpectral/ParityConverse.lean#L149)
+- [`R2DSpectral.ParityConverse.one_free`](R2DSpectral/ParityConverse.lean#L155)
+- [`R2DSpectral.ParityConverse.counts_edges`](R2DSpectral/ParityConverse.lean#L163)
+- [`R2DSpectral.ParityConverse.all_patterns`](R2DSpectral/ParityConverse.lean#L170)
+- [`R2DSpectral.ParityConverse.completions_agree`](R2DSpectral/ParityConverse.lean#L190)
+- [`R2DSpectral.ParityConverse.proper_iff_edges`](R2DSpectral/ParityConverse.lean#L202)
+- [`R2DSpectral.ParityConverse.eight_all_counts`](R2DSpectral/ParityConverse.lean#L209)
 
 ## Integers · Rational local comparisons as exact balances of finite counts
 

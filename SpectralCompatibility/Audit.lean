@@ -28,12 +28,14 @@ run_cmd do
         let (_, next) := ((CollectAxioms.collect info.name).run env).run state
         state := next
       | _ => pure ()
-  if modules != 17 then throwError "Unexpected import count {modules}"
+  if modules != 18 then throwError "Unexpected import count {modules}"
   logInfo m!"{modules} modules including the root. {internals} internal unsafe compiler declarations."
   if count == 0 then throwError "No R2DSpectral theorems"
   for n in [`R2DSpectral.Whole.Tower.projection, `R2DSpectral.Whole.Tower.exclusion,
       `R2DSpectral.Extrema.upper_formula, `R2DSpectral.Extrema.lower_formula,
       `R2DSpectral.Extrema.unique_iff, `R2DSpectral.RankExample.both_costs,
+      `R2DSpectral.ParityConverse.classification, `R2DSpectral.ParityConverse.eight_all_counts,
+      `R2DSpectral.ParityConverse.reverse_first, `R2DSpectral.ParityConverse.coefficient_unique,
       `R2DSpectral.Switches.eight_proper_assignments, `R2DSpectral.Integers.rational_iff_balanced] do
     unless state.visited.contains n do throwError "Missing theorem {n}"
   for ax in state.axioms do

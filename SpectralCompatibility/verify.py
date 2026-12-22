@@ -55,7 +55,7 @@ def main():
         public += shown
         private += hidden
         print(f'{name}.lean: {shown} public and {hidden} private.')
-    expected = (16, 116, 20)
+    expected = (17, 133, 20)
     if (len(sources), public, private) != expected:
         raise SystemExit(f"Reconcile the source inventory with {expected}.")
     print(f"PASS. {len(sources)} modules, {public} public theorems, {private} private supporting theorems.")

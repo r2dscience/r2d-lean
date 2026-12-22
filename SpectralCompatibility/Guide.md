@@ -1,6 +1,12 @@
 # Proof guide
 
-[Project overview](README.md) · [Index of all 136 named theorems](Index.md) · [Clean build](Verification.txt)
+[Project overview](README.md) · [Index of all 153 named theorems](Index.md) · [Clean build](Verification.txt)
+
+## Three tables with the same partial counts
+
+[Addendum 183, Section 183.2](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html) fixes any seven switches and counts four realizations of their two possible completions. Subtract two from each complete count. The two differences now sum to zero, so changing one switch reverses the sign. If the difference with every switch off is $c$, then a setting with $k$ switches on has $2+c(-1)^k$ realizations. Positivity and integrality force $c$ to be $-1$, $0$ or $1$.
+
+[ParityConverse.classification](R2DSpectral/ParityConverse.lean#L87) proves both directions for any positive number of switches. [proper_iff_edges](R2DSpectral/ParityConverse.lean#L202) proves that matching all counts with one free switch is equivalent to matching every partial count with at least one free switch. [eight_all_counts](R2DSpectral/ParityConverse.lean#L209) gives the result for eight switches. [coefficient_unique](R2DSpectral/ParityConverse.lean#L115) distinguishes the three tables, and [reverse_first](R2DSpectral/ParityConverse.lean#L128) exchanges the two nonzero coefficients by relabeling one switch.
 
 ## From enclosing comparisons to values
 

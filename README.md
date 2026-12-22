@@ -6,11 +6,11 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
-## Enclosing compatibility and the spectral value
+## Addendum 183 · Enclosing compatibility and the spectral value
 
 [Open the Lean proofs](SpectralCompatibility/README.md) · [Proof guide](SpectralCompatibility/Guide.md) · [Theorem index](SpectralCompatibility/Index.md) · [Verification record](SpectralCompatibility/Verification.txt)
 
-This companion follows Addendum 182. It formalizes the joint test for spectral values and the two sharp bounds from shared labels under explicit comparison and calibration hypotheses. It includes a two-site linear model over any field and the eight-switch example with 6,305 partial assignments. The project has 116 public theorems and 20 private supporting theorems. Run `python3 SpectralCompatibility/verify.py --get-cache` from the repository root with Lean 4.19.0 and Python 3.10 or later.
+[Addendum 183](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html) interprets the spectral functional as a numerical projection of enclosing compatibility. Under the stated spectral assumptions, permitted comparisons and calibrated shared indices determine exactly which values can occur together. The [switch proof](SpectralCompatibility/R2DSpectral/ParityConverse.lean#L209) shows that 6,305 partial counts leave exactly three positive integer multiplicity tables. The project has 133 public theorems and 20 private supporting theorems. Run `python3 SpectralCompatibility/verify.py --get-cache` from the repository root with Lean 4.19.0 and Python 3.10 or later.
 
 ## Addendum 182 · Counting before the shared index
 

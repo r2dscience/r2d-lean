@@ -13,27 +13,28 @@ among the axioms used by a proof.
 + lake env lean --version
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 + lake --wfail build
-✔ [1798/1826] Built R2DSpectral.Switches
-✔ [1812/1826] Built R2DSpectral.Integers
-✔ [1814/1885] Built R2DSpectral.Extension
-✔ [1871/1885] Built R2DSpectral.Penalty
-✔ [1872/1885] Built R2DSpectral.Joint
-✔ [1873/1885] Built R2DSpectral.Prices
-✔ [1874/1885] Built R2DSpectral.Grammar
-✔ [1875/1885] Built R2DSpectral.Whole
-✔ [1876/1885] Built R2DSpectral.LogEval
-✔ [1877/1885] Built R2DSpectral.Expansion
-✔ [1878/1885] Built R2DSpectral.RankExample
-✔ [1879/1885] Built R2DSpectral.Reference
-✔ [1880/1885] Built R2DSpectral.Bounds
-✔ [1881/1885] Built R2DSpectral.Extrema
-✔ [1882/1885] Built R2DSpectral.RankExtrema
-✔ [1883/1885] Built R2DSpectral.Transfer
-✔ [1884/1885] Built R2DSpectral
+✔ [1513/1621] Built R2DSpectral.ParityConverse
+✔ [1869/1886] Built R2DSpectral.Switches
+✔ [1870/1886] Built R2DSpectral.Integers
+✔ [1871/1886] Built R2DSpectral.Prices
+✔ [1872/1886] Built R2DSpectral.Penalty
+✔ [1873/1886] Built R2DSpectral.Extension
+✔ [1874/1886] Built R2DSpectral.Joint
+✔ [1875/1886] Built R2DSpectral.Whole
+✔ [1876/1886] Built R2DSpectral.Grammar
+✔ [1877/1886] Built R2DSpectral.LogEval
+✔ [1878/1886] Built R2DSpectral.RankExample
+✔ [1879/1886] Built R2DSpectral.Expansion
+✔ [1880/1886] Built R2DSpectral.Reference
+✔ [1881/1886] Built R2DSpectral.Bounds
+✔ [1882/1886] Built R2DSpectral.Extrema
+✔ [1883/1886] Built R2DSpectral.Transfer
+✔ [1884/1886] Built R2DSpectral.RankExtrema
+✔ [1885/1886] Built R2DSpectral
 Build completed successfully.
 + lake env lean -DwarningAsError=true Audit.lean
-17 modules including the root. 25 internal unsafe compiler declarations.
-Checked 331 project theorem declarations including generated lemmas.
+18 modules including the root. 26 internal unsafe compiler declarations.
+Checked 370 project theorem declarations including generated lemmas.
 Axioms used: [Classical.choice, Quot.sound, propext]
 Bounds.lean: 7 public and 3 private.
 Expansion.lean: 4 public and 7 private.
@@ -43,6 +44,7 @@ Grammar.lean: 5 public and 0 private.
 Integers.lean: 7 public and 0 private.
 Joint.lean: 5 public and 1 private.
 LogEval.lean: 7 public and 0 private.
+ParityConverse.lean: 17 public and 0 private.
 Penalty.lean: 4 public and 0 private.
 Prices.lean: 9 public and 1 private.
 RankExample.lean: 6 public and 0 private.
@@ -51,4 +53,4 @@ Reference.lean: 1 public and 3 private.
 Switches.lean: 29 public and 2 private.
 Transfer.lean: 4 public and 0 private.
 Whole.lean: 9 public and 0 private.
-PASS. 16 modules, 116 public theorems, 20 private supporting theorems.
+PASS. 17 modules, 133 public theorems, 20 private supporting theorems.
