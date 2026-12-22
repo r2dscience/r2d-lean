@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Recovery and substitutions at the two horizons
+
+[Lean project](HorizonSubstitutions/README.md) · [Proof guide](HorizonSubstitutions/Theorems.md) · [Theorem index](HorizonSubstitutions/Index.md) · [Verification record](HorizonSubstitutions/Verification.txt)
+
+A reading can preserve a relationship exactly while leaving both factors unresolved. In the [paired example](HorizonSubstitutions/R2DProofs/ThreeLevels.lean), 144 local closures admit four groups of 36 or three groups of 48. A subordinate interval of three steps in the first case and four in the second gives the same product with the directed recurrence ratio. The proofs specify the allowed comparisons and identify additional measurements that distinguish the alternatives.
+
+This companion extends Addendum 185 with 111 results on recovery and 104 on substitutions. The 20 new modules include a [test for repeated comparisons](HorizonSubstitutions/R2DProofs/JointContinuations.lean) and [opposite limits from one observing boundary](HorizonSubstitutions/R2DProofs/OppositeLimits.lean). Run `python3 HorizonSubstitutions/verify.py --get-cache` with Lean 4.19.0 and Python 3.10 or later.
+
 ## Addendum 185 · Recursive replacement, finite resolving power, and the two readability horizons
 
 [Lean project](Addendum185/README.md) · [Guide by section](Addendum185/Theorems.md) · [Theorem index](Addendum185/Index.md) · [Verification record](Addendum185/Verification.txt)
@@ -36,7 +44,7 @@ The project adds 142 public theorems and lemmas in 13 modules. Run `python3 Repl
 
 This development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
 
-These four companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
+These five companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
 
 ## A starting example
 

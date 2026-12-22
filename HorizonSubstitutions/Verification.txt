@@ -1,0 +1,83 @@
+R²D Formal Foundations · Recovery and substitutions at the two horizons
+Local clean build · December 22, 2026
+
+Use Elan, Git and Python 3.10 or later from the repository root.
+
+python3 HorizonSubstitutions/verify.py --get-cache
+
+This run used --packages with local copies of the pinned dependencies.
+No remote proof computation was used. The 215 new public results are
+listed in Index.md. The audit covers all imported project modules and
+includes earlier results and generated helpers. The 57 examples run
+separately. They comprise 24 recovery checks and 33 substitution checks.
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2DPartI R2DProofs
+✔ [1732/1791] Built R2DPartI.Carry
+✔ [1733/1791] Built R2DProofs.ReplacementChains
+✔ [1734/1791] Built R2DPartI.Boundary
+✔ [1735/1791] Built R2DProofs.JointCapacity
+✔ [1736/1791] Built R2DPartI.Readings
+✔ [1737/1791] Built R2DProofs.CarryCapacity
+✔ [1738/1791] Built R2DPartI.Limits
+✔ [1739/1791] Built R2DProofs.FixedRead
+✔ [1740/1791] Built R2DPartI.Inherited
+✔ [1741/1791] Built R2DProofs.Horizons
+✔ [1742/1791] Built R2DProofs.OuterComparison
+✔ [1743/1791] Built R2DProofs.Exhaustion
+✔ [1744/1791] Built R2DProofs.ResponseProbe
+✔ [1745/1791] Built R2DProofs.ConservedSplits
+✔ [1746/1791] Built R2DProofs.PeerTests
+✔ [1747/1791] Built R2DProofs.Relative
+✔ [1748/1791] Built R2DProofs.NativeContexts
+✔ [1749/1791] Built R2DPartI.StableReading
+✔ [1750/1791] Built R2DPartI
+✔ [1752/1791] Built R2DProofs.CountedContext
+✔ [1753/1791] Built R2DProofs.Resolution
+✔ [1754/1791] Built R2DProofs.CycleCuts
+✔ [1755/1791] Built R2DProofs.JointContinuations
+✔ [1756/1791] Built R2DProofs.CutInvariant
+✔ [1757/1791] Built R2DProofs.LocalComparisons
+✔ [1758/1791] Built R2DProofs.PairIntervals
+✔ [1759/1791] Built R2DProofs.Finish
+✔ [1760/1791] Built R2DProofs.RefinementLimit
+✔ [1761/1791] Built R2DProofs.RepeatedMark
+✔ [1762/1791] Built R2DProofs.ThreeLevels
+✔ [1763/1791] Built R2DProofs.Completions
+✔ [1764/1791] Built R2DProofs.History
+✔ [1765/1791] Built R2DProofs.CompatibleLimits
+✔ [1766/1791] Built R2DProofs.FiniteCycles
+✔ [1767/1791] Built R2DProofs.Span
+✔ [1768/1791] Built R2DProofs.AllPatterns
+✔ [1769/1791] Built R2DProofs.ReplacementClosure
+✔ [1770/1791] Built R2DProofs.AdmittedCounts
+✔ [1771/1791] Built R2DProofs.IndividualCycles
+✔ [1772/1791] Built R2DProofs.MetricRead
+✔ [1773/1791] Built R2DProofs.PersistentLoss
+✔ [1774/1791] Built R2DProofs.CountRecovery
+✔ [1775/1791] Built R2DProofs.OppositeLimits
+✔ [1776/1791] Built R2DProofs.Receiver
+✔ [1777/1791] Built R2DProofs.StableTarget
+✔ [1778/1791] Built R2DProofs.BridgeObserver
+✔ [1779/1791] Built R2DProofs.Uniform
+✔ [1780/1791] Built R2DProofs.Recovery185
+✔ [1781/1791] Built R2DProofs.RepeatedBoundary
+✔ [1782/1791] Built R2DProofs.PairedCarry
+✔ [1783/1791] Built R2DProofs.BoundaryFamily
+✔ [1784/1791] Built R2DProofs.HorizonRecovery
+✔ [1785/1791] Built R2DProofs.Addendum185
+✔ [1786/1791] Built R2DProofs.RecursivePairs
+✔ [1787/1791] Built R2DProofs.JointSupport
+✔ [1788/1791] Built R2DProofs.MultiplicityTest
+✔ [1789/1791] Built R2DProofs.NoReference
+✔ [1790/1791] Built R2DProofs
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including root = 57
+Theorem declarations including generated helpers = 1076
+Of these, in R2DProofs = 949
+Declarations in that set with no axiom dependencies = 152
+PASS. No project logical axioms or proof dependencies outside propext, Quot.sound and Classical.choice.
+PASS. 20 new modules, 215 indexed results (111 recovery, 104 substitutions), 57 checks. Audit matches.
