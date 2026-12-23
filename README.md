@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 191 · Information Does Not Push
+
+[Lean project](Addendum191/README.md) · [Theorem index](Addendum191/Index.md) · [Verification record](Addendum191/Verification.txt)
+
+[Addendum 191](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-191-information-does-not-push.html) proves that reconstruction of enclosing compatibility requires the retained record to distinguish the relevant candidate enclosures. The two parity domains have identical proper partial counts and opposite required completions.
+
+The standalone project contains 33 named theorems checked locally with Lean 4.19.0 and its standard library, with no project-specific axioms. Independent enumeration checks all 6,305 proper patterns in dimension eight. The formal result concerns available comparisons and does not rule out partial functional introspection.
+
 ## Addendum 190 · The Common Reference and the Gravitational Factor of Four
 
 [Lean project](Addendum190/README.md) · [Proof guide](Addendum190/Report.md) · [Theorem index](Addendum190/Index.md) · [Verification record](Addendum190/Verification.txt)
