@@ -1,0 +1,46 @@
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2D192
+✔ [1732/1742] Built R2D192.Background
+✔ [1733/1742] Built R2D192.Scalar
+✔ [1734/1742] Built R2D192.Thresholds
+✔ [1735/1742] Built R2D192.Comparison
+✔ [1736/1742] Built R2D192.Assembly
+✔ [1737/1742] Built R2D192.Classification
+✔ [1738/1742] Built R2D192.Offset
+✔ [1739/1742] Built R2D192.Main
+✔ [1740/1742] Built R2D192.Permissions
+✔ [1741/1742] Built R2D192
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including aggregate = 10
+Audited theorems including generated helpers = 126
+Dependency propext
+Dependency Quot.sound
+Dependency Classical.choice
+PASS. No project axioms or unexpected transitive proof dependencies.
+PASS. 9 modules, 99 explicitly named library theorems, 19 examples.
+All nested readings, including equality
+N   partitions   pairs   triples
+1            1       1         1
+2            2       3         4
+3            5      12        22
+4           15      60       154
+5           52     358      1304
+6          203    2471     12915
+Totals 2905 nested pairs and 14400 nested triples.
+Each changed test flips once across a chain. Unchanged tests never flip.
+Products recover v/w per realization and T_Y/T_X across the domain.
+Four realizations, abcc to uuvv. T_Y/T_X = 16/4 = 4.
+Two tests change. The mean logarithmic gain is ln(4)/4 = ln(2)/2.
+Two classes of 15 merge into one of 30. T_Y/T_X = 2^30.
+All 30 realizations change at thresholds 15 through 29.
+The mean logarithmic gain is ln(2).
+On one domain of 60, 900 then 1800 new ordered pairs give equal log gains.
+Three singleton classes. The separate two-way mergers give 64 versus 27 for all three.
+The three scalar differences are 27, 27, 243/4.
+Cancellation can pass even when a later offset gives 9 and 7.
+For qg = 1 and 4, tested q/g = 1, 4 and 1/4.
+Per flip, rho = 1 gives 4qg and rho = 1/2 gives 2qg.
+Every unchanged test gives zero. All exact checks passed.

@@ -6,6 +6,16 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 192 · When Do Two Rulers Count as One?
+
+[Lean project](Addendum192/README.md) · [Proof guide](Addendum192/Report.md) · [Theorem index](Addendum192/Index.md) · [Verification record](Addendum192/Verification.txt)
+
+[Addendum 192](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-192-when-do-two-rulers-count-as-one.html) asks when two equal lengths can replace one another under a common change. Three realizations suffice to rule out a fixed weight per ordered substitution. Counting the class sizes at which the answers change recovers the logarithmic measure exactly.
+
+The companion verifies the opening lemma, six theorems and two corollaries. Under the balanced comparison, the coefficient is four exactly when equal opposing readings cancel. The identification of the mean score change with gravitational area is explicit in [the final proof](Addendum192/R2D192/Main.lean).
+
+Lean 4.19.0 and Mathlib v4.19.0 check 99 named results, including ten adapted from Addendum 190, and 19 examples. Independent checks cover all 2,905 nested pairs and 14,400 nested triples of partitions on one to six labeled realizations.
+
 ## Addendum 191 · Information Does Not Push
 
 [Lean project](Addendum191/README.md) · [Theorem index](Addendum191/Index.md) · [Verification record](Addendum191/Verification.txt)
