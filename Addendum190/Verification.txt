@@ -1,0 +1,49 @@
+R²D Formal Foundations · Addendum 190
+December 23, 2026 · Clean project build
+
+Lean 4.19.0, Mathlib v4.19.0 (c44e0c8ee63ca166450922a373c7409c5d26b00b).
+The project was built in a clean directory without its .lake build tree.
+Dependencies were obtained from the pinned sources and matching Mathlib cache.
+Lake used --packages pointing to those local directories. The log omits that
+machine-specific path. To reproduce on a fresh installation, run
+python3 verify.py --get-cache in the Addendum190 directory.
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2D190
+✔ [1732/1743] Built R2D190.Centered
+✔ [1733/1743] Built R2D190.Scaling
+✔ [1734/1743] Built R2D190.Pairs
+✔ [1735/1743] Built R2D190.Calibration
+✔ [1736/1743] Built R2D190.Placement
+✔ [1737/1743] Built R2D190.Response
+✔ [1738/1743] Built R2D190.Extension
+✔ [1739/1743] Built R2D190.Examples
+✔ [1740/1743] Built R2D190.Bridge
+✔ [1741/1743] Built R2D190.Switches
+✔ [1742/1743] Built R2D190
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including aggregate = 11
+Audited theorems including generated helpers = 175
+Dependency propext
+Dependency Quot.sound
+Dependency Classical.choice
+PASS. No project axioms or unexpected transitive proof dependencies.
+PASS. 10 modules, 102 explicitly named library theorems, 18 examples.
+All 90 admissible triples checked, including 30 in {12,34}.
+Normalized groups [(('12', 1, 1), 12), (('12', 2, -1), 3), (('34', 1, -1), 12), (('34', 2, 1), 3)]
+Both models: all 30 start at 1/2 and finish at 1 for either reference orientation.
+All 2,540 equal-margin tables for r=1 through 8, covering 22,860 placements.
+All per-row pooled differences verified coefficient by coefficient.
+Only 2 tables pass all placements for a ratio of four, the uniform ones.
+Ratio 4 plus (40, 20, 0, 20, 10) minus (10, 20, 40, 20, 0)
+Independent reference move at unchanged pairing counts: 1 1
+Ratio 6 plus (36, 24, 0, 24, 6) minus (6, 24, 36, 24, 0)
+Independent reference move at unchanged pairing counts: 5/4 11/12
+One large and n small marks: identity verified for n=2 through 25.
+All 625 centered reference triples tested preserve the fourth-power means.
+Integer checks: 1,000 half-doubling comparisons and 10,240 power bounds.
+Five magnitudes from exact counts 1, 2, 16, 512 and 65536.
+All exact checks passed.

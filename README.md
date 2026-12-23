@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 190 · The Common Reference and the Gravitational Factor of Four
+
+[Lean project](Addendum190/README.md) · [Proof guide](Addendum190/Report.md) · [Theorem index](Addendum190/Index.md) · [Verification record](Addendum190/Verification.txt)
+
+[Addendum 190](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-190-the-common-reference-and-the-gravitational-factor-of-four.html) asks when a response can be assigned to One without distinguishing its realizations. If reversing the marks preserves the mean over three equally weighted reference placements, a double mark must score four times as much as a single mark. Agreement at each placement separately also forces equal counts in the tested row.
+
+Lean 4.19.0 checked the opening lemma and five numbered theorems in a project with 102 named results and 18 examples. The [gravitational calculation](Addendum190/R2D190/Bridge.lean) states its physical assumptions explicitly.
+
 ## Addendum 189 · Entropy as squared length
 
 [Lean project](Addendum189/README.md) · [Proof guide](Addendum189/Report.md) · [Theorem index](Addendum189/Index.md) · [Verification record](Addendum189/Verification.txt)
@@ -72,7 +80,7 @@ The project adds 142 public theorems and lemmas in 13 modules. Run `python3 Repl
 
 This development proves that counting compatible directions and recording whether any qualify give different diagonal tensors on exactly the same support. It includes 122 public theorems and 20 private supporting theorems. From the repository root run `python3 ArithmeticTensorGeometry/verify.py` with Lean 4.19.0 and Python 3.10 or later. The proofs use the standard library.
 
-These six companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
+These companion projects were added after the archived v0.1.0 release. The release details and reproduction steps below describe that earlier collection.
 
 ## A starting example
 
