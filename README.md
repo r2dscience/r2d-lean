@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 193 · Experience is retained closure
+
+[Lean project](Addendum193/README.md) · [Theorem index](Addendum193/Index.md) · [Verification record](Addendum193/Verification.txt) · [Approved alignment record](Addendum193/alignment/Alignment.md)
+
+[Addendum 193](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-193-experience-is-retained-closure.html) distinguishes the retention of closure in a modified multiplicity landscape, the introspective read of that landscape, and recovery of its enclosing source. An exact native fiber-count criterion characterizes when a read merges different retained landscapes. The four-case model gives two retained landscapes and one coarse read, and separates local continuation sufficiency from enclosing reconstruction.
+
+The standalone project contains 57 explicitly named theorems checked locally using Lean 4.19.0 and the bundled standard library. No project-specific axioms or admitted proofs were found; independent enumeration verifies 32,768 count-comparison cases and 256 reconstruction cases. The finite model specifies the comparison protocol and persistence window; the experience postulate and its physical mapping remain distinct from the counts.
+
 ## Addendum 192 · When Do Two Rulers Count as One?
 
 [Lean project](Addendum192/README.md) · [Proof guide](Addendum192/Report.md) · [Theorem index](Addendum192/Index.md) · [Verification record](Addendum192/Verification.txt)

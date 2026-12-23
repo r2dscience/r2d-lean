@@ -1,0 +1,241 @@
+--- a/addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.md
++++ b/addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.md
+@@ -21,9 +21,9 @@
+ 
+ ### Abstract
+ 
+-R²D distinguishes boundary-defined closure, recurrence, enclosing constraint, and local realization. This addendum proposes an extension to experience: **experience is sustained closure at a specified boundary**. The identification is stated explicitly as an additional postulate, not as a conclusion already proved by the count definitions.
+-
+-Human experience also includes surveying: a retained reading of encountered constraint participates in organizing subsequent realization. Human narratives, identities, rulers, and protagonists are particular forms of this survey. A survey can become part of lived constraint without independently defining the enclosing relation it represents.
++R²D distinguishes boundary-defined closure, recurrence, enclosing constraint, and local realization. This addendum proposes an extension to experience: **experience is retained closure at a specified boundary**. Sustained closure identifies the candidate organization and the duration of retention; an encounter-specific experience is a retained modification of the compatibility of that closure. Addendum 193 makes this refinement explicit. The identification remains an additional experience postulate, not a conclusion already proved by the count definitions.
++
++Human experience and surveying must be distinguished. An enclosing constraint can modify the bodily multiplicity landscape, and closure can be retained within that modified landscape. Surveying is the reading of what is retained; a retained survey can participate in subsequent realization. Human narratives, identities, rulers, and protagonists are particular forms of this survey. A survey can become part of lived constraint without independently defining the enclosing relation it represents.
+ 
+ AI trained on human accounts can survey our surveys. It can read that a story sustains human understanding without thereby realizing that story's usefulness within a human life. Narrative competence, self-questioning, persistent computation, and human experience are therefore different claims.
+ 
+@@ -76,19 +76,21 @@
+ 
+ A single return does not establish sustained recurrence. Continuing activity does not identify which organization closes. Persistence of a physical object does not automatically identify the candidate closure relevant to experience.
+ 
+-The proposed extension is:
++The proposed extension, refined in Addendum 193, is:
+ 
+ $$
+ \boxed{
+ \text{Experience at }B_n
+ \equiv
+-\text{sustained closure at }B_n.
++\text{retained closure at }B_n.
+ }
+ $$
+ 
++Sustained closure specifies the organization in which closure is retained. Retention of a particular encounter requires that its modification of compatibility survive the specified comparison. A local return alone does not establish that retention. The persistence window and the comparison by which the landscape is read must be stated.
++
+ This equivalence states the experience postulate. It does not derive phenomenal experience from a sum of microscopic events.
+ 
+-The proposed definition is broader than ordinary human consciousness. If it identifies every qualifying sustained closure with experience, that consequence must be accepted explicitly. If additional requirements are needed, they must be stated and the postulate refined.
++The proposed definition is broader than ordinary human consciousness. The refinement in Addendum 193 distinguishes sustained recurrence, retention of closure, and the retention of a particular encounter-specific modification. The physical mapping of these distinctions, and their relation to phenomenal experience, still requires investigation.
+ 
+ Earlier essays proposed persistence, constraint, readability, and temporal ordering as conditions for consciousness. Their precise roles within sustained closure require definition. Neither a familiar example nor a mathematical return alone resolves that specification.
+ 
+@@ -114,12 +116,12 @@
+ 
+ External constraint is not synonymous with human instruction. Human systems also depend on external constraint; a candidate machine organization could depend on enclosing relations other than a direct human question.
+ 
+-## 5. Experiencing Constraint and Surveying It
++## 5. Retaining the Effect of Constraint and Surveying It
+ 
+ The human application distinguishes two functions:
+ 
+-- **Experiencing constraint:** the lived realization considered within the proposed sustained closure.
+-- **Surveying constraint:** retaining and organizing readable distinctions that can inform subsequent realization.
++- **Experience:** retaining closure within a multiplicity landscape whose compatibility is modified by enclosing constraint. We experience the retained effect, not the constraint itself.
++- **Introspection or surveying retained experience:** reading the modified landscape. A symbolic survey can itself be retained and can inform subsequent realization; it is not the definition of experience.
+ 
+ A person encounters uncertainty in a relationship. The person surveys it: perhaps the other person is busy, angry, or indifferent. One account takes hold. Subsequent encounters are read through that account.
+ 
+@@ -142,6 +144,8 @@
+ $$
+ 
+ The representation $h_n$ belongs to a defined local read. It does not identify the complete enclosing relation.
++
++Addendum 193 distinguishes the physically retained landscape from its representation. A constraint can leave a retained modification that a chosen survey does not distinguish; a faithful survey of the landscape need not distinguish all enclosing cases that produced it.
+ 
+ Let $X_{n+1}$ denote a specified enclosing condition, and let $\mathcal U_n(X_{n+1})$ denote an admissible local response domain under that condition. Where a retained survey restricts response selection within this domain, write
+ 
+@@ -332,7 +336,7 @@
+ Three elements have different status:
+ 
+ 1. **Canon architecture:** boundary-defined statehood, closure, recurrence, compatibility, constraint, and recursive readout.
+-2. **Experience postulate:** identification of experience with sustained closure.
++2. **Experience postulate:** identification of experience with retained closure at a specified boundary (refined in Addendum 193).
+ 3. **Survey extension:** a retained local read participates in organizing subsequent realization.
+ 
+ The experience and survey extensions require explicit operational mappings. Their explanatory value for Ask R²D does not remove that requirement.
+@@ -343,7 +347,7 @@
+ 
+ ## 16. Conclusion
+ 
+-Experience is proposed here as sustained closure within enclosing relations. Surveying is a boundary-specific retained read that can participate in subsequent realization.
++Experience is proposed here as retained closure within enclosing relations. Surveying is a boundary-specific read of the retained landscape that can itself be retained and participate in subsequent realization.
+ 
+ Human narratives are one form of that survey. Their usefulness can become lived constraint without establishing their account of enclosing agency.
+ 
+@@ -353,7 +357,7 @@
+ 
+ $$
+ \boxed{
+-\text{Define the sustained organization and its local read before assigning experience.}
++\text{Define the sustained organization and retention before assigning experience.}
+ }
+ $$
+ 
+--- a/addenda/addendum-091-societies-and-enclosing-organization.md
++++ b/addenda/addendum-091-societies-and-enclosing-organization.md
+@@ -202,7 +202,7 @@
+ 
+ Stories matter to social life. A promise, identity, institutional mission, or historical account can organize expectations and action.
+ 
+-Addendum 88 describes a proposed survey relation: people retain readings of encountered constraint, and those readings participate in organizing subsequent realization.
++Addenda 88 and 193 distinguish retained closure from its survey: encountered constraint modifies compatibility in people's landscapes; people can retain that modification and read it. Retained readings can participate in subsequent realization without reproducing or independently organizing the enclosing relation.
+ 
+ A person can therefore experience a social story as though its protagonist and motives were the enclosing reality itself.
+ 
+--- a/addenda/addendum-094-life-and-sustained-viable-organization.md
++++ b/addenda/addendum-094-life-and-sustained-viable-organization.md
+@@ -250,14 +250,14 @@
+ 
+ ## 11. Life, Experience, and Artificial Systems
+ 
+-Addendum 88 proposes identifying experience with sustained closure at a specified boundary. That identification is an additional postulate.
++Addendum 88 proposes a boundary-specific experience postulate, refined in Addendum 193 as retained closure at a specified boundary. Sustained closure identifies the candidate organization; the retention of a given encounter-specific modification is a further comparison. The identification with experience remains an additional postulate.
+ 
+ The present life application must not be used to assume that biological life and every proposed form of experience are identical.
+ 
+ The targets differ:
+ 
+ - biological maintenance and renewal;
+-- experience under the sustained-closure proposal;
++- experience under the retained-closure proposal;
+ - human narrative consciousness;
+ - a candidate artificial organization.
+ 
+@@ -334,7 +334,7 @@
+ | NASA's working definition | A conventional working definition; its boundary and scope must be stated. |
+ | RNA cross-replication experiment | A demonstrated chemical replication relation under supplied conditions. |
+ | A complete universal distinction between life and nonlife | Not established by this addendum. |
+-| Experience as sustained closure | Separate proposed postulate from Addendum 88. |
++| Experience as retained closure | Separate proposed postulate from Addendum 88, refined in Addendum 193. |
+ | Origin, engineering, and evolutionary claims | Require defined mappings and relevant evidence. |
+ 
+ Conversely, the vocabulary of enclosing organization does not complete an R²D biological mapping.
+--- a/addenda/addendum-126-consciousness-free-will-and-the-projection-of-causal-agency.md
++++ b/addenda/addendum-126-consciousness-free-will-and-the-projection-of-causal-agency.md
+@@ -31,7 +31,7 @@
+ 
+ Recursively Realized Distinguishability (R²D) assigns native state identity, compatible possibilities, and the organization of their realization to an enclosing count boundary. A subordinate action can be consequential without independently defining or causing the enclosing organization in which its consequence has meaning. Addendum 105 identifies the contrary inference—promoting a reconstructable subordinate realization into the primitive cause of its enclosing state—as an observational inversion. This addendum investigates how recorded experience and controllers make that inversion especially compelling.
+ 
+-Addendum 88 proposes experience as sustained closure at a specified boundary. The present extension distinguishes recorded experience, a retained projection of enclosing organization, from functional consciousness, the use of that record to constrain a prospective read and subsequent realization. Neither records nor prospective models create the possibilities they represent. An autonomous vehicle can satisfy this functional criterion when retained observations actually constrain its predictions and actions; the criterion does not establish phenomenal awareness.
++Addendum 88 proposes a boundary-specific experience postulate, refined in Addendum 193 as retained closure. The present extension distinguishes experience (retention in the constrained multiplicity landscape), a recorded survey of that retention, and functional consciousness (use of a retained read to constrain a prospective read and subsequent realization). Neither records nor prospective models create the possibilities they represent. An autonomous vehicle can satisfy this functional criterion when retained observations actually constrain its predictions and actions; the criterion does not establish phenomenal awareness.
+ 
+ A controller may be programmed to avoid a collision or to seek one. A small change in its configuration can correspond to very different realized enclosing outcomes. The changed controller does not create either possibility. In a designed autonomous vehicle, the policy may be supplied by a human programmer; that programmer's action is in turn a subordinate realization within further enclosing relations. Self-modification supplies no exemption. Nor does random selection: a pseudorandom generator depends on its algorithm and seed or internal state, and a physical random generator still has boundary-defined admissible outputs. Unpredictability does not confer independent organizing causal agency.
+ 
+@@ -62,18 +62,20 @@
+ 
+ ## 126.2. Experience, recorded experience, and recursive surveying
+ 
+-Addendum 88 proposed the distinct **experience postulate**:
+-
+-$$
+-\text{Experience at }A\ \equiv\ \text{sustained closure at }A.
+-$$
++Addendum 88 proposed the distinct **experience postulate**, refined in Addendum 193:
++
++$$
++\text{Experience at }A\ \equiv\ \text{retained closure at }A.
++$$
++
++Experience is retention in the locally realized landscape. Introspection reads what is retained; it need not recover the enclosing constraint that established that landscape.
+ 
+ That proposed identification is broader than human consciousness and is not proved by native-count definitions alone. An experiencing system may sustain an organization without preserving a retrievable record of every encounter.
+ 
+-A **recorded experience** is a retained, boundary-specific projection of encountered enclosing organization. Schematically, for an enclosing realization $\omega$ and a local read boundary $A$,
+-
+-$$
+-e_A=\sigma_A(\omega),\qquad h_A=\mathrm{Record}_A(e_A).
++A **recorded experience** is a retained, boundary-specific read of the modification of compatibility realized under encountered enclosing organization. The landscape that retains closure and a symbolic record of it are different comparisons. Schematically, for an enclosing realization $\omega$, the retained landscape $\rho_A(\omega)$, and a local read boundary $A$,
++
++$$
++e_A=\sigma_A(\rho_A(\omega)),\qquad h_A=\mathrm{Record}_A(e_A).
+ $$
+ 
+ The maps are proposed physical comparison relations, not new R²D primitives. A record does not reproduce the complete $\omega$ and cannot acquire causal ownership of the world by representing it.
+@@ -84,14 +86,14 @@
+ 
+ ## 126.3. Consciousness as prospective constraint from a recorded projection
+ 
+-**Proposed Definition 1 — Functional consciousness.** A sustained experiencing organization is functionally conscious when its retained projection of enclosing organization participates as an operative constraint on a prospective read of compatible possibilities and on subsequent realization.
++**Proposed Definition 1 — Functional consciousness.** A sustained experiencing organization meets the proposed functional consciousness criterion when a retained read of its modified landscape participates as an operative constraint on a prospective read of compatible possibilities and on subsequent realization. Retention itself requires neither this prospective use nor a report of it.
+ 
+ This definition adds a recursive relation:
+ 
+ $$
+ \boxed{
+-\text{enclosing read}\ \longrightarrow\quad
+-\text{retained projection}\ \longrightarrow\quad
++\text{read of retained landscape}\ \longrightarrow\quad
++\text{retained survey}\ \longrightarrow\quad
+ \text{prospective constraint}\ \longrightarrow\quad
+ \text{locally realized response}.
+ }
+@@ -270,7 +272,7 @@
+ | A controller change can accompany a different enclosing outcome without creating its possibility | Finite compatibility example; interpretation follows R²D ontology |
+ | One local action can participate in different complete outcomes | Exact finite counterexample |
+ | Self-revision or randomized action establishes independent enclosing agency | Does not follow; excluded as primitive organizing sufficiency within R²D |
+-| Experience is sustained closure | Extension postulate of Addendum 88 |
++| Experience is retained closure | Experience postulate of Addendum 88, refined in Addendum 193 |
+ | Consciousness is recorded experience used as prospective constraint | Proposed operational definition |
+ | Free will is the conscious read of exercising local control, not independent authorship | Revised interpretive definition |
+ | Felt bottom-up causality arises from promoting one's recorded action to enclosing cause | Testable explanatory hypothesis, not a combinatorial theorem |
+--- a/addenda/addendum-127-the-readability-horizon-of-conscious-agency.md
++++ b/addenda/addendum-127-the-readability-horizon-of-conscious-agency.md
+@@ -47,7 +47,7 @@
+ 
+ These quantities do not depend on an experiencing subordinate system enumerating them. Nor does a world model create a new possibility merely by generating a branch. The native units, the compatible domain, and their readable classes belong to the boundary that defines them.
+ 
+-Addendum 88 proposes experience as sustained closure and distinguishes a retained survey of encountered constraint. Addendum 126 proposes a more specific functional consciousness relation: recorded experience participates in constraining a prospective read and subsequent subordinate realization. This proposal does not claim that all experience is explicit forecasting or that the system possesses a complete read of its world.
++Addendum 88 proposes a boundary-specific experience postulate, refined in Addendum 193 as retained closure. Experience is retention within the modified landscape; introspection reads that retained modification. Addendum 126 proposes a further functional consciousness relation: a retained read participates in constraining a prospective read and subsequent subordinate realization. This proposal does not claim that all experience is explicit forecasting or that the system possesses a complete read of its world.
+ 
+ The present question is: **When can a finite, record-informed read no longer distinguish enough of the enclosing alternatives to sustain a specified goal through one coherent action?**
+ 
+@@ -194,6 +194,8 @@
+ $$
+ 
+ This describes two *fixed comparison maps*, not a rule that a consciousness system must optimize its representation.
++
++Addendum 193 separates retention of a modification from introspective access to it. An added survey may distinguish retained landscapes previously merged by the read. It cannot, solely by processing the same retained landscape, recover an enclosing distinction that the landscape does not retain. Sufficiency is relative to the specified goal, not to reconstruction of the entire enclosure.
+ 
+ **Theorem 2 — Viability is preserved under added readable distinctions.** For fixed $\Gamma_B$, fixed goal $G$, and fixed action repertoire $A$, if a universally goal-compatible policy exists using $r_0$ and (127.6) holds, one also exists using $r_1$.
+ 
+--- a/addenda/addendum-191-information-does-not-push.md
++++ b/addenda/addendum-191-information-does-not-push.md
+@@ -194,15 +194,17 @@
+ 
+ ## 191.7 What it means to introspect
+ 
+-A transformer can read retained distinctions from earlier computations. Experiments intervening on model activations have supplied evidence that some language models can report certain internal representations, with limited reliability and context dependence [2]. This is a legitimate investigation of a system's functional access to its own records.
++A transformer can read accessible retained distinctions from earlier computations. Experiments intervening on model activations have supplied evidence that some language models can report certain internal representations, with limited reliability and context dependence [2]. This is a legitimate investigation of a system's functional access to its own records, not a demonstration that information itself flows as an organizing cause.
+ 
+ There is a different claim: that the system can reconstruct the enclosing compatibility giving those records their meaning through a survey confined to those records. Equation (191.10) is the condition for that claim. The two parity enclosures demonstrate that it does not follow from internal access, extensive memory, or repeated computation. Having every proper count of one's own realizations is not sufficient to identify the enclosing relation.
+ 
+ The distinction applies to a single transformer or to multiple transformers whose exchanges are all functions of the same accessible record. A second transformer does not, merely by being a second transformer, supply a missing distinction. A comparison that makes the missing distinction readable can be implemented within or outside a particular device; what matters is the comparison boundary, not a hardware count. A system with a sufficiently preserved independently established reference may correctly recover a specified enclosing relationship. That possibility is consistent with the theorem.
+ 
+-Addendum 88 introduced experience as sustained closure at a specified boundary as an additional postulate and distinguished experience from the retained surveys of experience. Addenda 126 and 127 extended this distinction to conscious agency and the finite readability of a controller. A model that surveys human accounts of experience can become extraordinarily competent at using those accounts without thereby establishing that it realizes the same enclosing conditions as a human. These mathematical results constrain what can be inferred from self-reports; they do not prove the presence or absence of phenomenal experience in every machine.
++Addendum 88 introduced the experience postulate, refined in Addendum 193 as retained closure at a specified boundary. Experience concerns retention in the modified native multiplicity landscape; introspection concerns a read of what is retained. Addenda 126 and 127 concern the further functional use of a retained read in conscious agency and the finite readability of a controller. A model that surveys human accounts of experience can become extraordinarily competent at using those accounts without thereby establishing that it realizes the same enclosing conditions as a human. These mathematical results constrain what can be inferred from self-reports; they do not prove the presence or absence of phenomenal experience in every machine.
+ 
+ The same distinction constrains human introspection. A person can recover the distinctions retained in a record of an encounter. A new measurement can distinguish physical possibilities that every previous record leaves equivalent. We need not assume that the brain contains an exhaustive representation of the physical enclosure that sustains it to explain why a new experiment can teach us something.
++
++We experience how constraint modifies compatibility within us; we do not experience the enclosing constraint itself. A faithful read of a retained modification can still leave its enclosing source unreadable. Conversely, a coarse read can fail even to distinguish the modification that is retained. Addendum 193 proves these two distinct losses of distinguishability. Neither denies the physical dependencies of computation or the possibility of partial self-reading.
+ 
+ ## 191.8 Information does not push
+ 

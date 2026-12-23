@@ -1,0 +1,67 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/3] Built R2D193
+Build completed successfully.
+'R2D193.retained_landscape_changes' does not depend on any axioms
+'R2D193.retained_landscape_persists' does not depend on any axioms
+'R2D193.retained_next_changes' does not depend on any axioms
+'R2D193.closing_phase_equal' does not depend on any axioms
+'R2D193.return_without_retention' does not depend on any axioms
+'R2D193.transient_not_retained' does not depend on any axioms
+'R2D193.read_change_implies_landscape_change' does not depend on any axioms
+'R2D193.faithful_read_detects' does not depend on any axioms
+'R2D193.constant_read_does_not_detect' does not depend on any axioms
+'R2D193.retained_read_persists' does not depend on any axioms
+'R2D193.recovery_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D193.collision_blocks_recovery' does not depend on any axioms
+'R2D193.postprocess_collision' does not depend on any axioms
+'R2D193.read_recovery_implies_retained_recovery' does not depend on any axioms
+'R2D193.retained_and_read_recovery_compose' does not depend on any axioms
+'R2D193.repeated_read_cannot_refine' does not depend on any axioms
+'R2D193.count_cons' depends on axioms: [propext]
+'R2D193.count_append' depends on axioms: [propext]
+'R2D193.fiber_count_monotone' depends on axioms: [propext, Quot.sound]
+'R2D193.fiber_count_eq_iff' depends on axioms: [propext, Quot.sound]
+'R2D193.fiber_count_strict_iff' depends on axioms: [propext, Quot.sound]
+'R2D193.binary_count_partition' depends on axioms: [propext, Quot.sound]
+'R2D193.fiber_split' depends on axioms: [propext, Quot.sound]
+'R2D193.two_alternatives_merged' depends on axioms: [propext, Quot.sound]
+'R2D193.opposite_actions_block' does not depend on any axioms
+'R2D193.common_action_depends_only_on_retained' does not depend on any axioms
+'R2D193.profile_total' depends on axioms: [propext, Quot.sound]
+'R2D193.baseline_counts' does not depend on any axioms
+'R2D193.retained_counts' does not depend on any axioms
+'R2D193.retained_changes' does not depend on any axioms
+'R2D193.retained_episode' does not depend on any axioms
+'R2D193.transient_closes_but_not_retained' does not depend on any axioms
+'R2D193.same_total_all' does not depend on any axioms
+'R2D193.retained_undetected_by_total' does not depend on any axioms
+'R2D193.retained_detected_by_bias' does not depend on any axioms
+'R2D193.bias_reversal' does not depend on any axioms
+'R2D193.bias_nonzero' does not depend on any axioms
+'R2D193.enclosures_nodup' does not depend on any axioms
+'R2D193.enclosures_count' does not depend on any axioms
+'R2D193.exact_retained_counts' does not depend on any axioms
+'R2D193.exact_total_read_count' does not depend on any axioms
+'R2D193.exact_bias_read_count' does not depend on any axioms
+'R2D193.retained_same_source_ambiguity' does not depend on any axioms
+'R2D193.full_landscape_not_full_source' does not depend on any axioms
+'R2D193.two_equal_totals_different_landscapes' does not depend on any axioms
+'R2D193.total_cannot_recover_retention' does not depend on any axioms
+'R2D193.bias_recovers_retention' does not depend on any axioms
+'R2D193.complete_retention_can_guide_local' does not depend on any axioms
+'R2D193.coarse_read_cannot_guide_local' depends on axioms: [propext]
+'R2D193.bias_read_can_guide_local' does not depend on any axioms
+'R2D193.complete_retention_cannot_guide_enclosing' depends on axioms: [propext]
+'R2D193.introspection_cannot_guide_enclosing' depends on axioms: [propext]
+'R2D193.extra_comparison_recovers_source' does not depend on any axioms
+'R2D193.challenge_detectable_without_retention' does not depend on any axioms
+'R2D193.any_read_of_retained_pair' does not depend on any axioms
+'R2D193.extra_comparison_singleton' does not depend on any axioms
+'R2D193.full_read_ambiguity_not_local_failure' depends on axioms: [propext]
+PASS: 57 named theorems; no project-specific axioms or sorryAx.
+Four enclosing cases, two retained landscapes, one total read; 2 signed fibers and 4 joint singletons.
+Two retained episodes and two transient episodes checked.
+All selectors for the four-case model checked.
+32,768 fiber comparison / equality / strictness / split cases checked.
+256 reconstruction iff fiber-constancy cases checked.
+All independent finite checks passed.
