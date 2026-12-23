@@ -14,6 +14,10 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 The companion proves the two Koch limits directly and states the external satellite geometry and shrinking estimate explicitly. Lean 4.19.0 checked 135 named theorems and 24 application examples.
 
+**[What counts as one unit?](UnitResolution/README.md)** · [Research note](UnitResolution/Report.md) · [New proofs](UnitResolution/Index.md) · [Verification](UnitResolution/Verification.txt)
+
+The second companion to Addendum 187 fixes the compatible realizations and varies the unit of counting. Omitting a denominator-five rotation leaves four complete attachment histories. For connected, separated nests it also leaves four connected components in the fixed-period locus. Counting exactly four individual parameters requires a geometric argument. The new project checks that implication from Jaswal’s two bounds and gives examples showing what the counting relations alone permit. It adds 130 named theorems and 18 examples.
+
 ## Addendum 186 · Enclosing compatibility before compositional design
 
 [Lean project](Addendum186/README.md) · [Proof guide](Addendum186/Theorems.md) · [Theorem index](Addendum186/Index.md) · [Verification record](Addendum186/Verification.txt)

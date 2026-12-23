@@ -1,0 +1,13 @@
+import R2D187
+import Resolution.Analytic
+import Resolution.Bands
+import Resolution.Comparison
+import Resolution.Components
+import Resolution.Conclusion
+import Resolution.Counts
+import Resolution.Dichotomy
+import Resolution.EqualArea
+import Resolution.Packing
+import Resolution.Reading
+import Resolution.Strips
+import Resolution.Unit

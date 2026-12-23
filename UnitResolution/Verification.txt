@@ -1,0 +1,63 @@
+R²D Formal Foundations · What counts as one unit?
+Research companion to Addendum 187 · December 22, 2026
+
+All proof checking ran locally. Clean project build with Lean 4.19.0 and
+matching Mathlib, using Lake's --packages option for local dependencies.
+This run did not require downloading the online cache. The abbreviated
+commands in the log omit local override paths. With Elan, Git and Python
+3.10 or later the reproduction command from the project directory is
+
+python3 verify.py --get-cache
+
+12 new modules, 130 explicitly named theorems and 18 separate examples.
+The audit covers theorem declarations from all imported local modules.
+It counts generated helpers separately from the public source index.
+The three reported dependencies are the standard Lean axioms only.
+The proof of the geometric implication explicitly assumes the analytic
+bounds. See Resolution/Analytic.lean and Report.md.
+
+Clean build log
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build Resolution
+✔ [1834/1863] Built R2DPartI.Carry
+✔ [1835/1863] Built R2D187.Rotations
+✔ [1836/1863] Built R2D187.Nests
+✔ [1837/1863] Built R2DPartI.Boundary
+✔ [1838/1863] Built R2D187.Wakes
+✔ [1839/1863] Built R2D187.Coastline
+✔ [1840/1863] Built Resolution.Components
+✔ [1841/1863] Built R2D187.Recovery
+✔ [1842/1863] Built R2D187.Model
+✔ [1843/1863] Built R2DPartI.Inherited
+✔ [1844/1863] Built R2D187.Mandelbrot
+✔ [1845/1863] Built Resolution.Dichotomy
+✔ [1846/1863] Built R2D187.Continuum
+✔ [1847/1863] Built Resolution.Unit
+✔ [1848/1863] Built R2D187.Records
+✔ [1849/1863] Built R2D187.Topology
+✔ [1850/1863] Built R2D187.Omissions
+✔ [1851/1863] Built Resolution.Packing
+✔ [1852/1863] Built Resolution.Strips
+✔ [1853/1863] Built Resolution.Counts
+✔ [1854/1863] Built Resolution.Reading
+✔ [1855/1863] Built R2D187.Satellites
+✔ [1856/1863] Built Resolution.EqualArea
+✔ [1857/1863] Built Resolution.Analytic
+✔ [1858/1863] Built R2D187
+✔ [1859/1863] Built Resolution.Comparison
+✔ [1860/1863] Built Resolution.Bands
+✔ [1861/1863] Built Resolution.Conclusion
+✔ [1862/1863] Built Resolution
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Imported project modules including aggregate = 29
+Audited declarations including generated helpers = 504
+Declarations in the new modules including helpers = 204
+Dependency propext
+Dependency Quot.sound
+Dependency Classical.choice
+PASS. No project axioms or unexpected transitive proof dependencies.
+PASS. 12 new modules, 130 explicit theorems, 18 examples.
