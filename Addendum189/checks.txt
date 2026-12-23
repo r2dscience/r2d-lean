@@ -1,0 +1,8 @@
+Partitions through 7 atoms: 1155 nested pairs: 22207 direct table enumerations: 75
+Addendum 182: 216 triples; 90 admitted; {(0, 1): 15, (0, 2): 15, (0, 3): 15, (1, 2): 15, (1, 3): 15, (2, 3): 15}
+Probe indicators: exhaustive levels 1–6, series checks at level 400 passed.
+Unique integer scores computed to 100; all three binary pairings and the two-sign entropy checked.
+Finite rank coupling: 4096 size pairs checked, both directions.
+Prefix pairings and digit sums: 19489 integer profile pairs.
+Scale interval splits, Addendum 184 and changed counting unit passed.
+All finite checks passed.

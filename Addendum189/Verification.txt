@@ -1,0 +1,58 @@
+R²D Formal Foundations · Addendum 189 · Entropy as squared length
+23 December 2026
+
+Clean local run with Lean 4.19.0 and Mathlib v4.19.0
+Mathlib commit c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+The run used matching local dependency directories through Lake's --packages
+option. The verifier prints the commands without the local overrides path.
+To reproduce with network setup, run python3 verify.py --get-cache here.
+The named theorem count includes supporting lemmas in the library. Examples
+and the helper facts in Tests.lean are separate. The audit traverses all
+theorem declarations in the library, including generated helpers.
+
+The distance conclusion has the explicit premises in R2D189/Geometry.lean.
+The application to the external entropy cone is explained in Report.md.
+The digit integral limit assumes the stated convergent step approximations.
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2D189
+✔ [2322/2346] Built R2D189.Coupling
+✔ [2327/2346] Built R2D189.Counts
+✔ [2328/2346] Built R2D189.Calibration
+✔ [2329/2346] Built R2D189.Signs
+✔ [2330/2346] Built R2D189.Label
+✔ [2331/2346] Built R2D189.Tables
+✔ [2332/2346] Built R2D189.Probes
+✔ [2333/2346] Built R2D189.Support
+✔ [2334/2346] Built R2D189.Average
+✔ [2335/2346] Built R2D189.Independent
+✔ [2336/2346] Built R2D189.Digits
+✔ [2337/2346] Built R2D189.Vectors
+✔ [2338/2346] Built R2D189.LabelCost
+✔ [2339/2346] Built R2D189.Replication
+✔ [2340/2346] Built R2D189.Hilbert
+✔ [2341/2346] Built R2D189.Limit
+✔ [2342/2346] Built R2D189.Geometry
+✔ [2343/2346] Built R2D189.Witness
+✔ [2344/2346] Built R2D189.Agreement
+✔ [2345/2346] Built R2D189
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including aggregate = 20
+Audited theorems including generated helpers = 277
+Dependency propext
+Dependency Quot.sound
+Dependency Classical.choice
+PASS. No project axioms or unexpected transitive proof dependencies.
+PASS. 19 modules, 153 explicitly named library theorems, 14 examples.
+Partitions through 7 atoms: 1155 nested pairs: 22207 direct table enumerations: 75
+Addendum 182: 216 triples; 90 admitted; {(0, 1): 15, (0, 2): 15, (0, 3): 15, (1, 2): 15, (1, 3): 15, (2, 3): 15}
+Probe indicators: exhaustive levels 1–6, series checks at level 400 passed.
+Unique integer scores computed to 100; all three binary pairings and the two-sign entropy checked.
+Finite rank coupling: 4096 size pairs checked, both directions.
+Prefix pairings and digit sums: 19489 integer profile pairs.
+Scale interval splits, Addendum 184 and changed counting unit passed.
+All finite checks passed.

@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 189 · Entropy as squared length
+
+[Lean project](Addendum189/README.md) · [Proof guide](Addendum189/Report.md) · [Theorem index](Addendum189/Index.md) · [Verification record](Addendum189/Verification.txt)
+
+[Addendum 189](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-189-entropy-as-squared-length.html) derives the exact distance formula for nested readings under four explicit metric hypotheses. The proof allows unequal class sizes. The same comparison tests also give a family of power representations, so the count alone leaves the exponent open.
+
+Lean 4.19.0 checked 153 named theorems in 19 modules and 14 application examples. The [external model correspondence](Addendum189/Report.md#the-connection-to-the-adelic-cone) is a written argument. This companion is separate from the archived version 0.1.0 release.
+
 ## Addendum 187 · Even a Point Requires an Explanation
 
 [Lean project](Addendum187/README.md) · [Proof guide](Addendum187/Theorems.md) · [Theorem index](Addendum187/Index.md) · [Verification record](Addendum187/Verification.txt)
