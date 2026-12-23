@@ -1,0 +1,56 @@
+R²D Formal Foundations · Addendum 187
+Even a Point Requires an Explanation
+Local clean build · December 22, 2026
+
+Software by Josh E. Baker
+Canon source at r2dscience/r2d-canon-publication
+6ac67bbb3d4ef58cdf5fb2fe798c66693a36b3e3
+
+Toolchain and dependencies
+Lean 4.19.0 with matching Mathlib v4.19.0
+Mathlib revision in lake-manifest.json
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+Reproduce from the repository root with Elan, Git and Python 3.10 or later.
+
+python3 Addendum187/verify.py --get-cache
+
+The recorded local run used Lake's --packages option with preinstalled
+dependencies. The project was rebuilt in a clean directory without any
+project build output. The abbreviated commands below omit local paths.
+The network download step was unnecessary for this run.
+
+The index counts 135 explicit named theorems across 12 source modules.
+The aggregate import adds a thirteenth module. Tests.lean checks 24
+examples separately. The audit includes all theorem declarations emitted
+by project modules, including generated helpers. It reports the transitive
+axioms of public declarations and rejects unexpected dependencies in any
+theorem it checks. Theorem hypotheses remain visible in the source.
+In particular, no project axiom asserts the satellite diameter estimate.
+
+Clean build log
+
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2D187
+✔ [1718/1731] Built R2D187.Rotations
+✔ [1719/1731] Built R2D187.Nests
+✔ [1720/1731] Built R2D187.Model
+✔ [1721/1731] Built R2D187.Wakes
+✔ [1722/1731] Built R2D187.Mandelbrot
+✔ [1723/1731] Built R2D187.Coastline
+✔ [1724/1731] Built R2D187.Recovery
+✔ [1725/1731] Built R2D187.Records
+✔ [1726/1731] Built R2D187.Continuum
+✔ [1727/1731] Built R2D187.Omissions
+✔ [1728/1731] Built R2D187.Topology
+✔ [1729/1731] Built R2D187.Satellites
+✔ [1730/1731] Built R2D187
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including root = 13
+Theorem declarations including generated helpers = 237
+Declarations in that set with no axiom dependencies = 15
+PASS. No project logical axioms or proof dependencies outside propext, Quot.sound and Classical.choice.
+Audit matches.

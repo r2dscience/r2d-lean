@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 187 · Even a Point Requires an Explanation
+
+[Lean project](Addendum187/README.md) · [Proof guide](Addendum187/Theorems.md) · [Theorem index](Addendum187/Index.md) · [Verification record](Addendum187/Verification.txt)
+
+[Addendum 187](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-187-even-a-point-requires-an-explanation.html) distinguishes a complete period record from a complete sequence of satellite attachments. Under the geometric hypotheses in the addendum, any finite prefix still permits a continuum of points. [Corollary 187.3](Addendum187/R2D187/Recovery.lean#L104) gives the exact number left by one missing rotation. The [extension to arbitrary omissions](Addendum187/R2D187/Omissions.lean#L54) characterizes when the point remains identifiable.
+
+The companion proves the two Koch limits directly and states the external satellite geometry and shrinking estimate explicitly. Lean 4.19.0 checked 135 named theorems and 24 application examples.
+
 ## Addendum 186 · Enclosing compatibility before compositional design
 
 [Lean project](Addendum186/README.md) · [Proof guide](Addendum186/Theorems.md) · [Theorem index](Addendum186/Index.md) · [Verification record](Addendum186/Verification.txt)
