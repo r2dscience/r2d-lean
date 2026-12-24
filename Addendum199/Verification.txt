@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Pinned Mathlib: c44e0c8ee63ca166450922a373c7409c5d26b00b
++ lake --wfail build R2D199
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
+PASS: 12 examples.
++ lake env lean -DwarningAsError=true Audit.lean
+PASS: 57 named theorems; no sorryAx or project axioms.
+Transitive kernel dependencies: Classical.choice, Quot.sound, propext.
++ python checks.py
+PASS: 75 exact projected-set/maximal-continuation comparisons; 519 exact reference/Schur comparisons; numerical threshold, cycle, and thermal integral checks.
+The general threshold convergence and measure representation and physical mappings are stated in the manuscript and README.

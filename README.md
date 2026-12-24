@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 199 · What Does π Count in Physics?
+
+[Open the Lean project](Addendum199/README.md) · [Theorem index](Addendum199/Index.md) · [Verification record](Addendum199/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-199-what-does-pi-count-in-physics.html)
+
+This development proves exact projected-label counts, selection of three comparisons under projected redistribution, the quarter and unequal-resolution eighth, Schur-complement and reference-exchange identities, and the calibrated physical coefficient comparisons. The full thermal integral is mechanized via the occupancy series, Gamma moments, summable-integral interchange, and Mathlib's fourth-order zeta result. Lean 4.19.0 and pinned Mathlib checked 57 named theorems and 12 examples with only standard Lean axioms; independent tests cover 75 exact projected-set comparisons and 519 positive-definite quadratic reference comparisons. The continuum measure mappings and the physical horizon log-multiplicity identification retain the scope specified in the manuscript and README.
+
 ## Addendum 198 · π Before Radius
 
 [Open the Lean project](Addendum198/README.md) · [Theorem index](Addendum198/Index.md) · [Verification record](Addendum198/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-198-pi-before-radius.html)
