@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 200 · What Does the Gravitational Horizon Count?
+
+[Open the Lean project](Addendum200/README.md) · [Theorem index](Addendum200/Index.md) · [Verification record](Addendum200/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-200-what-does-the-gravitational-horizon-count.html)
+
+This development proves the exact elementary and reciprocal binomial multiplicity ratios, common-owner product comparison, normalized logarithmic count limit, reciprocal convergence under sublinear continuation bounds, and the coordinatewise replacement criterion for rectangular compatibility. Lean 4.19.0 and pinned Mathlib checked 28 named theorems and 10 examples with only standard Lean axioms; independent tests cover 1,014 exact integer comparisons and high-resolution counts at two thresholds. The receiving-count limit is inherited from Addenda 198–199. The physical identification of the logarithmic count and its unit reference at the gravitational horizon remain explicit conditions.
+
 ## Addendum 199 · What Does π Count in Physics?
 
 [Open the Lean project](Addendum199/README.md) · [Theorem index](Addendum199/Index.md) · [Verification record](Addendum199/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-199-what-does-pi-count-in-physics.html)

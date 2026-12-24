@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Pinned Mathlib: c44e0c8ee63ca166450922a373c7409c5d26b00b
++ lake --wfail build R2D200
+PASS: build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
+PASS: 10 examples.
++ lake env lean -DwarningAsError=true Audit.lean
+PASS: 28 named theorems. No sorryAx or project axioms.
+Transitive kernel dependencies: propext, Classical.choice, Quot.sound.
++ python checks.py
+PASS: 100 elementary integer ratios, 899 reciprocal integer ratios, 15 common-owner finite product ratios and high-resolution tests at thresholds 1 and 2.
+The receiving threshold-count limit, fixed multi-step limit and weighted Riemann sum are manuscript arguments; physical identification and unit reference remain hypotheses.
