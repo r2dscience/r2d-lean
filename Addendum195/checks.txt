@@ -1,0 +1,14 @@
+PASS  K = 3..64. 89,435 pairs, 178,870 triangles, exact profiles,
+      edge incidence, one-step winding, endpoint sampling ambiguity.
+PASS  K = 2..8, 1..5 roles. 72,079 marked profiles and their tables.
+PASS  8,127 tests of integer transport on finite clocks.
+      k = 3 survives every tested power of two and fails at K = 3.
+PASS  204 degree equations, 8,866 exact transports of root multisets.
+      sizes 2 and 3 admit k in [-1, 1].
+      sizes 2 and 4 admit k in [-2, -1, 1, 2].
+      sizes 6 and 9 admit k in [-3, -1, 1, 3].
+PASS  2,028 signed degree equations, 18,560 distinct-set transports,
+      7,605 coprime pairs of sizes for the two-transition criterion.
+PASS  4,352 direct and two-stage comparisons (2,688 strict),
+      round-trip duplicates and 48 ordered substitutions on the four-position clock.
+All finite checks passed. See the proof guide for the continuous arguments.

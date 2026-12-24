@@ -6,6 +6,16 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 195 · What Does the Hopf Fibration Count?
+
+[Lean project](Addendum195/README.md) · [Proof guide](Addendum195/Report.md) · [Theorem index](Addendum195/Index.md) · [Verification record](Addendum195/Verification.txt)
+
+[Addendum 195](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-195-what-does-the-hopf-fibration-count.html) asks how many readings can give the same internal comparison when a common reference is covered. In the continuous two-role model the Hopf map forgets that reference. Each fiber contains all common rotations of the occupied marks.
+
+[Theorem 195.4](Addendum195/R2D195/Multiplicity.lean) proves that a record of winding $k$ carries a continuous unordered collection of $r>0$ readings of winding $\ell$ exactly when $k\mid r\ell$. The proof derives the winding equation from the two charts. Every permitted size also admits [distinct readings](Addendum195/R2D195/Distinct.lean). For an exact reference and nonzero $k$, the minimum size is $|k|$.
+
+Lean 4.19.0 and Mathlib v4.19.0 check 68 named results and 26 examples. The proof guide identifies the geometric arguments supplied in the manuscript.
+
 ## Addendum 194 · Deniable computation
 
 [Lean project](Addendum194/README.md) · [Theorem index](Addendum194/Index.md) · [Verification record](Addendum194/Verification.txt)
