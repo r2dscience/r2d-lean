@@ -1,0 +1,12 @@
+✔ [2793/2804] Built R2D201.Redistribution
+✔ [2794/2804] Built R2D201.Transport
+✔ [2795/2804] Built R2D201.Conflict
+✔ [2796/2804] Built R2D201.Inverse
+✔ [2797/2804] Built R2D201.Triples
+✔ [2798/2804] Built R2D201.Chain
+✔ [2799/2804] Built R2D201.FirstHit
+✔ [2800/2804] Built R2D201.Readings
+✔ [2801/2804] Built R2D201.Attainment
+✔ [2802/2804] Built R2D201.Recognition
+✔ [2803/2804] Built R2D201
+Build completed successfully.

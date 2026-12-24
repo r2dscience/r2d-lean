@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 201 · Geometry, Matter, and Motion
+
+[Open the Lean project](Addendum201/README.md) · [Theorem index](Addendum201/Index.md) · [Verification record](Addendum201/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-201-geometry-matter-and-motion.html)
+
+How much can a table of pair counts tell us about occupancy and motion? The five theorems recover a cycle at the sharp compatibility bound, characterize elementary redistributions, show that complete reversal forces circulation, track what survives a change of boundary, and recognize the weighted family from pair counts. Lean 4.19.0 checked 123 public theorem declarations and 17 examples. The physical interpretation of occupancy as matter and the calibration of rulers and clocks remain separate.
+
 ## Addendum 200 · What Does the Gravitational Horizon Count?
 
 [Open the Lean project](Addendum200/README.md) · [Theorem index](Addendum200/Index.md) · [Verification record](Addendum200/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-200-what-does-the-gravitational-horizon-count.html)

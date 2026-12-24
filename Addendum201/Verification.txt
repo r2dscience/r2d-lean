@@ -1,0 +1,50 @@
+R²D ADDENDUM 201    /    VERIFICATION RECORD
+Geometry, Matter, and Motion
+Josh E. Baker  ·  24 December 2026  ·  Author-approved canon companion
+
+Build environment
+
+Lean 4.19.0, x86_64-unknown-linux-gnu, release 6caaee842e94
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Python 3.12.16, standard library, assertions enabled
+
+The final source files were copied into a fresh project directory with
+no Addendum 201 build products. Compiled dependencies were available
+locally. The pinned source and dependency metadata are in this project.
+A first-time dependency download was not part of the verification run.
+
+1. lake --wfail build R2D201
+   PASS   Ten proof modules and the root import built successfully.
+
+2. lake env lean -DwarningAsError=true Tests.lean
+   PASS   Seventeen examples. These check the five-mark table, occupied
+          locations, the smaller color class, forward and reverse traces,
+          current and color comparisons, the projected record and
+          departure counts, and the scaled four-mark inverse.
+
+3. lake env lean -DwarningAsError=true Audit.lean
+   PASS   123 public theorem declarations. See audit.txt for per-theorem
+          transitive dependencies. Only propext, Classical.choice and
+          Quot.sound occur, in various subsets or with no axioms.
+          No sorryAx and no additional project axioms were reported.
+
+4. python3 checks.py
+   PASS   Exhaustive support enumeration for n = 3, 4, 5, including
+          the empty family at each size. Of 65,808 families, 220 passed
+          the cycle tests. Independent generation agreed.
+          5,120 weighted signed cycles, n = 3 through 8.
+          33,088 returning direction lists from one fixed origin,
+          lengths 1 through 2n + 1, n = 3 through 8.
+          Successive restrictions through ten marks.
+          Nine-mark counterexample from (201.22).
+          See checks.txt for the exact enumeration totals.
+
+Interpretation
+
+The five mathematical results are grouped by statement in Index.md.
+The two numerical criteria of Theorem 201.5 use an input table formed
+from positive rational weights and jointly assigned binary readings.
+The numerical tests do not require the individual readings as inputs.
+The general theorems are proved in Lean. Enumeration checks finite
+instances. Physical identification, a selected history, clock and ruler
+calibration, and the Part I occupancy postulates remain separate.

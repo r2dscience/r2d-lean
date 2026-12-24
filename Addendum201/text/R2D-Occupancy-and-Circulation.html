@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R²D · One landscape, different histories</title>
+<style>
+:root {
+  --paper:#f5f4ed;--surface:#fffefa;--ink:#173134;--muted:#506364;--rule:#dbdfd6;
+  --teal:#07695f;--mint:#e0f1eb;--clay:#aa421d;--rust:#c04d22;--peach:#fae8db;
+  --serif:Georgia,"Times New Roman",serif;
+  font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);
+  font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+main{max-width:1180px;margin:auto;padding:clamp(20px,3vw,42px) clamp(14px,4vw,48px) 30px}
+.brand,.small{font-size:.71rem;line-height:1.4;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
+.brand{display:flex;align-items:center;gap:13px}
+.brand b{font:700 1.5rem/1 var(--serif);letter-spacing:-.04em}
+.brand i{width:32px;border-top:1px solid #94b2a5}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}
+h1{font-size:clamp(2.15rem,4.6vw,3.65rem);letter-spacing:-.042em;margin:.23em 0 .21em}
+header p{font-size:clamp(.94rem,1.55vw,1.065rem);color:var(--muted);margin-bottom:23px}
+.board{background:var(--surface);border:1px solid #d4d9cf;border-radius:18px;overflow:hidden;box-shadow:0 4px 22px #22343504}
+.toolbar{display:flex;gap:15px 20px;padding:16px 24px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+.examples{display:flex;gap:7px;flex-wrap:wrap}
+button{font:600 .858rem/1.3 system-ui,sans-serif;min-height:39px;border:1px solid #c1cbc4;color:var(--ink);background:var(--surface);border-radius:8px;cursor:pointer;padding:8px 13px;touch-action:manipulation}
+button:focus-visible{outline:3px solid #2763ad;outline-offset:2px}
+button:hover:enabled{background:#eef0eb}
+button:active:enabled{transform:translateY(1px)}
+button:disabled{cursor:default;color:#84918c;background:#f7f7f4;border-color:#e1e6df}
+.examples button[aria-pressed=true]{color:var(--teal);border-color:#8ebdb1;background:var(--mint)}
+#hideE{display:flex;gap:9px;align-items:center;justify-content:center;margin-left:auto;border-color:transparent;padding-inline:6px}
+.switch{display:inline-block;width:32px;height:19px;background:#d0d8d3;border-radius:20px;position:relative}
+.switch:before{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:white;left:3px;top:3px;box-shadow:0 1px 3px #122d2d44}
+#hideE[aria-pressed=true] .switch{background:var(--teal)}
+#hideE[aria-pressed=true] .switch:before{left:16px}
+.grid{display:grid;grid-template-columns:40% minmax(0,1fr)}
+.panel{padding:clamp(19px,2.3vw,31px);min-width:0}
+#landscape{border-right:1px solid var(--rule);display:flex;flex-direction:column}
+h2{display:flex;gap:12px;align-items:baseline;font-size:clamp(1.45rem,2.5vw,1.85rem);letter-spacing:-.028em}
+h2 .small{font-family:system-ui,sans-serif}
+#landscape .small{color:var(--clay)}
+.subtitle{color:var(--muted);font-size:.9rem;margin:9px 0 0}
+.graph{display:flex;align-items:center;justify-content:center;flex:1;min-width:0}
+svg{display:block;width:100%;max-width:384px;height:auto;overflow:visible}
+svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
+svg .place{font-weight:700;font-size:17px}
+svg .now{fill:#fffefa}
+svg .cut{font-size:15px;font-weight:650;fill:var(--muted)}
+svg .net{fill:var(--teal)}
+svg .center{font-family:var(--serif);font-size:49px;letter-spacing:-.04em;fill:var(--clay)}
+svg .caption{font-size:14px;font-weight:600;fill:var(--muted)}
+svg .count{font-size:14px;fill:var(--muted)}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto auto;gap:6px}
+.actions button{padding:9px 5px;min-height:41px;font-size:.84rem}
+.actions #undo,.actions #reset{padding-inline:10px}
+.actions #forward{background:var(--ink);color:white;border-color:var(--ink)}
+.actions #forward:hover{background:#305153}
+.tip{font-size:.82rem;line-height:1.45;color:var(--muted);margin-top:9px}
+#counts{display:flex;flex-direction:column}
+.tableWrap{margin:17px 0 12px}
+table{border-collapse:collapse;text-align:center;width:100%;table-layout:fixed;font-size:.93rem}
+th{font-weight:600}
+thead th{color:var(--muted);font-size:.79rem;line-height:1.18;padding:6px 0 10px;vertical-align:bottom}
+tr>*{padding:0}
+tr>*:nth-child(1){width:16%}
+tr>*:nth-child(2){width:13%}
+tr>*:nth-child(3){width:15%}
+tr>*:nth-child(4){width:25%}
+tr>*:nth-child(5){width:14%}
+tr>*:nth-child(6){width:17%}
+tbody tr{border-top:1px solid var(--rule)}
+tbody td,tbody th{height:40px}
+tbody tr.taken{background:var(--peach);color:var(--clay);border-top-color:transparent}
+tbody tr.taken+tr{border-top-color:transparent}
+tbody tr.taken>*:first-child{box-shadow:inset 3px 0 0 var(--rust)}
+tbody .activity{font-weight:700;color:var(--teal)}
+tbody .zero{color:var(--muted)}
+tbody tr.taken td:nth-child(2){font-weight:700}
+tfoot{border-top:1px solid #bac8be;font-size:.82rem}
+tfoot td,tfoot th{height:35px;font-weight:650}
+.reading{margin-top:auto;padding:16px 18px;background:var(--mint);border-radius:11px}
+.reading h3{font-size:clamp(1.22rem,2.15vw,1.48rem);color:#07594f;letter-spacing:-.024em}
+.reading p{margin-top:6px;font-size:.89rem;line-height:1.5;color:#204f49}
+.reading .countNote{padding-top:8px;margin-top:8px;border-top:1px solid #bddbd0}
+.path{background:#fafaf5;border-top:1px solid var(--rule);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px 18px;padding:15px 25px}
+#history{font-size:.93rem;font-weight:600;line-height:1.7;overflow-wrap:anywhere}
+#history .last{color:var(--clay)}
+#history i{color:#738583;font-weight:400;margin-inline:6px;font-style:normal}
+#stepCount{font-size:.84rem;color:var(--muted)}
+footer{font-size:.85rem;line-height:1.5;margin:14px 2px 0;color:var(--muted)}
+footer b{font-weight:700;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:980px){
+  .toolbar{padding:14px 18px;gap:10px}
+  .examples{gap:5px}
+  .examples button{padding:8px 10px;font-size:.82rem}
+  .panel{padding:18px}
+  .grid{grid-template-columns:41% minmax(0,1fr)}
+  .actions button,.actions #undo,.actions #reset{font-size:.8rem;padding:8px 6px}
+  .actions{grid-template-columns:1fr 1fr;gap:6px}
+  .actions #undo,.actions #reset{min-height:33px}
+  .path{padding:14px 18px}
+}
+@media(max-width:840px){
+  .toolbar{display:grid;grid-template-columns:1fr auto}
+  .examples{grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .toolbar>#hideE{grid-row:1;grid-column:2;padding:1px;min-height:28px}
+}
+@media(max-width:760px){
+  main{max-width:560px}
+  .grid{display:block}
+  #landscape{border-right:0;border-bottom:1px solid var(--rule)}
+  .examples{grid-template-columns:1fr 1fr}
+  .examples button{min-height:40px}
+  .panel,.toolbar{padding:17px}
+  .graph svg{max-width:336px}
+  .actions{grid-template-columns:1fr 1fr auto auto}
+  .actions button,.actions #undo,.actions #reset{min-height:39px;font-size:.8rem}
+  .path{grid-template-columns:1fr auto;gap:6px}
+  #history{grid-row:2;grid-column:1/-1}
+  .tableWrap{margin-top:12px}
+  thead th{font-size:.725rem}
+  table{font-size:.86rem}
+  .reading{padding:14px}
+  .reading p{font-size:.86rem}
+  .reading h3{font-size:1.32rem}
+}
+@media(max-width:390px){
+  main{padding-inline:9px}
+  .panel,.toolbar,.path{padding-inline:12px}
+  thead th{font-size:.68rem}
+  .actions button,.actions #undo,.actions #reset{font-size:.755rem;padding-inline:4px}
+  .examples button{padding-inline:3px;font-size:.79rem}
+}
+@media print{
+  main{padding:0}
+  .board{break-inside:avoid}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .actions,.toolbar,.tip{display:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><b>R²D</b><i></i>Counting experiment</div>
+    <h1>One landscape, different histories</h1>
+    <p>Five positions are possible. One is occupied. Can the occupancy return to its starting point while a net crossing remains?</p>
+  </header>
+  <article class="board" aria-label="Explore the five-position ring">
+    <div class="toolbar">
+      <span class="small">Try a record</span>
+      <div class="examples" role="group" aria-label="Choose a complete record">
+        <button id="tour" data-record="+++++" aria-pressed="false">One tour</button>
+        <button id="opposite" data-record="-----" aria-pressed="false">Opposite tour</button>
+        <button id="outback" data-record="+-" aria-pressed="false">Out and back</button>
+        <button id="detour" data-record="+++-+++" aria-pressed="false">Tour + detour</button>
+      </div>
+      <button id="hideE" aria-pressed="false"><span class="switch" aria-hidden="true"></span>Hide E</button>
+    </div>
+    <div class="grid">
+      <section class="panel" id="landscape">
+        <h2><span class="small">01</span>Possible positions</h2>
+        <p id="placeHint" class="subtitle">Each pair names a place where two marks can agree. The filled circle is occupied now.</p>
+        <figure class="graph">
+          <svg viewBox="0 0 394 355" role="img" id="ring" aria-label="Ring of five possible positions"></svg>
+        </figure>
+        <div class="actions" role="group" aria-label="Build a comparison record">
+          <button id="back" aria-label="Add a counterclockwise step">← Back</button>
+          <button id="forward" aria-label="Add a clockwise step">Forward →</button>
+          <button id="undo">Undo</button>
+          <button id="reset">Reset</button>
+        </div>
+        <p class="tip" id="stepHint">Forward adds a clockwise step. Back adds a reverse step. Undo removes the last step.</p>
+      </section>
+      <section class="panel" id="counts">
+        <h2><span class="small">02</span>What the record counts</h2>
+        <p class="subtitle">Now shows occupancy. Δ compares it with the start. Each departure counts one occurrence at its starting position.</p>
+        <div class="tableWrap">
+          <table aria-label="Occupancy, change in occupancy, occurrence counts and net crossings">
+            <thead><tr><th scope="col">Place</th><th scope="col">Now</th><th scope="col" aria-label="Change in occupancy">Δ</th><th scope="col">Departures</th><th scope="col">Cut</th><th scope="col">Net <i>J</i></th></tr></thead>
+            <tbody id="rows"></tbody>
+            <tfoot><tr><th scope="row">Total</th><td>1</td><td>0</td><td id="total">0</td><td></td><td></td></tr></tfoot>
+          </table>
+          <p class="tip">The cut follows each place clockwise. Net <i>J</i> counts clockwise crossings minus reverse crossings at that cut.</p>
+        </div>
+        <div class="reading" role="status" aria-atomic="true">
+          <h3 id="headline"></h3>
+          <p id="insight"></p>
+          <p class="countNote" id="coarseNote" hidden></p>
+          <span class="sr" id="announce"></span>
+        </div>
+      </section>
+    </div>
+    <div class="path">
+      <span class="small" id="pathLabel">Record</span>
+      <div id="history"></div>
+      <span id="stepCount"></span>
+    </div>
+  </article>
+  <footer><b>Try it.</b> Compare the two tours, then hide E. DE and EA become one place, DA. The full record stays intact as the visible record changes.</footer>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const full = ['DE','EA','AB','BC','CD'];
+const merged = ['DA','AB','BC','CD'];
+const presets = [...document.querySelectorAll('[data-record]')];
+let record = '', hide = false;
+const signed = x => x < 0 ? '−'+(-x) : x > 0 ? '+'+x : '0';
+function read(seq,coarse){
+  const places = coarse ? merged : full;
+  const n=places.length;
+  const project = u => coarse ? Math.max(0,u-1) : u;
+  const departures = Array(n).fill(0), crossings = Array(n).fill(0), fineCounts = Array(n).fill(0);
+  let u=0, trace=[0], total=0;
+  for (const sign of seq) {
+    const d=sign==='+'?1:-1;
+    const v=(u+d+5)%5;
+    const i=project(u), j=project(v);
+    fineCounts[i]++;
+    if (i!==j) {
+      departures[i]++;
+      crossings[d===1?i:j]+=d;
+      trace.push(j);
+      total++;
+    }
+    u=v;
+  }
+  const now=project(u);
+  const change=places.map((_,i)=>Number(i===now)-Number(i===0));
+  return {places,now,change,departures,crossings,trace,total,fineCounts,fineNow:u};
+}
+function draw(r){
+  const n=r.places.length, angle=2*Math.PI/n;
+  const point=(t,rad)=>[197+rad*Math.sin(t*angle),172-rad*Math.cos(t*angle)];
+  const xy=a=>a.join(' ');
+  let s='<circle cx="197" cy="172" r="117" fill="none" stroke="#bfcac4" stroke-width="3"/>';
+  for(let i=0;i<n;i++){
+    const j=r.crossings[i],mark=r.places[i][1];
+    if(j!==0){
+      const d=Math.sign(j);
+      const tip=point(i+.5+d*.038,117);
+      const base=point(i+.5-d*.054,117);
+      const width=7;
+      const vx=width*Math.sin((i+.5)*angle), vy=-width*Math.cos((i+.5)*angle);
+      s+='<path d="M '+xy(point(i,117))+' A117 117 0 0 1 '+xy(point(i+1,117))+'" fill="none" stroke="#087569" stroke-width="3.5"/>';
+      s+='<path d="M '+xy(tip)+' L '+xy([base[0]+vx,base[1]+vy])+' L '+xy([base[0]-vx,base[1]-vy])+' Z" fill="#087569"/>';
+    }
+    const label=mark+' '+signed(j);
+    const width= Math.max(48, label.length*8+14);
+    const [xx,y]=point(i+.5,153), x=Math.min(391-width/2,Math.max(3+width/2,xx));
+    s+='<rect x="'+(x-width/2)+'" y="'+(y-13)+'" rx="8" width="'+width+'" height="26" fill="'+(j?'#e0f1eb':'#eef0ea')+'"/>';
+    s+='<text x="'+x+'" y="'+(y+5)+'" class="cut '+(j?'net':'')+'">'+label+'</text>';
+  }
+  for(let i=0;i<n;i++){
+    const [x,y]=point(i,117), current=i===r.now;
+    if(current) s+='<circle cx="'+x+'" cy="'+y+'" r="29" fill="#fae8db" stroke="#d88968" stroke-width="1.2"/>';
+    s+='<circle cx="'+x+'" cy="'+y+'" r="23.5" fill="'+(current?'#aa421d':'#fffefa')+'" stroke="'+(current?'#aa421d':'#71847f')+'" stroke-width="1.8"/>';
+    s+='<text x="'+x+'" y="'+(y+6)+'" class="place '+(current?'now':'')+'">'+r.places[i]+'</text>';
+  }
+  s+='<text x="197" y="137" class="caption">Occupied now</text>';
+  s+='<text x="197" y="187" class="center">'+r.places[r.now]+'</text>';
+  s+='<text x="197" y="215" class="count">'+n+' possible places</text>';
+  el('ring').innerHTML=s;
+  el('ring').setAttribute('aria-label',n+' positions. Occupied now '+r.places[r.now]+'. Net crossings in order '+r.crossings.map(signed).join(', ')+'.');
+}
+function explain(r){
+  const origin=r.places[0],at=r.places[r.now],j=r.crossings[0],d=r.total-r.places.length*Math.abs(j);
+  if (!record.length) return ['One place is occupied','Start at '+origin+'. Choose One tour to return here after crossing every cut once.'];
+  if (!r.total) return ['A hidden comparison','The fine record has changed, but no visible boundary has been crossed. The visible occupancy stays at '+origin+'.'];
+  if (r.now) return ['The occupancy has shifted','One count leaves '+origin+' and appears at '+at+' between the first and last readings. The sum of the occupancy changes is zero.'];
+  if (!j) return ['Return without circulation','Every crossing is balanced by a reverse crossing at the same cut. The occupancy returns to '+origin+' and all net crossings cancel.'];
+  const suffix=d>0?' The other '+d+' crossings cancel in opposite pairs.':'';
+  return ['Same occupancy, net circulation','The occupancy returns to '+origin+'. Every place has Δ = 0, while every cut has J = '+signed(j)+'.'+suffix];
+}
+function render(){
+  const r=read(record,hide);
+  draw(r);
+  el('placeHint').textContent=hide?'Hiding E merges DE and EA into DA. The filled circle shows which gap contains the agreement.':'Each pair names a place where two marks can agree. The filled circle is occupied now.';
+  el('hideE').setAttribute('aria-pressed',String(hide));
+  presets.forEach(p=>p.setAttribute('aria-pressed',String(p.dataset.record===record)));
+  el('undo').disabled=!record.length;
+  el('reset').disabled=!hide&&!record.length;
+  el('rows').innerHTML=r.places.map((p,i)=>
+    '<tr class="'+(r.now===i?'taken':'')+'"><th scope="row">'+p+'</th><td>'+Number(r.now===i)+'</td><td>'+signed(r.change[i])+'</td><td>'+r.departures[i]+'</td><td>'+p[1]+'</td><td class="'+(r.crossings[i]?'activity':'zero')+'">'+signed(r.crossings[i])+'</td></tr>'
+  ).join('');
+  el('total').textContent=r.total;
+  const [title,detail]=explain(r);
+  el('headline').textContent=title;
+  el('insight').textContent=detail;
+  el('coarseNote').hidden=!hide;
+  el('coarseNote').textContent=hide ? 'DA combines DE and EA. '+(record.length?
+    'They account for '+r.fineCounts[0]+' of '+record.length+' fine departures. '+(r.total?'DA accounts for '+r.departures[0]+' of '+r.total+' visible departures.':'No visible departure has occurred.') :
+    'A step across E leaves the visible position unchanged.') : '';
+  el('announce').textContent='Occupied place '+r.places[r.now]+'. '+r.total+' visible departures.';
+  el('stepHint').textContent=hide?'Steps still use all five places. The fine reading is '+full[r.fineNow]+'. A crossing at E disappears from this table.':'Forward adds a clockwise step. Back adds a reverse step. Undo removes the last step.';
+  el('pathLabel').textContent=hide?'Visible record':'Record';
+  const h=r.trace.slice(-13);
+  el('history').innerHTML=(r.trace.length>13?'… <i>→</i>':'')+h.map((v,i)=>i===h.length-1?'<span class="last">'+r.places[v]+'</span>':r.places[v]).join('<i>→</i>');
+  el('stepCount').textContent=hide?r.total+' visible / '+record.length+' fine':record.length+(record.length===1?' step':' steps');
+}
+presets.forEach(p=>p.onclick=()=>{record=p.dataset.record;render()});
+el('forward').onclick=()=>{record+='+';render()};
+el('back').onclick=()=>{record+='-';render()};
+el('undo').onclick=()=>{record=record.slice(0,-1);render()};
+el('reset').onclick=()=>{record='';hide=false;render()};
+el('hideE').onclick=()=>{hide=!hide;render()};
+render();
+</script>
+</body>
+</html>

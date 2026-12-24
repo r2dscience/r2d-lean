@@ -1,0 +1,20 @@
+n=3: 16 supports tested, 4 rings.
+n=4: 256 supports tested, 24 rings.
+n=5: 65,536 supports tested, 192 rings.
+Total unweighted rings: 220
+n=3: recovered 112 weighted signed rings.
+n=4: recovered 656 weighted signed rings.
+n=5: recovered 3,904 weighted signed rings.
+n=6: recovered 64 weighted signed rings.
+n=7: recovered 128 weighted signed rings.
+n=8: recovered 256 weighted signed rings.
+Total weighted test cases: 5120
+n=3: 84 returning step lists from one origin, lengths 1 through 7.
+n=4: 170 returning step lists from one origin, lengths 1 through 9.
+n=5: 770 returning step lists from one origin, lengths 1 through 11.
+n=6: 1,824 returning step lists from one origin, lengths 1 through 13.
+n=7: 8,140 returning step lists from one origin, lengths 1 through 15.
+n=8: 22,100 returning step lists from one origin, lengths 1 through 17.
+Total closed records: 33088
+Equal pair counts, different admissible redistributions confirmed.
+All checks passed.
