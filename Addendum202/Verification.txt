@@ -1,0 +1,17 @@
+R²D Addendum 202 — verification record, December 24, 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Pinned Mathlib: c44e0c8ee63ca166450922a373c7409c5d26b00b
++ lake --wfail build R2D202
+PASS: build completed successfully (includes unchanged Addendum 200 dependency).
++ lake env lean -DwarningAsError=true Tests.lean
+PASS: 9 examples.
++ lake env lean -DwarningAsError=true Audit.lean
+PASS: all 18 new named theorems and the inherited quarter identity audited.
+No sorryAx or project-specific axioms. Transitive kernel dependencies:
+propext, Classical.choice, Quot.sound (see audit.txt).
++ python3 checks.py
+PASS: 370,356 explicit cyclic pairs, 63 exact squared count ratios,
+224 explicit joint-domain common-section cases, exhaustive 64 small relations,
+and five high-resolution receiving and excess-count comparisons.
+The geometric limit is inherited as a hypothesis. Physical horizon selection and
+absolute entropy calibration are not proved by the formal count theorems.

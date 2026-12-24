@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 202 · Recursive Replacement Before Gravitational Entropy
+
+[Open the Lean project](Addendum202/README.md) · [Theorem index](Addendum202/Index.md) · [Verification record](Addendum202/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-202-recursive-replacement-before-gravitational-entropy.html)
+
+These five counting theorems distinguish background symmetry, asymptotic suppression of complete-domain continuation defects, and exact receiving neutrality under recursive reclassification. A common admissible continuation supplies full native joint coverage without equal or independent extension multiplicities. The reclassified native logarithmic comparison inherits the receiving-count limit. Lean 4.19.0 checks 18 new named theorems and nine examples; independent checks cover 370,356 compatible cyclic pairs, 63 exact count ratios, 224 joint-domain cases and all 64 two-by-three relations. The Addendum 200 source dependency is included unchanged and is not counted as new theorems. The native domain selection, common section, physical horizon calibration and unit reference remain explicit conditions.
+
 ## Addendum 201 · Geometry, Matter, and Motion
 
 [Open the Lean project](Addendum201/README.md) · [Theorem index](Addendum201/Index.md) · [Verification record](Addendum201/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-201-geometry-matter-and-motion.html)

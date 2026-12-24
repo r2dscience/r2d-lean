@@ -1,0 +1,11 @@
+PASS: 370,356 explicit compatible cyclic pairs (m=2..64), both symmetries, all diagonals, equal marginal support within each domain, and 63 exact squared ratios.
+PASS: 224 explicit common-section joint-domain cases, arbitrary correlated extensions, exact receiving ratio.
+PASS: all 64 two-by-three relations; 16 fixed common sections; 49 full receiving images (section sufficient, not necessary).
+
+m         N_m(1)   native log   excess d=m   excess d=m^2
+    64           197   3.054324748   3.054324748    0.048089833
+   256           797   3.107216411   3.107216411    0.012161162
+  4096         12853   3.137556466   3.137556466    0.000766098
+ 65536        205861   3.141165610   3.141165610    0.000047931
+262144        823473   3.141294210   3.141294210    0.000011983
+PASS: native admission and logarithmic suppression checks (floating-point deficits). Limits are analytic, not numerical proofs.
