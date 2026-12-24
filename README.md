@@ -6,6 +6,16 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 197 · What Counts as One Event?
+
+[Lean project](Addendum197/README.md) · [Proof guide](Addendum197/Report.md) · [Theorem index](Addendum197/Index.md) · [Verification record](Addendum197/Verification.txt)
+
+[Addendum 197](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-197-what-counts-as-one-event.html) asks which readings belong to one occurrence and which comparisons can hold together at one reference. With two lists of three marks, the [matching of the middle marks](Addendum197/R2D197/Matching.lean) determines whether two or six strict orders are possible. Every pair can split equally in both cases.
+
+The project proves the [integer cancellation criterion](Addendum197/R2D197/Positive.lean), counts [all orders of the two-list comparison](Addendum197/R2D197/Extensions.lean), and gives an [exact test for exchanging continuations](Addendum197/R2D197/Splicing.lean). The [planar comparison](Addendum197/R2D197/Planar.lean) identifies the same rankings under bounded real projections. A physical clock requires a separate identification.
+
+Lean 4.19.0 and Mathlib v4.19.0 check 115 public theorems and 30 examples.
+
 ## Addendum 196 · Enclosing Compatibility Before Computational Construction
 
 [Lean project](Addendum196/README.md) · [Theorem index](Addendum196/Index.md) · [Verification record](Addendum196/Verification.txt)

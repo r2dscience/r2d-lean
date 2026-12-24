@@ -1,0 +1,51 @@
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2D197
+✔ [1310/1325] Built R2D197.Identification
+✔ [1311/1325] Built R2D197.Rank
+✔ [1312/1325] Built R2D197.Clock
+✔ [1313/1325] Built R2D197.Reference
+✔ [1314/1325] Built R2D197.Splicing
+✔ [1315/1325] Built R2D197.Alternative
+✔ [1316/1325] Built R2D197.Sweep
+✔ [1317/1325] Built R2D197.Positive
+✔ [1318/1325] Built R2D197.Matching
+✔ [1319/1325] Built R2D197.Planar
+✔ [1320/1325] Built R2D197.Extensions
+✔ [1321/1325] Built R2D197.Representation
+✔ [1322/1325] Built R2D197.Common
+✔ [1323/1325] Built R2D197.Retention
+✔ [1324/1325] Built R2D197
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+Modules including aggregate = 15
+Audited theorems including generated helpers = 296
+Dependency propext
+Dependency Quot.sound
+Dependency Classical.choice
+PASS. No project axioms or unexpected transitive proof dependencies.
+PASS. 14 modules, 115 explicitly named library theorems, 30 examples.
+Common settings. Scores are exact extension counts.
+  (1, 0)    (5, 3, 4, 4)  [30, 32, 34] ABC  [30, 32, 34] ABC
+  (-1, 0)   (3, 5, 4, 4)  [34, 32, 30] CBA  [34, 32, 30] CBA
+  (0, 1)    (4, 4, 5, 3)  [30, 32, 34] ABC  [30, 34, 32] ACB
+  (0, -1)   (4, 4, 3, 5)  [34, 32, 30] CBA  [34, 30, 32] BCA
+  (-2, 3)   (2, 6, 7, 1)  [30, 32, 34] ABC  [30, 38, 28] CAB
+  (2, -3)   (6, 2, 1, 7)  [34, 32, 30] CBA  [34, 26, 36] BAC
+Every pair splits 3–3 in both. ABC occurs 3 times in I and once in II.
+The neutral setting ties all three.
+M=1. Strict orders of II at settings also strict in I = 0.
+M=2. Strict orders of II at settings also strict in I = 4.
+M=3. Strict orders of II at settings also strict in I = 4.
+M=4. Strict orders of II at settings also strict in I = 6.
+n=2. Number of strict orders -> number of matchings {2: 2}
+n=3. Number of strict orders -> number of matchings {2: 2, 6: 4}
+n=4. Number of strict orders -> number of matchings {2: 2, 8: 10, 12: 12}
+n=5. Number of strict orders -> number of matchings {2: 2, 8: 6, 10: 16, 12: 12, 16: 52, 18: 8, 20: 24}
+n=6. Number of strict orders -> number of matchings {2: 2, 12: 38, 14: 4, 16: 40, 18: 36, 20: 140, 22: 88, 24: 144, 26: 188, 28: 40}
+n=7. Number of strict orders -> number of matchings {2: 2, 12: 18, 14: 36, 16: 28, 18: 36, 20: 84, 22: 40, 24: 432, 26: 268, 28: 772, 30: 960, 32: 1276, 34: 744, 36: 228, 38: 108, 40: 8}
+Joint test gives BAC. A common addition reverses its B versus A comparison.
+Disjoint history test passed. Splicing checked on 15 nonempty families.
+Exact certificates for 11,550 proposed strict rankings. 10,830 integer witnesses and 720 cancellations.
+All finite checks passed.
