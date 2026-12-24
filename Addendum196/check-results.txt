@@ -1,0 +1,14 @@
+Class routing: expanded matching + Hall + interval image checks: 5608
+Large weighted flow: 6 class vertices, 6 edges, perfectly routed 347376267711948586270712955026063723559809953996921692118372752023739388919809 histories
+Mixed radix: exhaustive histories 9840 balanced exact histories 1308
+Product n=2: component success=0.444444444, joint optimal success=0.666666667
+Product n=8: component success=0.0390184423, joint optimal success=0.346593507
+Product n=32: component success=2.31782002e-06, joint optimal success=0.0540481855
+Product n=128: component success=2.88614962e-23, joint optimal success=0.000106488883
+Product n=256: component success=8.32985961e-46, joint optimal success=4.11560026e-08
+Balanced n=256: boundary labels= 5768658823449206338089748357862286887740211701975162032608436567264518750790 histories= 1962972878402652006659125952851806767152267452862561560612174093729151732213640474522990283985676689007173687050240 count bit length= 380
+Balanced n=256: roundtrip sample checks 2000
+DFA source/target rank-unrank paired checks: 1022
+DFA n=256: exact count 2453658051445837370772407234180462689510866863081679711683103770169600 sample paired rank-unrank checks 1000
+Local access obstruction: all 16 deterministic strategy pairs checked
+Elapsed seconds (diagnostic only): 1.346

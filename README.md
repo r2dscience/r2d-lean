@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 196 · Enclosing Compatibility Before Computational Construction
+
+[Lean project](Addendum196/README.md) · [Theorem index](Addendum196/Index.md) · [Verification record](Addendum196/Verification.txt)
+
+[Addendum 196](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-196-enclosing-compatibility-before-computational-construction.html) develops the finite replacement criterion into a constructive conditional method. The proofs establish coherent common-rank transport, optimal fiber matching and its deficit, the higher capacity of joint replacement, balance of the constrained native domain, and the obstruction to independent local replacement.
+
+Lean 4.19.0 and Mathlib v4.19.0 checked 24 named theorems with only standard Lean axioms. Independent checks cover 5,608 weighted class allocations, small exhaustive mixed-radix and finite-state domains, and sampled large-domain replacements. The math and tests do not verify the entire algorithm implementation or prove cryptographic security.
+
 ## Addendum 195 · What Does the Hopf Fibration Count?
 
 [Lean project](Addendum195/README.md) · [Proof guide](Addendum195/Report.md) · [Theorem index](Addendum195/Index.md) · [Verification record](Addendum195/Verification.txt)

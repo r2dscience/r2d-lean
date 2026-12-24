@@ -1,0 +1,15 @@
+R²D Addendum 196 — formal verification record
+Date: 2026-12-23
+Lean: 4.19.0 (commit 6caaee842e94)
+mathlib: v4.19.0 (c44e0c8ee63ca166450922a373c7409c5d26b00b)
+Locally compiled R2D196.lean with -DwarningAsError=true and emitted its .olean
+using existing pinned toolchain and mathlib cache.
+Imported module into Audit.lean and evaluated #print axioms on all 24 named theorems.
+No warnings, errors, sorryAx or nonstandard axiom dependencies; permitted standard
+Lean axioms are propext, Quot.sound and Classical.choice. One result is axiom-free.
+Fresh networked Lake dependency download was not attempted.
+The local test run of checks.py passed all assertions; see check-results.txt.
+Proof scope is the conditional finite mathematics described in Index.md.
+The Python max-flow and rank implementations are tested, not machine-verified in Lean.
+Nothing here verifies a real cryptographic security game.
+Status: author-approved for canon publication; separately published Lean companion.
