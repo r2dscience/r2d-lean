@@ -1,0 +1,24 @@
+R²D Addendum 203 verification — 2026-12-24
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b
+Command: lake --wfail build R2D203
+✔ [2794/2795] Built R2D203
+Build completed successfully.
+Command: lake env lean -DwarningAsError=true Tests.lean
+Exit 0 (12 examples).
+Command: lake env lean -DwarningAsError=true Audit.lean
+Exit 0 (29 named theorem axiom audits).
+Only standard Lean axioms: propext, Classical.choice, Quot.sound.
+No sorry, admit or custom axiom declaration in Lean sources.
+N=2 partitions=2 shift-stable=2 all-permutation-stable=2
+N=3 partitions=5 shift-stable=2 all-permutation-stable=2
+N=4 partitions=15 shift-stable=3 all-permutation-stable=2
+N=5 partitions=52 shift-stable=2 all-permutation-stable=2
+N=6 partitions=203 shift-stable=4 all-permutation-stable=2
+N=7 partitions=877 shift-stable=2 all-permutation-stable=2
+N=8 partitions=4140 shift-stable=4 all-permutation-stable=2
+Partitions tested: 5294
+Refinement intervals: 4566; prime covers: 2239
+Joint pair/triple count and continuation checks: 5832
+Arithmetic extensions: 1999; nonzero increments: 333; prime types: 303
+All finite checks passed.

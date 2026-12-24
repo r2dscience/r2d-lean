@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 203 · Primes Before Arithmetic Entropy
+
+[Open the Lean project](Addendum203/README.md) · [Theorem index](Addendum203/Index.md) · [Verification record](Addendum203/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-203-primes-before-arithmetic-entropy.html)
+
+Five counting theorem groups, 29 named theorems, 12 checked examples and independent finite enumerations. Prime logarithmic atoms coincide with elementary replacement indices in the complete shift-stable cyclic classification lattice; shared and joint counts are governed by GCD and LCM. Extending the joint arithmetic recurrence recovers the von Mangoldt increments and the second Chebyshev function. The cyclic admission model is explicit, and the classical arithmetic identities are not new prime-distribution theorems.
+
 ## Addendum 202 · Recursive Replacement Before Gravitational Entropy
 
 [Open the Lean project](Addendum202/README.md) · [Theorem index](Addendum202/Index.md) · [Verification record](Addendum202/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-202-recursive-replacement-before-gravitational-entropy.html)

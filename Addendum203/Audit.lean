@@ -1,0 +1,31 @@
+import R2D203
+
+#print axioms R2D203.entropy_mul
+#print axioms R2D203.entropy_injective_pos
+#print axioms R2D203.prime_entropy_atom
+#print axioms R2D203.entropy_prime_sum
+#print axioms R2D203.shift_many
+#print axioms R2D203.stable_period
+#print axioms R2D203.stable_reduce
+#print axioms R2D203.recurrence_classification
+#print axioms R2D203.residue_shift
+#print axioms R2D203.residue_return
+#print axioms R2D203.residue_period_unique
+#print axioms R2D203.refinement_iff_dvd
+#print axioms R2D203.residue_readings_count
+#print axioms R2D203.prime_index_replacement
+#print axioms R2D203.refinement_log
+#print axioms R2D203.prime_history_unique
+#print axioms R2D203.joint_mem_iff
+#print axioms R2D203.joint_count
+#print axioms R2D203.shared_multiplicity
+#print axioms R2D203.coprime_full_pairing
+#print axioms R2D203.shared_greatest
+#print axioms R2D203.full_pairing_iff_coprime
+#print axioms R2D203.R_pos
+#print axioms R2D203.R_dvd_iff
+#print axioms R2D203.prime_pow_dvd_R
+#print axioms R2D203.R_nonprimepow_step
+#print axioms R2D203.R_primepow_step
+#print axioms R2D203.arithmetic_entropy_increment
+#print axioms R2D203.arithmetic_entropy_growth

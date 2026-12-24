@@ -1,0 +1,12 @@
+N=2 partitions=2 shift-stable=2 all-permutation-stable=2
+N=3 partitions=5 shift-stable=2 all-permutation-stable=2
+N=4 partitions=15 shift-stable=3 all-permutation-stable=2
+N=5 partitions=52 shift-stable=2 all-permutation-stable=2
+N=6 partitions=203 shift-stable=4 all-permutation-stable=2
+N=7 partitions=877 shift-stable=2 all-permutation-stable=2
+N=8 partitions=4140 shift-stable=4 all-permutation-stable=2
+Partitions tested: 5294
+Refinement intervals: 4566; prime covers: 2239
+Joint pair/triple count and continuation checks: 5832
+Arithmetic extensions: 1999; nonzero increments: 333; prime types: 303
+All finite checks passed.
