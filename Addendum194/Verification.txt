@@ -1,0 +1,43 @@
+R²D Addendum 194 — Local publication verification, December 23, 2026
+Author-approved companion. Pinned Lean 4.19.0 and Mathlib v4.19.0 dependencies; direct local Lean invocations using the installed dependency cache. No fresh networked Lake download.
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS: clean source compile with warnings as errors.
+'R2D194.deficit_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.hall_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.deficit_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.padded_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.padded_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.exception_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.optimal_exception_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.deficit_le_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.inl_admitted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.event_deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.partial_matching_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.optimal_partial_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.mem_visible' depends on axioms: [propext, Quot.sound]
+'R2D194.visible_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.visible_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.optimal_view_count_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.no_total_strict_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.counter_success_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.counter_failure_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.one_exception_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D194.min_add_bound' depends on axioms: [propext, Quot.sound]
+'R2D194.chain_failure_bound' depends on axioms: [propext, Quot.sound]
+'R2D194.joint_retains_label' depends on axioms: [propext, Quot.sound]
+'R2D194.joint_card' depends on axioms: [propext, Quot.sound]
+'R2D194.same_left_projection' does not depend on any axioms
+'R2D194.same_right_projection' does not depend on any axioms
+'R2D194.parity_disjoint' does not depend on any axioms
+'R2D194.correct_transcripts_disjoint' does not depend on any axioms
+'R2D194.conditional_test_bound' depends on axioms: [propext, Quot.sound]
+'R2D194.recovery_error_count_bound' depends on axioms: [propext, Quot.sound]
+PASS: 30 named theorems; no project-specific axioms or sorryAx.
+3x3 graphs: 512 ; deficiency histogram: {0: 247, 1: 231, 2: 33, 3: 1}
+Minimum total variation: 512 graphs, including 343 with no empty source row
+Four-realization obstruction: deficit = 1; optimum = 3
+Chain-size / advance checks: 2303
+Counter checks: exact cyclic permutation and directed loss at 1, 2, 3, 8, 16 bits
+Joint parity: identical marginals, disjoint joint relation
+Scaled common-decoder inequalities: 7100
+All tests passed.

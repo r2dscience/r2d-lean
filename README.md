@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 194 · Deniable computation
+
+[Lean project](Addendum194/README.md) · [Theorem index](Addendum194/Index.md) · [Verification record](Addendum194/Verification.txt)
+
+[Addendum 194](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-194-deniable-computation.html) applies enclosing continuation profiles to admissible replacement accounts. The finite Hall criterion, optimal matching deficit, directed replacement capacity, dependent product comparison, and conditional correctness/recovery results are checked in Lean 4.19.0 and Mathlib v4.19.0. All 30 named theorems passed the standard-axiom audit. Independent checks cover all 512 three-by-three compatibility relations, 2,303 chain-size/advance comparisons, and 7,100 common-decoder inequalities. The finite model does not establish cryptographic efficiency, security or the reported Note 129 construction.
+
 ## Addendum 193 · Experience is retained closure
 
 [Lean project](Addendum193/README.md) · [Theorem index](Addendum193/Index.md) · [Verification record](Addendum193/Verification.txt) · [Approved alignment record](Addendum193/alignment/Alignment.md)

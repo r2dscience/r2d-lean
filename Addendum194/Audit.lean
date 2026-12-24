@@ -1,0 +1,32 @@
+import R2D194
+
+#print axioms R2D194.deficit_le_iff
+#print axioms R2D194.hall_exact
+#print axioms R2D194.deficit_zero_iff
+#print axioms R2D194.padded_neighbors
+#print axioms R2D194.padded_card
+#print axioms R2D194.exception_budget_iff
+#print axioms R2D194.optimal_exception_budget
+#print axioms R2D194.deficit_le_size
+#print axioms R2D194.inl_admitted_iff
+#print axioms R2D194.event_deficit_bound
+#print axioms R2D194.partial_matching_upper
+#print axioms R2D194.optimal_partial_matching
+#print axioms R2D194.mem_visible
+#print axioms R2D194.visible_upper
+#print axioms R2D194.visible_attainment
+#print axioms R2D194.optimal_view_count_gap
+#print axioms R2D194.no_total_strict_advance
+#print axioms R2D194.counter_success_card
+#print axioms R2D194.counter_failure_card
+#print axioms R2D194.one_exception_binary
+#print axioms R2D194.min_add_bound
+#print axioms R2D194.chain_failure_bound
+#print axioms R2D194.joint_retains_label
+#print axioms R2D194.joint_card
+#print axioms R2D194.same_left_projection
+#print axioms R2D194.same_right_projection
+#print axioms R2D194.parity_disjoint
+#print axioms R2D194.correct_transcripts_disjoint
+#print axioms R2D194.conditional_test_bound
+#print axioms R2D194.recovery_error_count_bound
