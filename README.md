@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 198 · π Before Radius
+
+[Open the Lean project](Addendum198/README.md) · [Theorem index](Addendum198/Index.md) · [Verification record](Addendum198/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-198-pi-before-radius.html)
+
+This development counts a symmetric binary landscape before assigning a geometric radius. It formalizes the finite fibers, binomial/Wallis limits, Gamma coefficients, shell derivatives, recursive redistribution, and conditional Keplerian shell–area identities. Lean 4.19.0 and pinned Mathlib checked 54 named theorems and nine examples; only standard Lean axioms occur. The full threshold Riemann-sum convergence and product/layer-measure argument are given in the manuscript. See the README for reproducibility and scope.
+
 ## Addendum 197 · What Counts as One Event?
 
 [Lean project](Addendum197/README.md) · [Proof guide](Addendum197/Report.md) · [Theorem index](Addendum197/Index.md) · [Verification record](Addendum197/Verification.txt)

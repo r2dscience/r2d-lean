@@ -1,0 +1,8 @@
++ lake env lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ lake --wfail build R2D198
+Build completed successfully.
++ lake env lean -DwarningAsError=true Tests.lean
++ lake env lean -DwarningAsError=true Audit.lean
+PASS: 54 named theorems audited; no sorryAx or project axioms.
+Transitive kernel dependencies: Classical.choice, Quot.sound, propext
