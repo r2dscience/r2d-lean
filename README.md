@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 205 · Recursive Replacement Before Arithmetic Cancellation
+
+[Open the Lean project](Addendum205/README.md) · [Theorem index](Addendum205/Index.md) · [Verification record](Addendum205/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-205-recursive-replacement-before-arithmetic-cancellation.html)
+
+Nine finite counting theorem groups, 44 named theorems and 18 checked examples. The project establishes exact signed divisor and incidence neutrality, the restricted carry recursion and prime transport, quotient closure and the sharp concentration obstruction, and the exact quotient inverse and response criterion. The asymptotic discussion is separate: the RH-equivalent amplitude bound remains unresolved. Independent checks verify 6,000 restricted divisor identities, 27,642 prime transport relationships and the ten-million-boundary carry on 6,323 quotient states.
+
 ## Addendum 203 · Primes Before Arithmetic Entropy
 
 [Open the Lean project](Addendum203/README.md) · [Theorem index](Addendum203/Index.md) · [Verification record](Addendum203/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-203-primes-before-arithmetic-entropy.html)

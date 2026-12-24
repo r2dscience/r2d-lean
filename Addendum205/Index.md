@@ -1,0 +1,19 @@
+# Addendum 205: proof index
+
+The 44 named declarations in R2D205.lean are finite counting theorems. All of the results below use actual finite domains, integer signs, or natural-number comparisons. The analytic sections of the manuscript are not formalized in Lean.
+
+| Manuscript | Lean theorem declarations | Formal scope |
+|---|---|---|
+| 205.1; (205.3), (205.5) | `sign_insert`, `cube_neutral`, `moebius_divisor_neutral`, `restricted_multiplicative`, `smooth_mul`, `smooth_prime_power`, `restricted_divisor_prime_power`, `restricted_divisor_neutral`, `divisor_incidence`, `weighted_smooth_identity` | Exact signed cube and restricted Möbius divisor count; the convolution identity is the actual arithmetic function, with smoothness predicate specifying all prime factors divide the reference. Count incidences by receiving label or occurrence. |
+| 205.2; (205.7), (205.8) | `coverage_iff`, `prime_complement`, `min_unmatched` | Minimal unused multiplier premise, joint coverage iff the reference fits; actual parity reversal when prime index is coprime; pairing two sign counts leaves their absolute difference. |
+| 205.3; upper bound in (205.11) | `residue_renewal` | For positive period m coprime to stride P, every block of m visits contains a multiple of m. Specialize m=q². The infinite CRT-tail sharpness proof is in the manuscript. |
+| 205.4; (205.12)–(205.14) | `carry_formula`, `signed_carry_balance`, `D_filter`, `quotient_incidence`, `split_one`, `carry_recursion`, `carry_closed_recursion`, `matching_capacity` | Actual restricted weights obtained by specializing the generic signed weight; exact weighted incidence and carry recursion. Finite matching capacity lemma for (205.16) with injective pairs into a finite target set. |
+| 205.5; (205.18)–(205.19) | `quotient_compose`, `quotient_closed`, `quotient_card_bound` | Positive quotient closure and the exact 2 floor(sqrt N) state bound. |
+| 205.6; (205.20) | `transport_telescope`, `carry_transport_difference`, `restricted_difference`, `shifted_sum`, `D_retain_prime`, `W_retain_prime`, `C_retain_prime`, `carry_prime_power_telescope` | Finite difference and telescoping, actual Möbius weights with new prime not dividing P, reindex q-multiples, exact D/W/C transport. The smooth-count transport follows from W = smoothCount. |
+| 205.8; (205.24)–(205.25) | `projection_preserves_signed_mass`, `large_class_one`, `large_class_N`, `large_class_zero`, `large_prime_product_class` | Push-forward preserves signed count; actual subset-product quotient at large-prime block classified by cardinality; signed weight at N, 1, 0. The last theorem in fact requires only that each index is in (N/2,N]. |
+| 205.8; (205.26) | `quotient_antichain` | Distinct divisibility-comparable indices cannot have the same positive quotient. |
+| 205.9; (205.28)–(205.29) | `response_bound`, `response_attains`, `product_incidence`, `quotient_inverse`, `quotient_inverse_grouped` | Exact inverse of quotient forcing using Möbius divisor neutrality; grouping by quotient; sharp finite absolute response for integer readings. The same triangle-inequality argument covers real readings in the prose. |
+
+The following parts are explicitly not machine checked: Chebyshev estimates and primorial asymptotics; the CRT-tail lower bound on the maximal squarefree renewal run; the unsigned squarefree asymptotic; the growth estimates for the number of smooth integers, amplification factor, overresolution obstruction, large-prime multiplicity, or operation count; and the classical analytic equivalence to RH. The theorem statements do not use any conjectural cancellation estimate. An RH-scale bound on the carry or on J remains open in this study.
+
+Audit.lean prints the axioms of every named theorem in this index. Tests.lean checks selected consequences; checks.py separately tests finite arithmetic counts and the quotient-state algorithm. Neither set of examples is used to assume the theorems.

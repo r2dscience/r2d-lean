@@ -1,0 +1,23 @@
+Restricted signed divisor identities: 6000
+Renewal witness: 1 2 1 Counter({-1: 2, 1: 1, 0: 1}) signed= -1
+Renewal witness: 2 3 29 Counter({-1: 5, 1: 3, 0: 1}) signed= -2
+Renewal witness: 6 5 3031 Counter({-1: 13, 1: 11, 0: 1}) signed= -2
+Renewal witness: 30 7 8311 Counter({-1: 30, 1: 18, 0: 1}) signed= -12
+Renewal witness: 210 11 602911 Counter({1: 65, -1: 55, 0: 1}) signed= 10
+Renewal witness: 2310 13 3899281 Counter({-1: 92, 1: 76, 0: 1}) signed= -16
+N, monitored P, states, smooth incidence, receiving signed, carry
+1000 30 62 86 -78 164
+10000 210 199 338 -329 667
+100000 2310 631 1197 -1192 2389
+1000000 30030 1999 4106 -4101 8207
+10000000 510510 6323 13389 -13646 27035
+Direct quotient-state comparisons: 2891
+Prime transport checks: 27642
+N, states, M, absolute quotient imbalance, number of large primes
+100 19 1 17 10
+1000 62 2 82 73
+10000 199 -23 347 560
+100000 631 -48 1114 4459
+1000000 1999 212 4162 36960
+Quotient incomparability checks: 1111100
+All finite checks passed.
