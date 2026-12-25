@@ -1,0 +1,35 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [1792/1804] Built R2D209.Alignment
+✔ [1797/1810] Built R2D209.Fibers
+✔ [1800/1810] Built R2D209.Exchange
+✔ [1801/1810] Built R2D209.Hopf
+✔ [1802/1810] Built R2D209.Grid
+✔ [1803/1810] Built R2D209.Marks
+✔ [1804/1810] Built R2D209.Lift
+✔ [1805/1810] Built R2D209.Winding
+✔ [1806/1810] Built R2D209.Focus
+✔ [1807/1810] Built R2D209.Kepler
+✔ [1808/1810] Built R2D209.Charts
+✔ [1809/1810] Built R2D209
+Build completed successfully.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+All regression examples passed.
+141 named theorem declarations audited.
+Dependencies across the full audit: Classical.choice, Quot.sound, propext.
+Independent mark pairs tested: 89,439 (resolutions 2 through 64).
+Ordinary records tested: 89,439. Each has exactly two lifts.
+40,401 loop pairs reduced. Only zero or common order-two carry survives.
+Exact ellipse evaluations: 1,248. Separate squares lose the relative sign.
+All finite checks passed.
+
+Kepler samples: 16 fine pairs, 8 ordinary records, 4 separate reports.
+Starting weights for the same separate report: 4 or 16. Full sum: 40.
+22,880 ordinary records: both individual shifts descend, neither reset descends.
+46,916 one-role update rules: the half-turn condition is exact.
+3,916 pairs of ordinary records: two crossed results per pair.
+1,099 labeled graphs on 1 through 5 vertices: relative sign count verified.
+1,456 fixed retained records: every compatible extension corresponds bijectively.
+769 block pairs: two relative registrations at each unrestricted merge.
+14 Kepler scales: identical ordinary returns for both choices of reversal.
+All exact finite checks passed.
+

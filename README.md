@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 209 · Recursive Orbital Replacement and the Hopf Fibration
+
+[Open the Lean project](Addendum209/README.md) · [Proof index](Addendum209/PROOFS.md) · [Verification record](Addendum209/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-209-recursive-orbital-replacement-and-the-hopf-fibration.md)
+
+What returns after one orbit? Reversing one recurrence mark changes the opening count from four to sixteen. Reversing both preserves the entire position record. A new partner can distinguish the two presentations of the same marked orbit. The addendum determines when each mark must survive separately and relates that requirement to the Hopf fibration across the completed planar family.
+
+The 11 Lean modules contain 141 named theorems and supporting lemmas. All 32 regression examples passed. Lean checks the counts, sampling bounds, Hopf fibers, chart changes, winding equation for lifted transitions and continuous transport. The manuscript gives the global gluing argument and the physical interpretation of the receiving measure.
+
 ## Addendum 208 · Multiplicity Before Gravitational Area
 
 [Open the Lean project](Addendum208/README.md) · [Proof index](Addendum208/PROOFS.md) · [Verification record](Addendum208/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-208-multiplicity-before-gravitational-area.md)
