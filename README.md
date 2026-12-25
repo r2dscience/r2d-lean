@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 207 · Occupancy Before Observation
+
+[Open the Lean project](Addendum207/README.md) · [Proof index](Addendum207/PROOFS.md) · [Verification record](Addendum207/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-207-occupancy-before-observation.md)
+
+Which joint readings survive recursive replacement? Two catalogs of three orbits can agree on every pair count and on the mean area while sharing no triangle area. The proofs give an exact recovery test, sharp error bounds and the attainable parity and reversal means for odd and even numbers of peers. The audit covers 160 named theorems and supporting lemmas in 13 modules, including four adaptations of Addendum 206. All 22 regression examples passed.
+
 ## Addendum 206 · π Before Geometry
 
 [Open the Lean project](Addendum206/README.md) · [Proof index](Addendum206/PROOFS.md) · [Verification record](Addendum206/verification/run.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-206-pi-before-geometry.html)

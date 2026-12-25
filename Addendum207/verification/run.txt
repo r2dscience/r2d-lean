@@ -1,0 +1,32 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [1394/1438] Built R2D207.Histories
+✔ [1504/1568] Built R2D207.Observation
+✔ [1560/1654] Built R2D207.Catalogs
+✔ [2356/2375] Built R2D207.Occupancy
+✔ [2357/2375] Built R2D207.States
+✔ [2358/2375] Built R2D207.Triangles
+✔ [2367/2375] Built R2D207.Overlap
+✔ [2368/2375] Built R2D207.Regions
+✔ [2369/2375] Built R2D207.Signs
+✔ [2370/2375] Built R2D207.Rays
+✔ [2371/2375] Built R2D207.Grid
+✔ [2372/2375] Built R2D207.Inference
+✔ [2373/2375] Built R2D207.Limit
+✔ [2374/2375] Built R2D207
+Build completed successfully.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+All regression examples passed.
+160 named theorem declarations audited.
+Dependencies across the full audit: Classical.choice, Quot.sound, propext.
+Exact catalog, recombination, positivity, marginal and area checks passed.
+m       disk points      disk area      square area
+   10           317     3.17000000       4.41000000
+  100         31417     3.14170000       4.04010000
+ 1000       3141549     3.14154900       4.00400100
+10000     314159053     3.14159053       4.00040001
+
+N = 3 word weights [1, 2, 2, 4] extensions 9/4 U = 32/9
+N = 4 word weights [4, 4, 4, 4] extensions 4 U = 32/9
+History, fiber, collision and independent role checks passed.
+Recovery criterion and sharp conditional error endpoints passed.
+
