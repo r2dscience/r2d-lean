@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 206 · π Before Geometry
+
+[Open the Lean project](Addendum206/README.md) · [Proof index](Addendum206/PROOFS.md) · [Verification record](Addendum206/verification/run.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-206-pi-before-geometry.html)
+
+Two independent binary comparisons give nested bounds with a common limit of π. A mixed reversal test determines the quadratic count up to parity. For two bounded contrasts, a nonidentity reversible exchange that preserves pooling and fixes a two-to-one mixture selects the disk under the stated symmetries. Theorem 206.7 equates its area with the binary limit. The audit covers 113 named theorems and supporting lemmas across ten modules. Ten additional regression examples passed.
+
 ## Addendum 205 · Recursive Replacement Before Arithmetic Cancellation
 
 [Open the Lean project](Addendum205/README.md) · [Theorem index](Addendum205/Index.md) · [Verification record](Addendum205/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-205-recursive-replacement-before-arithmetic-cancellation.html)

@@ -1,0 +1,49 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2425/2444] Built R2D206.Reversal
+✔ [2429/2444] Built R2D206.Counts
+✔ [2435/2444] Built R2D206.Multiplicity
+✔ [2436/2444] Built R2D206.Counter
+✔ [2437/2444] Built R2D206.Disk
+✔ [2438/2444] Built R2D206.Assignments
+✔ [2439/2444] Built R2D206.Bounds
+✔ [2440/2444] Built R2D206.Exchange
+✔ [2441/2444] Built R2D206.Identification
+✔ [2442/2444] Built R2D206.Examples
+✔ [2443/2444] Built R2D206
+Build completed successfully.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+All regression examples passed.
+113 named theorem declarations audited.
+Dependencies across the full audit: Classical.choice, Quot.sound, propext.
+Reversal tables at u=(1,1), v=(1,0)
+(80, 50, 130) (50, 40, 100) (10, 20, 0) total 480
+(0, 0, 10) (0, 0, 20) (130, 100, 200) total 460
+Reciprocity, mixed identities, parity remainder and placement sums passed.
+Depth    vertices   lower (down)   upper (up)
+    0          4   2.000000000    4.000000000
+    1          8   2.800000000    3.333333334
+    2         12   2.960000000    3.238095239
+    3         16   3.024000000    3.203463204
+    4         20   3.088000000    3.168831169
+    6         28   3.103360000    3.160940326
+    8         36   3.112268800    3.156413026
+   12         52   3.127708819    3.148574999
+   16         68   3.136016097    3.144386697
+   32        132   3.139750003    3.142514580
+   64        260   3.141190044    3.141793990
+  128        516   3.141453940    3.141662014
+  256       1028   3.141544814    3.141616574
+  512       2052   3.141586998    3.141595482
+ 1024       4100   3.141590992    3.141593485
+
+m          lower          upper
+    1    3.00000000    4.00000000
+    2    3.11111111    3.55555556
+    3    3.12888888    3.41333334
+    4    3.13469387    3.34367347
+   10    3.14056177    3.22108900
+  100    3.14158278    3.14945643
+ 1000    3.14159255    3.14237815
+10000    3.14159265    3.14167120
+Nested intervals and exact lower increments passed through m=10000.
+
