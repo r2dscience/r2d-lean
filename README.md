@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 208 · Multiplicity Before Gravitational Area
+
+[Open the Lean project](Addendum208/README.md) · [Proof index](Addendum208/PROOFS.md) · [Verification record](Addendum208/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-208-multiplicity-before-gravitational-area.md)
+
+When does the shell count also measure gravitational support? One calibration works across shells exactly when retaining the surrounding record leaves the same mean fraction of labels available at every shell. Two six-shell catalogs agree on all counts involving up to three labels, yet only one admits this calibration.
+
+The 15 Lean modules contain 194 named theorems and supporting lemmas. All 28 regression examples passed. The shell and projection limits use explicit lattice-count estimates. The static comparison states the clock and support assumptions separately.
+
 ## Addendum 207 · Occupancy Before Observation
 
 [Open the Lean project](Addendum207/README.md) · [Proof index](Addendum207/PROOFS.md) · [Verification record](Addendum207/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-207-occupancy-before-observation.md)
