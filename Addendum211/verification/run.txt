@@ -1,0 +1,25 @@
+R²D Addendum 211 | Josh E. Baker | author-approved for canon publication
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Standard library only. No external Lean packages.
+Manuscript index: 14 theorems, 6 corollaries, 32 numbered displays.
+lake --wfail build R2D211: passed (13 modules).
+Lean regression examples: 38 passed.
+Axiom audit: 126 distinct named theorems checked.
+Dependencies in the audit: Classical.choice, Quot.sound, propext.
+Declarations without axioms: 37.
+
+checks.py
+Checked 140 margins and 40319 indexed matchings through N=6.
+Checked all binary routes, two single-trial counts and parity projections.
+Checked 16384 boundary factorizations with partial domains.
+
+more_checks.py
+Common questions, n=0..5: 2,960 ordered partition pairs, 90,347 predicate tests, 10,491 accepted.
+Opposed pairs, n=0..5: 1,955 grouped tables, 57,445 binary refinements.
+Singleton reuse, n=0..8: 511 profiles, 7,172 left and right tests, 86,870 ordered distinct profile pairs separated.
+Separate reporting, n=0..2: 230 encoder pairs up to relabeling, 3 permit full reuse.
+Four settings: 65,536 response families, 16 match every ordinary and reference row.
+Counts by number of routes at h=1 (0,1,2,3): (2, 6, 6, 2)
+All additional checks passed.
+
+All checks passed.

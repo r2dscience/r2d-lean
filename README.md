@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 211 · Retained Closure and the Readability of Consciousness
+
+[Open the Lean project](Addendum211/README.md) · [Proof index](Addendum211/PROOFS.md) · [Verification record](Addendum211/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-211-retained-closure-and-the-readability-of-consciousness.md)
+
+Whose experience guides the next act? At four crossings, sixteen response tables agree on every ordinary and reference reading. Under the record actually present, the forecast can matter at zero, one, two or three crossings. Moving a predictive controller from a quadrotor to a ground station can also preserve every flight record.
+
+The 13 Lean modules contain 126 named theorems and supporting lemmas. All 38 regression examples passed. The proofs distinguish what an enclosing comparison preserves from what an observer can determine. The manuscript specifies the physical premises for attributing functional consciousness and leaves sentience open.
+
 ## Addendum 210 · What Closes at Perihelion?
 
 [Open the Lean project](Addendum210/README.md) · [Proof index](Addendum210/PROOFS.md) · [Verification record](Addendum210/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-210-what-closes-at-perihelion.md)

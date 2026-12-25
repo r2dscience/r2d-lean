@@ -1,0 +1,126 @@
+'R2D211.Boundary.implements_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Boundary.no_internal_memory_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Boundary.can_supply_from_outside' does not depend on any axioms
+'R2D211.Boundary.usable_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Boundary.Aircraft.all_flights' does not depend on any axioms
+'R2D211.Boundary.Aircraft.local_attribution' depends on axioms: [propext]
+'R2D211.Common.reverse' does not depend on any axioms
+'R2D211.Common.chain_iff' does not depend on any axioms
+'R2D211.Common.word_count' depends on axioms: [propext]
+'R2D211.Common.word_cover' depends on axioms: [propext, Quot.sound]
+'R2D211.Common.map_once' depends on axioms: [propext, Quot.sound]
+'R2D211.Common.word_once' depends on axioms: [propext, Quot.sound]
+'R2D211.Common.question_count' depends on axioms: [propext, Quot.sound]
+'R2D211.Common.questions_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Common.bridge' does not depend on any axioms
+'R2D211.Common.local_answer' depends on axioms: [propext]
+'R2D211.Common.no_global_answer' does not depend on any axioms
+'R2D211.Completions.inverse' depends on axioms: [propext]
+'R2D211.Completions.back' depends on axioms: [propext]
+'R2D211.Completions.extends_observations' depends on axioms: [propext]
+'R2D211.Completions.recover_bits' depends on axioms: [propext, Quot.sound]
+'R2D211.Completions.recover_table' depends on axioms: [propext, Quot.sound]
+'R2D211.Completions.all_tables' depends on axioms: [propext, Quot.sound]
+'R2D211.Completions.sixteen' depends on axioms: [propext, Quot.sound]
+'R2D211.Completions.histogram' depends on axioms: [propext]
+'R2D211.Counts.pairs_cover' depends on axioms: [propext, Quot.sound]
+'R2D211.Counts.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Counts.flag_iff' depends on axioms: [propext]
+'R2D211.Counts.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Counts.split' depends on axioms: [propext, Quot.sound]
+'R2D211.Counts.refinement' depends on axioms: [propext, Quot.sound]
+'R2D211.Grouped.grouped_cons' depends on axioms: [propext, Quot.sound]
+'R2D211.Grouped.direct_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Grouped.grouped_eq_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Grouped.sum_eq_tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Grouped.cell_split' depends on axioms: [propext, Quot.sound]
+'R2D211.Grouped.product_split' depends on axioms: [propext, Quot.sound]
+'R2D211.Grouped.binary_refinement' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.identifies_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.failure_iff_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.settled_at_iff' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.every_record_iff' depends on axioms: [propext]
+'R2D211.Inquiry.full_profile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.fixed_record' depends on axioms: [propext]
+'R2D211.Inquiry.agree_along_path' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.adaptive_iff_profile' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.adaptive_iff_fixed' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.finite_witnesses' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.equal_maps_agree' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.finite_list_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.finite_plan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.Trigger.every_opposite_pair' depends on axioms: [propext]
+'R2D211.Inquiry.Trigger.all_tests_settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.Trigger.finite_bound' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.Trigger.null_has_mimic' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.Trigger.no_terminating_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.Trigger.positive_settled' depends on axioms: [propext, Quot.sound]
+'R2D211.Inquiry.replacement_iff' depends on axioms: [propext, Classical.choice]
+'R2D211.Inquiry.must_change_key' depends on axioms: [propext]
+'R2D211.Inquiry.no_guarantee_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Inquiry.postprocess' does not depend on any axioms
+'R2D211.Links.two_links' depends on axioms: [propext]
+'R2D211.Links.reference_iff' depends on axioms: [propext]
+'R2D211.Links.cancellation' does not depend on any axioms
+'R2D211.Links.direct_only' does not depend on any axioms
+'R2D211.Links.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Links.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Links.forces_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Links.ambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Links.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Links.three_and_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Locality.both_marks_operative' does not depend on any axioms
+'R2D211.Locality.playback_uses_record' does not depend on any axioms
+'R2D211.Locality.cue_invariant' depends on axioms: [propext]
+'R2D211.Locality.cue_ignores_record' depends on axioms: [propext]
+'R2D211.Locality.domain_exact' depends on axioms: [propext]
+'R2D211.Locality.domain_once' does not depend on any axioms
+'R2D211.Locality.all_pair_counts' does not depend on any axioms
+'R2D211.Locality.joint_playback' does not depend on any axioms
+'R2D211.Locality.joint_cue' does not depend on any axioms
+'R2D211.Locality.every_joint_count_differs' does not depend on any axioms
+'R2D211.Locality.agreement_counts' does not depend on any axioms
+'R2D211.Locality.responses_agree_iff' does not depend on any axioms
+'R2D211.Locality.separated_flip' depends on axioms: [propext]
+'R2D211.Locality.equal_histories' does not depend on any axioms
+'R2D211.Locality.passive_histories' does not depend on any axioms
+'R2D211.Locality.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.OneTrial.opposite_pair_separable' does not depend on any axioms
+'R2D211.OneTrial.any_single_entry_ambiguous' does not depend on any axioms
+'R2D211.OneTrial.no_single_rule' depends on axioms: [propext]
+'R2D211.OneTrial.common_comparison' does not depend on any axioms
+'R2D211.OneTrial.unmatched' does not depend on any axioms
+'R2D211.OneTrial.all_tables' depends on axioms: [propext]
+'R2D211.OneTrial.two_conflicts' does not depend on any axioms
+'R2D211.Pairing.exact_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.lower_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.upper_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.some_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.no_change_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.forced_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.ambiguity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Pairing.four_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Partners.right' depends on axioms: [propext, Quot.sound]
+'R2D211.Partners.left' depends on axioms: [propext, Quot.sound]
+'R2D211.Partners.full_reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Partners.report_count' depends on axioms: [propext, Quot.sound]
+'R2D211.Partners.counts_for_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Partners.common_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Partners.grouped_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Partners.grouped_with_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Route.use_iff' depends on axioms: [propext]
+'R2D211.Route.follows_iff' does not depend on any axioms
+'R2D211.Route.bypass_iff' does not depend on any axioms
+'R2D211.Route.ordinary_agree' depends on axioms: [propext]
+'R2D211.Route.one_cross_incomplete' depends on axioms: [propext]
+'R2D211.Route.shared_first_action' does not depend on any axioms
+'R2D211.Whole.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D211.Whole.readable_without_whole_invariance' does not depend on any axioms
+'R2D211.Whole.whole_invariance_without_readability' does not depend on any axioms
+'R2D211.Whole.common_act' does not depend on any axioms
+'R2D211.Whole.refinement_needed' does not depend on any axioms
+'R2D211.Whole.common_without_identification' does not depend on any axioms
+'R2D211.Whole.Crossing.same_observations' does not depend on any axioms
+'R2D211.Whole.Crossing.same_margins_and_overlap' does not depend on any axioms
+'R2D211.Whole.Crossing.different_at_realized_history' does not depend on any axioms
+'R2D211.Whole.Crossing.missing_comparison' does not depend on any axioms
