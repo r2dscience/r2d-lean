@@ -1,0 +1,50 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2349/2365] Built R2D210.Dyadic
+✔ [2351/2379] Built R2D210.Mean
+✔ [2359/2379] Built R2D210.Catalog
+✔ [2362/2379] Built R2D210.Turns
+✔ [2363/2379] Built R2D210.Labels
+✔ [2364/2379] Built R2D210.Radial
+✔ [2368/2379] Built R2D210.Static
+✔ [2369/2379] Built R2D210.Orbit
+✔ [2371/2379] Built R2D210.Control
+✔ [2372/2379] Built R2D210.Profile
+✔ [2373/2379] Built R2D210.Mercury
+✔ [2374/2379] Built R2D210.Bridge
+✔ [2375/2379] Built R2D210.Blind
+✔ [2376/2379] Built R2D210.Inverse
+✔ [2377/2379] Built R2D210.Certificate
+✔ [2378/2379] Built R2D210
+Build completed successfully.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+All regression examples passed.
+157 named theorem declarations audited.
+Dependencies across the full audit: Classical.choice, Quot.sound, propext.
+Hopf shape and rotation checks: 8730
+Clock multipliers -12..12 and all return translations on 2..32 labels passed.
+Exact rational turning-point checks: 279
+Mercury  p (m) = 55460469129.304115  orbital period (days) = 87.96946593
+Mercury m/p = 2.66248205558e-08  1st order = 42.98047540973  model integral = 42.98048057139  arcsec/Julian century
+  quadrature vs Binet absolute difference (rad) = 4e-15
+S2 m/p = 0.000187591360577  1st order = 12.15592016542  model integral = 12.16663876475  arcmin/radial period
+  quadrature vs Binet absolute difference (rad) = 1.1e-14
+Synthetic m/p = 0.052  1st order = 0.98017690792  model integral = 1.305652191784  rad/radial period
+  quadrature vs Binet absolute difference (rad) = 7.5e-15
+Mercury 1st order per orbit (arcsec) = 0.103517302
+Comparison models at the same Mercury elements
+  gamma = -2 : first order =   0.0000000   integral =   0.0000023 arcsec/cy
+  gamma =  0 : first order =  28.6536503   integral =  28.6536541 arcsec/cy
+  gamma =  1 : first order =  42.9804754   integral =  42.9804806 arcsec/cy
+  gamma =  2 : first order =  57.3073005   integral =  57.3073074 arcsec/cy
+Conserved support alone, N=1-m/r, H=1: 21.490240 arcsec/cy
+All checks passed. The century conversion uses a nominal Kepler period.
+
+3825 first returns. Endpoint multiplicities verified on clocks of size 1 through 50.
+33656 conditional counts checked by complete enumeration of 67 profiles.
+1440 exact two-shell differences and normalized slopes.
+Mercury x=2.662482055582187e-8, p=55460469129.30411502994735 m, nominal period=87.9694659314964130 days.
+Leading=42.98047540973064, full lower=42.98048057139165, upper=42.98048057139685, nominal arcsec/cy.
+Four-sample to integral bound=5.19987975e-12 nominal arcsec/cy.
+300 four-sample estimates and 600 changes of the radial calibration.
+All exact finite checks passed.
+

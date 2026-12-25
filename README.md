@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 210 · What Closes at Perihelion?
+
+[Open the Lean project](Addendum210/README.md) · [Proof index](Addendum210/PROOFS.md) · [Verification record](Addendum210/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-210-what-closes-at-perihelion.md)
+
+Mercury returns to its least separation from the Sun. How far has that direction turned? The common reversal of the Hopf marks leaves the direction unchanged. Under the static comparison of Addendum 208, the leading advance depends on how the compatible extension count changes from one shell to another at twice its radius. Reciprocal calibration gives 42.98 arcseconds per Julian century for the nominal Mercury inputs.
+
+The 15 Lean modules contain 157 named theorems and supporting lemmas. All 40 regression examples passed. The proofs cover finite replacement counts, the angular integral, the two-shell limit and numerical bounds for Mercury. They also show how distinct radial calibrations give the same advance at a fixed orbital scale and how nearly circular returns at different scales recover the profile.
+
 ## Addendum 209 · Recursive Orbital Replacement and the Hopf Fibration
 
 [Open the Lean project](Addendum209/README.md) · [Proof index](Addendum209/PROOFS.md) · [Verification record](Addendum209/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-209-recursive-orbital-replacement-and-the-hopf-fibration.md)
