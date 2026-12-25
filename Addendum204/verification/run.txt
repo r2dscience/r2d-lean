@@ -1,0 +1,64 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [1623/1636] Built R2D204.Product
+✔ [1625/1636] Built R2D204.Angle
+✔ [1626/1668] Built R2D204.Pairs
+✔ [1627/1668] Built R2D204.Contraction
+✔ [1740/1850] Built R2D204.Orientation
+✔ [1877/1895] Built R2D204.Quadratic
+✔ [1879/1909] Built R2D204.Cancellation
+✔ [1984/2125] Built R2D204.Continuation
+✔ [2110/2125] Built R2D204.Gram
+✔ [2111/2125] Built R2D204.Hopf195
+✔ [2112/2125] Built R2D204.High
+✔ [2113/2125] Built R2D204.Shell
+✔ [2114/2125] Built R2D204.Equator
+✔ [2115/2125] Built R2D204.Embedding
+✔ [2116/2125] Built R2D204.Marks
+✔ [2117/2125] Built R2D204.Example
+✔ [2118/2125] Built R2D204.Bridge
+✔ [2119/2125] Built R2D204.Regions
+✔ [2120/2125] Built R2D204.Distinction
+✔ [2121/2125] Built R2D204.Folding
+✔ [2122/2125] Built R2D204.ToPlane
+✔ [2123/2125] Built R2D204.OneMore
+✔ [2124/2125] Built R2D204
+Build completed successfully.
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+All regression examples passed.
+203 theorem declarations audited. 197 in the new modules and 6 reused from Addendum 195.
+Dependencies across the full audit: Classical.choice, Quot.sound, propext.
+Group     maps   pairs   direct  nontriv
+C2           2       2        2        0
+C3           6       8        2        0
+C4          23      44        2        0
+C5         104     324        2        0
+C6         537    2982        4        2
+C2 x C2     23      44        8        6
+S3         537    2982        2        0
+Totals: 6386 22
+Group      tables  direct  nontriv
+C2              8       4        0
+C3             64       8        0
+C4            512      16        0
+C5           4096      32        0
+C6          32768      80       16
+C2 x C2       512      40       24
+S3          32768      64        0
+Totals: 70728 244 40
+Four sign choices give exactly two second splits.
+14640 nonzero signed examples checked with exact rationals.
+456 integer-resolution denominator checks passed.
+
+28560 nonzero signed pairs and 314160 two-axis tests verified.
+42924 pairs of cyclic reference marks verified.
+m          P3        L3        L4/L2    L4/(L2 L3)   K at 1/2
+   256   3.113281  12.816406   3.291360   0.256808   0.760286
+  4096   3.137939  12.621277   3.209356   0.254281   0.752620
+ 16384   3.139221  12.597481   3.154987   0.250446   0.751303
+262144   3.141300  12.574567   3.148533   0.250389   0.750326
+limit    3.141593  12.566371   3.141593   0.250000   0.750000
+Numerical convergence check only. No physical interpretation tested.
+Axis (1/1,0,0/1): 6560 marks, 844 joint reports, 736 with two complete readings, zero after folding.
+Axis (3/5,0,4/5): 6560 marks, 844 joint reports, 736 with two complete readings, zero after folding.
+Axis (12/13,0,-5/13): 6560 marks, 844 joint reports, 736 with two complete readings, zero after folding.
+

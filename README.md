@@ -12,6 +12,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 Nine finite counting theorem groups, 44 named theorems and 18 checked examples. The project establishes exact signed divisor and incidence neutrality, the restricted carry recursion and prime transport, quotient closure and the sharp concentration obstruction, and the exact quotient inverse and response criterion. The asymptotic discussion is separate: the RH-equivalent amplitude bound remains unresolved. Independent checks verify 6,000 restricted divisor identities, 27,642 prime transport relationships and the ten-million-boundary carry on 6,323 quotient states.
 
+## Addendum 204 · When Can the Ones Be Replaced Separately?
+
+[Open the Lean project](Addendum204/README.md) · [Proof index](Addendum204/PROOFS.md) · [Verification record](Addendum204/verification/run.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-204-when-can-the-ones-be-replaced-separately.html)
+
+A third comparison can separate two readings even when the first two reports coincide. The project proves the four-way equivalence of Theorem 204.4 from the real comparison coordinates, including the dimension, connectedness and orientation arguments. It verifies the other five numbered theorems, the shell counterexample and the effect of folding away the third sign. The audit covers 203 named declarations, including six reused from Addendum 195, with 15 additional regression examples.
+
 ## Addendum 203 · Primes Before Arithmetic Entropy
 
 [Open the Lean project](Addendum203/README.md) · [Theorem index](Addendum203/Index.md) · [Verification record](Addendum203/Verification.txt) · [Canon manuscript](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-203-primes-before-arithmetic-entropy.html)

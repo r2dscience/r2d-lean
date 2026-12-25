@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which signs survive? · R²D</title>
+<style>
+:root{--ink:#162f36;--muted:#4c6467;--line:#d5dfd9;--paper:#f5f4ee;--white:#fffefa;--teal:#00655e;--mint:#e3f1eb;--rust:#994528;--rose:#f9eae2;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,94%);margin:auto;padding:18px 0 24px}
+header,.row,nav,label,.pair{display:flex;align-items:center;gap:9px;justify-content:space-between}
+header{padding-bottom:10px;border-bottom:1px solid #bac9c3}
+header b{font-size:20px;color:var(--teal)}
+.tag{font-size:11px;letter-spacing:.115em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+h1,h2,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.03em}
+h1{font-size:clamp(33px,4.2vw,49px);margin:17px 0 7px}
+h2{font-size:25px}
+.lede{font:19px/1.4 var(--serif);color:#354f50}
+.grid,.controls{display:grid;grid-template-columns:.98fr 1.17fr;gap:12px}
+section{padding:17px 18px;background:var(--white);border:1px solid var(--line);border-radius:16px;min-width:0}
+.small,footer{font-size:13px;line-height:1.45;color:var(--muted)}
+section>p{margin-top:7px}
+button{font:600 14px system-ui,sans-serif;border-radius:9px;border:1px solid #bdcdc8;background:var(--white);color:var(--ink);min-height:36px;padding:7px 12px;cursor:pointer;touch-action:manipulation}
+button:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid #4285b4;outline-offset:3px}
+button:disabled,input:disabled{opacity:.48;cursor:default}
+#reset{margin-left:auto}
+.grid{margin-top:18px}
+nav{justify-content:flex-start;flex-wrap:wrap;gap:6px;margin:13px 0 4px}
+nav button:first-child{background:var(--teal);color:white}
+#reset{margin-left:auto}
+svg{display:block;width:min(300px,100%);margin:2px auto}
+.pair{justify-content:center;font-weight:650;gap:14px;flex-wrap:wrap}
+.pair span:first-child{color:var(--teal)}
+.pair span:last-child{color:var(--rust)}
+table{border-collapse:collapse;width:100%;text-align:center;margin:12px 0;font:18px/1.3 var(--serif)}
+th{font:600 13px system-ui,sans-serif;color:var(--muted)}
+td,th{padding:9px 3px;border-bottom:1px solid var(--line)}
+td button{padding:4px 10px;min-height:32px;min-width:64px;border-radius:30px;font:19px var(--serif)}
+table tr.active{background:#eef5ef}
+button[aria-pressed="true"]{color:white;background:var(--teal);border-color:var(--teal)}
+td:nth-child(2){font:14px system-ui,sans-serif}
+td:last-child{font-weight:bold}
+.note{border-top:1px solid var(--line);margin-top:14px;padding-top:13px}
+.check{display:grid;grid-template-columns:1.1fr 1fr;background:var(--mint);border-radius:15px;gap:17px;padding:17px 20px;margin-top:12px;color:#123e3b}
+.check h2{font-size:23px}
+.check p{margin-top:6px;font-size:14px}
+label{font-weight:650;justify-content:flex-start;margin-top:12px;gap:7px;cursor:pointer}
+input{accent-color:var(--teal);width:20px;height:20px;margin:0}
+.result{border-left:1px solid #9dbeb5;padding-left:19px;align-self:center}
+output{font:normal 29px/1.2 var(--serif)}
+.ambig{background:var(--rose);color:#723319}
+.ambig .result{border-color:#ddbfaa}
+footer{margin:14px 1px}
+.math{font:19px/1.3 var(--serif);text-align:center;margin:14px 0 0}
+#event{min-height:40px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}button{font-size:13px;padding:6px 8px}section{padding:15px}.pair{font-size:14px}#reset{margin-left:0}}
+@media(max-width:770px){.grid,.check{grid-template-columns:1fr}.result{border-left:none;border-top:1px solid;padding:12px 0 0}.tag{font-size:9px}.lede{font-size:17px}section{padding:14px}h2{font-size:23px}nav{justify-content:center}td,th{padding:8px 2px}.pair{gap:10px}.check{padding:15px}#event{min-height:0}td button{min-width:48px;padding:4px 6px}th{font-size:12px}.math{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+<header><b>R²D</b><span class="tag">Recursive replacement &nbsp; / &nbsp; Hopf fibration</span></header>
+<h1>Which signs survive?</h1>
+<p class="lede">The counts are always four and two. Can their separate readings tell us how the same six divide in a second comparison?</p>
+<div class="grid">
+<section>
+<h2>Two marks, one reference</h2>
+<nav aria-label="Change the signs"><button id="both">Reverse both</button><button id="onlyA">Reverse a</button><button id="onlyB">Reverse b</button><button id="reset">Reset</button></nav>
+<svg viewBox="0 0 300 188" role="img" aria-label="Signed marks a and b">
+<g fill="none" stroke="#d0dcd6">
+<path d="M30 44H270M30 144H270M50 15V173M100 15V173M200 15V173M250 15V173" stroke-dasharray="3 4"/>
+<path d="M20 94H280M150 8V180" stroke="#90aca2"/>
+</g>
+<g fill="#647973" font-size="11"><text x="47" y="111">−2</text><text x="90" y="111">−1</text><text x="197" y="111">1</text><text x="247" y="111">2</text></g>
+<g id="arrows"></g></svg>
+<div class="pair"><span id="a"></span><span id="b"></span></div>
+<p class="note small" id="event" aria-live="polite"></p>
+</section>
+<section>
+<h2>Four choices, two outcomes</h2>
+<p class="small">Select a sign pair to see its marks. The selected row is highlighted.</p>
+<table>
+<thead><tr><th>Signs of a, b</th><th>Signs</th><th>First split</th><th>Second split</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="math">First &nbsp; |a|², |b|² &nbsp; &nbsp; Second &nbsp; |a + b|²/2, |a − b|²/2</p>
+<p class="small">Reversing both marks preserves their relative sign. Reversing either one exchanges the sum and difference counts.</p>
+</section>
+</div>
+<div class="check ambig" id="check">
+<div>
+<h2>What can the receiver recover?</h2>
+<p>Read each mark on its own and identify it with its opposite. Every row now gives the same separate readings.</p>
+<label><input type="checkbox" id="keep">Keep the relative sign as well</label>
+</div>
+<div class="result" aria-live="polite"><output id="answer"></output><p id="why"></p></div>
+</div>
+<footer>For these four choices, one extra yes-or-no answer distinguishes the two relative signs. Arbitrary planar orientations admit more than these two possibilities.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+let i=1,j=1;
+const signs=x=>x>0?'+':'−';
+const split=(a,b)=>[ ((2*a+b)**2+b*b)/2, ((2*a-b)**2+b*b)/2 ].join(' + ');
+const pairs=[[1,1],[-1,-1],[1,-1],[-1,1]];
+for(const [a,b] of pairs){
+ const row=el('rows').insertRow(),btn=document.createElement('button');
+ btn.textContent=signs(a)+' '+signs(b);
+ btn.setAttribute('aria-label','Select signs '+(a>0?'positive':'negative')+' and '+(b>0?'positive':'negative'));
+ btn.onclick=()=>set(a,b);
+ row.insertCell().append(btn);
+ [a===b?'Alike':'Opposite','4 + 2',split(a,b)].forEach(t=>row.insertCell().textContent=t)
+}
+function arrow(x,y,label,color){
+ let n=Math.hypot(x,y),u=x/n,v=y/n,X=150+x,Y=94+y;
+ return '<g fill="'+color+'"><path d="M150 94L'+(X-6*u)+' '+(Y-6*v)+'" stroke="'+color+'" stroke-width="4"/><path d="M'+X+' '+Y+'l'+(-12*u-6*v)+' '+(-12*v+6*u)+'l'+(12*v)+' '+(-12*u)+'Z"/><text x="'+(X+13*u)+'" y="'+(Y+13*v+4)+'" text-anchor="middle" font-size="16" font-weight="bold">'+label+'</text></g>'
+}
+function set(a,b,ev){
+ let change=(i!==a)+(j!==b);i=a;j=b;
+ el('arrows').innerHTML=arrow(100*i,0,'a','#00655e')+arrow(50*j,-50*j,'b','#994528')+'<circle cx="150" cy="94" r="4" fill="#162f36"/>';
+ el('a').textContent='a = ('+2*i+', 0)';el('b').textContent='b = ('+j+', '+j+')';
+ [...el('rows').rows].forEach((row,k)=>{
+    const sel=pairs[k][0]===i&&pairs[k][1]===j;
+    row.classList.toggle('active',sel);row.querySelector('button').setAttribute('aria-pressed',sel);
+ });
+ el('event').textContent=ev||(['The selected signs give ','The first split stays at 4 + 2. The second split changes to ','Both signs reversed. The second split stays at '][change]+split(i,j)+'.');
+ read()
+}
+function read(){
+ const kept=el('keep').checked;
+ el('check').classList.toggle('ambig',!kept);
+ el('answer').textContent=kept?split(i,j):'5 + 1 or 1 + 5';
+ el('why').textContent=kept?(i===j?'The signs agree.':'The signs differ.')+' Both rows with that relationship give this second split.':'Both outcomes remain possible. The separate readings cannot distinguish the highlighted row from a row with just one sign reversed.'
+}
+function reset(){el('keep').checked=false;set(1,1,'Start with a second split of 5 + 1. Reverse both marks together, then reverse just one.')}
+el('keep').onchange=read;
+el('both').onclick=()=>set(-i,-j);
+el('onlyA').onclick=()=>set(-i,j);
+el('onlyB').onclick=()=>set(i,-j);
+el('reset').onclick=reset;
+reset();
+</script>
+</body></html>

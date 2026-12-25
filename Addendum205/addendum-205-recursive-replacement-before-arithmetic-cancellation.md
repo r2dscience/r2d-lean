@@ -23,7 +23,7 @@ canon_revision: "2026-09-25"
 
 **If the complete arithmetic enclosure is signed-neutral, why need its receiving count not be neutral?**
 
-Addendum 203 identified the primes as elementary increments of compatible arithmetic replacement. Addendum 202 distinguished the multiplicity of the complete continuations from the multiplicity carried by the receiving boundary. Addendum 204 distinguished what must recur from the proportion in which reciprocal changes must recur.
+Addendum 203 identified the primes as elementary increments of compatible arithmetic replacement. Addendum 202 distinguished the multiplicity of the complete continuations from the multiplicity carried by the receiving boundary. [Addendum 204, §204.2](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-204-when-can-the-ones-be-replaced-separately.html#does-multiplication-answer-the-question) distinguishes a joint report from the complete answers that give it. Here I ask how many of those answers carry each sign.
 
 I bring these questions together. Recursive multiplicity is a mathematical structure defined independently of nature. Nature occupies that structure. In the arithmetic study no physical calibration is required. The foundational relationship is
 
@@ -162,7 +162,7 @@ $$
 
 If the finite reference must satisfy $P\leq N$, the highest first omitted prime is attained by a primorial that fits within $N$. Its next prime is of order $\ln N$. Thus $\max_{P\leq N}L(P)=\Theta((\ln N)^2)$. This counts successive visits in a larger arithmetic progression; it does not assert that every visit is below $N$. Nor is the visit horizon a prime-index resolution. The resolution of (205.7) and the horizon of (205.11) are distinct counts.
 
-A finite projected phase describes the recurrence of a prime-square exclusion, not all future signs. A nonzero signed reading cannot repeat at every visit to a fixed phase: the omitted prime square eventually forces a zero. Therefore the exact infinite signed continuation sequence does not admit a finite list of eventually repeating future profiles. A sufficiently refined phase may enforce a necessary occurrence under Theorem 204.3 without meeting the complete-return condition of Theorem 204.4 for a forced signed proportion.
+A finite projected phase describes the recurrence of a prime-square exclusion, not all future signs. A nonzero signed reading cannot repeat at every visit to a fixed phase: the omitted prime square eventually forces a zero. Therefore the exact infinite signed continuation sequence does not admit a finite list of eventually repeating future profiles. In each block of $q^2$ visits, exactly one reading is divisible by $q^2$. That fixes the recurrence of this particular exclusion. It leaves open the proportion of positive and negative signs among the squarefree readings.
 
 For example, at stride $30$ the readings beginning at $8311$ contain $48$ squarefree readings followed by a multiple of $49$. The first $49$ readings have $18$ positive and $30$ negative signs and one zero. The sharp renewal horizon does not force signed neutrality.
 
@@ -415,5 +415,5 @@ This concludes the present route toward RH. The distinction is more general than
 ### Canonical and mathematical references
 
 - Part I, foundational relation and recursive replacement.
-- Addenda 173 (prime recurrence), 185 (finite readability), 186 (continuation profiles), 189 (entropy and arithmetic geometry), 202 (receiving and continuation multiplicity), 203 (*Primes Before Arithmetic Entropy*), 204 (necessary recurrence and forced proportion).
+- Addenda 173 (prime recurrence), 185 (finite readability), 186 (continuation profiles), 189 (entropy and arithmetic geometry), 202 (receiving and continuation multiplicity), 203 (*Primes Before Arithmetic Entropy*), 204 (joint reports and the multiplicity of complete answers, §204.2).
 - J. B. Conrey, “The Riemann Hypothesis,” *Notices of the American Mathematical Society* **50** (2003), 341–353, in particular the classical equivalence with the summatory Möbius bound. Used only to identify the open endpoint, not as an assumption of the enclosing derivations.
