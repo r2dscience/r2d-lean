@@ -1,0 +1,13 @@
+Isolated two-revolution Cartesian vs closed form, max component discrepancy (metres) 2.660272002685815e-11
+Independent QR vs SVD, mer 0 maximum discrepancy (m) 8.22524270915892e-11
+Independent QR vs SVD, mer 1 maximum discrepancy (m) 8.361666914424859e-11
+Passages favoring reciprocity 7 of 7
+Independent QR vs SVD, mer -1 maximum discrepancy (m) 8.708411769475788e-11
+Passages favoring reciprocity 7 of 7
+Independent QR vs SVD, joint 0 maximum discrepancy (m) 8.22524270915892e-11
+Independent QR vs SVD, joint 1 maximum discrepancy (m) 8.29913915367797e-11
+Passages favoring reciprocity 7 of 7
+Independent QR vs SVD, joint -1 maximum discrepancy (m) 7.929656931082718e-11
+Passages favoring reciprocity 7 of 7
+Light path integration-by-parts discrepancy (m) A 2.8421709430404007e-12
+Light path integration-by-parts discrepancy (m) B 3.183231456205249e-12

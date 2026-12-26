@@ -1,0 +1,7 @@
+Copyright © 2026 Josh E. Baker. All rights reserved.
+
+The R²D manuscript and accompanying original Lean development are provided for
+public reading and verification. No further license or permission is granted by
+this publication. Lean, mathlib and other dependencies retain their own licenses.
+The JPL observational data and station coordinates are attributed to their
+sources in numerics/README.md. This notice does not cover those data.

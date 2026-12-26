@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 212 · Mercury Between Perihelia
+
+[Open the Lean project](Addendum212/README.md) · [Proof index](Addendum212/PROOFS.md) · [Verification record](Addendum212/verification/run.txt) · [Numerical companion](Addendum212/numerics/README.md) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-212-mercury-between-perihelia.md)
+
+Which radial calibrations can still be distinguished after fitting the orbit? The same angular return can occupy different numbers of clock marks. A separate count compares each passage with its reference. A pooled count permits an improvement on one passage to offset a loss on another.
+
+The 12 modules contain 130 named theorems and supporting lemmas. All 39 regression examples passed. Lean establishes the counts of one and two under the reported rounding bounds. The separate range calculations use the reduced MESSENGER observations.
+
 ## Addendum 211 · Retained Closure and the Readability of Consciousness
 
 [Open the Lean project](Addendum211/README.md) · [Proof index](Addendum211/PROOFS.md) · [Verification record](Addendum211/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-211-retained-closure-and-the-readability-of-consciousness.md)

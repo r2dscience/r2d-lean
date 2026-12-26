@@ -1,0 +1,23 @@
+messenger.txt c6914b5dffb6e7ba1a082eb060f4f09c66ecaa7cb02df17b8497f63bed543e41
+stations.txt a2b29378db807b7d5b2dacc456c29106fd4efc505b0c1763c9ded5fa4b70a9ef
+de421.bsp a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc
+finals2000A.all d0d9c214fb11f4d1f9418f4075ec4310005f906674a0c4fa3a28232d4d9dd38d
+Gain 5.3206747843741e-09 rad, 1.097467953503 mas, 295.087120 m at p
+Coordinate time 1406167.419668204 s, period 7600562.437900622 s, fraction 0.1850083373641
+Unit changes 4.498638368 ms and -8.283843215 ms. Two-mark statistic -12.062436855 ms
+DE421 number, DSN count, minimum ray radius / p 813 13 0.7924391
+Outward test 28 observations. RMS in m, lambda = 0, +1, -1
+  0.80155 12.68710 13.36324
+  0.80155 93.91072 94.78387
+First-order scalar fit on training rows 0.008787876234277344 0.00590806937076573
+Nearest outward row: {'row': 214, 'station': 55, 'UTC_tag': '2012 MAR 18 12:16:15', 'tdb_bounce_days_j2000': np.float64(4460.008368253238), 'phase_deg': np.float64(90.03741821085501), 'test': 1, 'minimum_ray_radius_over_p': np.float64(1.000134312886234), 'raw_oc_m': np.float64(-193.402490885406), 'zero_m': np.float64(0.1442345436428809), 'mer_plus_m': np.float64(4.651950507684489), 'mer_minus_m': np.float64(-4.3634814203987276), 'joint_plus_m': np.float64(99.44009487506396), 'joint_minus_m': np.float64(-99.1516257877782), 'mer_response_m': np.float64(-4.5077159640416085), 'joint_response_m': np.float64(-99.29586033142108)}
+48 vs 96 ray nodes, max absolute difference (m) 3.637978807091713e-12
+Half orbit interpolation step, changes in r0,r1 (m) -0.00019707646842148652 0.0001969886301456114
+Linear injection and recovery checks passed.
+de440s.bsp c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2
+DE440 number, DSN count, minimum ray radius / p 813 13 0.7924391
+Outward test 28 observations. RMS in m, lambda = 0, +1, -1
+  0.74609 12.76321 13.28410
+  0.74609 93.75032 94.94191
+First-order scalar fit on training rows 0.003601737878144598 0.004884359218927664
+Nearest outward row: {'row': 214, 'station': 55, 'UTC_tag': '2012 MAR 18 12:16:15', 'tdb_bounce_days_j2000': np.float64(4460.008368253246), 'phase_deg': np.float64(90.03741810777564), 'test': 1, 'minimum_ray_radius_over_p': np.float64(1.0001343125161801), 'raw_oc_m': np.float64(-0.542025720360698), 'zero_m': np.float64(-0.274835263143188), 'mer_plus_m': np.float64(4.232887191545786), 'mer_minus_m': np.float64(-4.782557717832161), 'joint_plus_m': np.float64(99.02115960864168), 'joint_minus_m': np.float64(-99.57083013492806), 'mer_response_m': np.float64(-4.507722454688974), 'joint_response_m': np.float64(-99.29599487178487)}

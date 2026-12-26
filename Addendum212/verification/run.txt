@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+All nine manifest revisions checked against pinned source archives.
+Lake build passed with warnings treated as errors. 12 proof modules.
+39 regression examples passed.
+130 named theorem declarations audited.
+Logical dependencies across all theorems: Classical.choice, Quot.sound, propext.
+7,776 admissible integer replacements checked.
+28 withheld rows, 7 passage comparisons, 24 individual Mercury-only wins.
+Three labels give counts (1, 1). Four labels give (1, 2).
+All 17 empirical table rows agree with the numerical companion.
