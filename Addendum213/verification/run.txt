@@ -1,0 +1,15 @@
+R²D Addendum 213 — The Form of Muscle | Josh E. Baker | Author-approved for canon publication
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib v4.19.0 at c44e0c8ee63ca166450922a373c7409c5d26b00b
+Fresh direct Lean build, warnings as errors. All project modules and the root import passed.
+10 modules, 128 named theorems and supporting lemmas, 24 regression examples.
+Axiom audit passed. Dependencies: Classical.choice, Quot.sound, propext.
+No axioms required for 2 declarations.
+
+Four places: all 16 assignments and 256 ordered pairs, including the crossed grouping.
+672 exact rational profiles for N = 1..32, with agreement, moments, area and bias recovery.
+The real-valued envelope was also checked numerically on all 608 interior profiles.
+500 nested balanced intervals. Rational endpoints, numerical containment check.
+All five numerical rows, 18 sections, 11 numbered theorems, two corollaries and 28 numbered displays checked.
+
+Calibration assumptions are inputs to the conditional physical theorem.

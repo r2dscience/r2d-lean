@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 213 · The Form of Muscle
+
+[Open the Lean project](Addendum213/README.md) · [Proof index](Addendum213/PROOFS.md) · [Verification record](Addendum213/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-213-the-form-of-muscle.md)
+
+Two of four myosin heads are attached. One assignment preserves their identities, four give one attachment in each pair and six preserve the total. Which of these changes preserves the form of muscle?
+
+The 10 modules contain 128 named theorems and supporting lemmas. All 24 regression examples passed. Lean checks the paired counts, the finite bounds on π, recovery of the binary bias up to exchange and the semicircle limit. The prediction for Hill’s shortening-heat coefficient requires explicit mechanical assumptions.
+
 ## Addendum 212 · Mercury Between Perihelia
 
 [Open the Lean project](Addendum212/README.md) · [Proof index](Addendum212/PROOFS.md) · [Verification record](Addendum212/verification/run.txt) · [Numerical companion](Addendum212/numerics/README.md) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-212-mercury-between-perihelia.md)
