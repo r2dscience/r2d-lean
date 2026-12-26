@@ -20,7 +20,9 @@ The 13 Lean modules contain 126 named theorems and supporting lemmas. All 38 reg
 
 Mercury returns to its least separation from the Sun. How far has that direction turned? The common reversal of the Hopf marks leaves the direction unchanged. Under the static comparison of Addendum 208, the leading advance depends on how the compatible extension count changes from one shell to another at twice its radius. Reciprocal calibration gives 42.98 arcseconds per Julian century for the nominal Mercury inputs.
 
-The 15 Lean modules contain 157 named theorems and supporting lemmas. All 40 regression examples passed. The proofs cover finite replacement counts, the angular integral, the two-shell limit and numerical bounds for Mercury. They also show how distinct radial calibrations give the same advance at a fixed orbital scale and how nearly circular returns at different scales recover the profile.
+At a fixed scale, the profiles of Theorem 210.14 give identical advances. One angle swept from perihelion to the outward crossing of the harmonic mean of the turning radii separates them. The calculated difference at Mercury is 1.10 milliarcseconds per unit change in the profile parameter. It reverses on the inward passage and vanishes at the next perihelion.
+
+The 20 Lean modules contain 196 named theorems and supporting lemmas. All 56 regression examples passed. The [crossing integral](Addendum210/R2D210/Crossing.lean), [counts and angular resolution](Addendum210/R2D210/Marked.lean) and [Mercury bounds](Addendum210/R2D210/CrossingMercury.lean) extend the return, two-shell and profile recovery results.
 
 ## Addendum 209 · Recursive Orbital Replacement and the Hopf Fibration
 

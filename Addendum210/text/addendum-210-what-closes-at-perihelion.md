@@ -533,7 +533,7 @@ At $\chi+\pi$ the value is the negative of the value at $\chi$. Every increase h
 
 Choose $f_\infty=1/2$. Then $f=f_\infty C_\lambda$ is an admissible fraction on the band. Theorem 210.3 realizes rational approximations to these values on any finite set of shells. The profiles describe different radial calibrations $H=C_\lambda/N$.
 
-**There is a comparison that separates them on the very same orbit.** At perihelion $q=e$. The change in the limiting local ratio is $\lambda x e(1-e^2)$. Keeping the angular progression within a radial cycle can distinguish what the completed return loses.
+**There is a comparison that separates them on the very same orbit.** At perihelion $q=e$. The change in the limiting local ratio is $\lambda x e(1-e^2)$. At the outward crossing in §210.19 I can make the distinction with a single angle swept from perihelion.
 
 ## 210.17. Which returns recover a shell?
 
@@ -586,8 +586,144 @@ $$
 
 **Does enclosing compatibility alone require that fraction?** No. Theorem 210.3 permits different fractions with identical visible counts. Theorem 210.14 permits different calibrated fractions with identical advances at a fixed scale. Inferring the fraction from Mercury and then using it to explain Mercury would return my own reading to me.
 
-**The radial cycle closes. Its direction enters the next count. The enclosing comparison determines how far it turns.** The next physical question is how to read the compatible fraction on two shells independently of the orbit whose advance it is to predict.
+**The radial cycle closes. Its direction enters the next count. The enclosing comparison determines how far it turns.** To predict the advance I still need an independent reading of the compatible fraction on two shells. There is another question I can answer on this orbit. Which single direction best distinguishes the calibrations that give the same advance?
+
+## 210.19. Where would I put one more mark?
+
+Give me the direction at every perihelion. For the family in Theorem 210.14 I still cannot tell you which radial calibration I have. Give me the angle swept to one known radial mark on the way out and I can.
+
+Keep the same turning radii, central calibration and initial direction. Fix $0<x=m/p\le 1/16$ and $0<e<1$. On the outward passage mark the first occasion on which the areal radius reaches the harmonic mean of the two turning radii. By (210.11),
+
+$$
+\frac{2R_p R_a}{R_p+R_a}=p,\qquad
+R(\chi)=\frac{p}{1+e\cos\chi}.
+\qquad (210.40)
+$$
+
+The two passages through $p$ occur at $\chi=\pi/2$ and $3\pi/2$. The derivatives $dR/d\chi$ there are $pe$ and $-pe$. The sign selects the passage. I can find this mark from the turning radii without assuming that a quarter of the time has elapsed or that the azimuth has advanced by a right angle.
+
+For the profiles (210.34) let $\Phi_\lambda$ be the unwrapped heliocentric angle swept from perihelion. Compare each angle with the reciprocal profile at the same radial mark.
+
+$$
+\Phi_\lambda(\chi)=\int_0^\chi D_\lambda(u)\,du,\qquad
+F_\lambda(\chi)=\Phi_\lambda(\chi)-\Phi_0(\chi).
+\qquad (210.41)
+$$
+
+**Theorem 210.16 (The angle retained before return).** For $|\lambda|\le 1$,
+
+$$
+\begin{aligned}
+F_\lambda(\chi)&=\lambda x\,J_e(\sin\chi),\\
+J_e(z)&=e(1-e^2)z+\frac{e^3}{3}z^3 .
+\end{aligned}
+\qquad (210.42)
+$$
+
+**Proof.** Integrate (210.36) from zero to $\chi$. The first term gives $e\sin\chi$. In the second use $\cos^3 u=(1-\sin^2 u)\cos u$. Its integral, including the coefficient, is $e^3(\sin\chi-\sin^3\chi/3)$. Subtract and multiply by $\lambda x$. $\square$
+
+For $\lambda>0$ the angular difference grows until the outward crossing. There $q$ changes sign. From that mark to aphelion $q-q^3$ is negative. At aphelion the entire difference has already disappeared. It disappears again at the next perihelion. Even if I keep both turning directions, I have lost the comparison made on the way from one to the other.
+
+## 210.20. Why choose that shell?
+
+At $R=p$ every profile has $C_\lambda(x)=1$. Equation (210.36) gives exactly the same local angular ratio $d\phi/d\chi$ for every member of the family. **This is where the angles already swept differ most.**
+
+**Theorem 210.17 (Greatest angular separation).** Define the positive angle
+
+$$
+g(x,e)=x e\left(1-\frac{2e^2}{3}\right).
+\qquad (210.43)
+$$
+
+For two distinct parameters $\lambda,\mu$ in (210.34),
+
+$$
+\left|\Phi_\lambda(\chi)-\Phi_\mu(\chi)\right|
+\le |\lambda-\mu|\,g(x,e).
+\qquad (210.44)
+$$
+
+Equality holds exactly at the two passages through $R=p$ in each radial cycle. In particular,
+
+$$
+\begin{aligned}
+\Phi_\lambda(\pi/2)-\Phi_0(\pi/2)
+  &=\lambda x e\left(1-\frac{2e^2}{3}\right),\\
+F_\lambda(3\pi/2)&=-F_\lambda(\pi/2).
+\end{aligned}
+\qquad (210.45)
+$$
+
+**Proof.** The polynomial $J_e$ is odd and strictly increasing. Its linear coefficient is positive and its cubic term is increasing. Hence $|J_e(z)|=J_e(|z|)$. For $z=\sin\chi$ the greatest value occurs exactly at $|\sin\chi|=1$. This is equivalent to $\cos\chi=0$, hence to $R=p$ by (210.40). Evaluate $xJ_e(1)$ and $xJ_e(-1)$ to obtain (210.43)–(210.45). $\square$
+
+**Corollary 210.17.1 (One outward angle).** Within this family a single exact reading at the outward crossing recovers the parameter.
+
+$$
+\lambda=\frac{\Phi_\lambda(\pi/2)-\Phi_0(\pi/2)}{g(x,e)} .
+\qquad (210.46)
+$$
+
+**Proof.** Divide the first equality of (210.45) by the positive gain. $\square$
+
+Every interior mark with $\sin\chi\ne0$ retains the distinction. The two crossings give the largest separation for the same change in calibration. As $e$ goes to zero the gain vanishes. At a circle there is no outward passage to mark.
+
+The family matters. One angle determines the coefficient of the specified change in (210.34). Recovering an arbitrary continuous profile calls for further readings, as in §210.17.
+
+## 210.21. How many alternatives does the angle retain?
+
+Label a finite collection of admissible calibrations by $i\in I$. Allow different labels to carry the same parameter $\lambda_i$. Write $n(y)$ for the number with $\lambda_i=y$. The question in R²D is how many of these realizations remain compatible with the distinction I carry into the next count.
+
+**Theorem 210.18 (Count at a retained radial mark).** For $|y|\le 1$ let $M_\chi(y)$ count the labels giving the angle predicted by parameter $y$. Then
+
+$$
+M_\chi(y)=\left|\{i\in I:\Phi_{\lambda_i}(\chi)=\Phi_y(\chi)\}\right|
+=\begin{cases}
+|I| & \sin\chi=0,\\
+n(y) & \sin\chi\ne0 .
+\end{cases}
+\qquad (210.47)
+$$
+
+Now give each label an outward and an inward occurrence. Subtract the corresponding reciprocal angle on each passage. Keep the signed difference and discard the passage label. The number of occurrences giving $y\,g(x,e)$ is
+
+$$
+M_{\rm both}(y)=n(y)+n(-y).
+\qquad (210.48)
+$$
+
+**Proof.** In (210.42) every parameter multiplies the same $xJ_e(\sin\chi)$. This factor vanishes exactly at the turning marks. Elsewhere it cancels in the equality of two readings. At the outward crossing (210.45) selects $\lambda_i=y$. At the inward crossing it selects $\lambda_i=-y$. The two sets of occurrences are disjoint even at $y=0$. Add their counts. $\square$
+
+Take three profiles with parameters $-1,0,1$. All three give the same aphelion and the same return. Only $1$ gives $+g$ on the way out. If I retain just the signed difference, $-1$ on the way in gives that same $+g$.
+
+**Corollary 210.18.1 (Finite resolution).** Give each predicted outward angle a closed error interval of half-width $\epsilon\ge0$. The intervals are disjoint exactly when
+
+$$
+|\lambda-\mu|\,g(x,e)>2\epsilon .
+\qquad (210.49)
+$$
+
+**Proof.** A reading within $\epsilon$ of both centers puts them at most $2\epsilon$ apart. Conversely, at that separation or less their midpoint belongs to both intervals. Apply (210.45). $\square$
+
+## 210.22. What would I read at Mercury?
+
+**Theorem 210.19 (Mercury’s outward crossing).** Use the nominal elements and central calibration in (210.29). The difference in swept heliocentric angle at the outward crossing for $\lambda=1$ relative to $\lambda=0$ satisfies
+
+$$
+\begin{aligned}
+5.32067478&<10^9\,g_{\rm rad}<5.32067479,\\
+1.0974679535&<g_{\rm mas}<1.0974679536 .
+\end{aligned}
+\qquad (210.50)
+$$
+
+**Proof.** Substitute $p=a(1-e^2)$ and $x=\mu_G/(c^2p)$ in (210.43). The inputs are rational. Multiply the result in radians by $648000000/\pi$ to obtain milliarcseconds, using the bounds on $\pi$ of §210.14. $\square$
+
+The outward difference is **1.10 milliarcseconds** per unit change in $\lambda$. The inward difference has the opposite sign. The difference at the next perihelion is exactly zero.
+
+This is a calculated separation between two profiles at one event. It contributes nothing to the advance per century. An observational comparison requires independently established turning radii, a common angular reference and a way to identify the outward passage. For this pair, (210.49) requires $\epsilon<g/2$, with $g/2\simeq0.548734$ milliarcseconds. No measured residual entered (210.50).
+
+**What did closure carry?** At the next perihelion the same advance admits every profile in the family. Carry the angle swept to the outward mark as well and each distinct profile has its own reading. That single additional distinction changes the count.
 
 ### Formal verification
 
-Lean checks the finite counts, directed return, circular clock integration, turning polynomial, angular mean, two-shell limit, numerical bounds and inverse comparisons. The physical identification of the count, the geodesic description, the observational inputs and the conversion of fitted elements into turning labels are specified in the text. The S2 calculation and a separate integration of the radial equation accompany the proofs as numerical checks.
+Lean checks the counts, clock and orbital comparisons, limits and numerical bounds. The crossing proofs cover both passages, the integral, its extremum, the count with and without direction, and finite resolution. The physical identification, geodesic law and turning radii enter as inputs.

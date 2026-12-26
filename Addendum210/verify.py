@@ -81,7 +81,7 @@ def main():
     if "--record" in sys.argv:
         (P / "verification").mkdir(exist_ok=True)
         (P / "verification/axioms.txt").write_text(report, encoding="utf-8")
-    for src in ("checks.py", "clock_checks.py"):
+    for src in ("checks.py", "clock_checks.py", "crossing_checks.py"):
         print(run(sys.executable, src), flush=True)
 
 

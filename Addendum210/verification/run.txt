@@ -1,24 +1,29 @@
 Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
-✔ [2349/2365] Built R2D210.Dyadic
-✔ [2351/2379] Built R2D210.Mean
-✔ [2359/2379] Built R2D210.Catalog
-✔ [2362/2379] Built R2D210.Turns
-✔ [2363/2379] Built R2D210.Labels
-✔ [2364/2379] Built R2D210.Radial
-✔ [2368/2379] Built R2D210.Static
-✔ [2369/2379] Built R2D210.Orbit
-✔ [2371/2379] Built R2D210.Control
-✔ [2372/2379] Built R2D210.Profile
-✔ [2373/2379] Built R2D210.Mercury
-✔ [2374/2379] Built R2D210.Bridge
-✔ [2375/2379] Built R2D210.Blind
-✔ [2376/2379] Built R2D210.Inverse
-✔ [2377/2379] Built R2D210.Certificate
-✔ [2378/2379] Built R2D210
+✔ [2351/2366] Built R2D210.Dyadic
+✔ [2360/2384] Built R2D210.Catalog
+✔ [2362/2384] Built R2D210.Mean
+✔ [2363/2384] Built R2D210.Labels
+✔ [2364/2384] Built R2D210.Turns
+✔ [2365/2384] Built R2D210.Radial
+✔ [2367/2384] Built R2D210.Static
+✔ [2368/2384] Built R2D210.Orbit
+✔ [2371/2384] Built R2D210.Control
+✔ [2372/2384] Built R2D210.Profile
+✔ [2373/2384] Built R2D210.Mercury
+✔ [2374/2384] Built R2D210.Bridge
+✔ [2375/2384] Built R2D210.Inverse
+✔ [2376/2384] Built R2D210.Certificate
+✔ [2377/2384] Built R2D210.Blind
+✔ [2378/2384] Built R2D210.AngleCounts
+✔ [2379/2384] Built R2D210.Signal
+✔ [2380/2384] Built R2D210.CrossingMercury
+✔ [2381/2384] Built R2D210.Crossing
+✔ [2382/2384] Built R2D210.Marked
+✔ [2383/2384] Built R2D210
 Build completed successfully.
 mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
 All regression examples passed.
-157 named theorem declarations audited.
+196 named theorem declarations audited.
 Dependencies across the full audit: Classical.choice, Quot.sound, propext.
 Hopf shape and rotation checks: 8730
 Clock multipliers -12..12 and all return translations on 2..32 labels passed.
@@ -47,4 +52,11 @@ Leading=42.98047540973064, full lower=42.98048057139165, upper=42.98048057139685
 Four-sample to integral bound=5.19987975e-12 nominal arcsec/cy.
 300 four-sample estimates and 600 changes of the radial calibration.
 All exact finite checks passed.
+
+Exact count checks on 243 five-label families and 45 closed error intervals.
+Period 87.96946593 days, x = 2.66248205558E-8
+Leading comparison 28.6536503 vs 42.9804754 arcsec per nominal Julian century
+Angular difference 5.320674784E-9 radians or 1.097467954 mas at first p crossing for lambda=1
+By numerical integration of the two densities 1.097467953 mas
+Four angular landmarks and two intermediate phases passed for 100 combinations of scale, eccentricity and profile.
 

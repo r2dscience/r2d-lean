@@ -1,6 +1,6 @@
 # Proof index for Addendum 210
 
-The [manuscript](text/addendum-210-what-closes-at-perihelion.md) contains fifteen numbered theorems and four corollaries. The [entry point](R2D210.lean) imports all fifteen modules. Each list below uses the short names within the linked module. The full name of the main result is `R2D210.Bridge.count_to_angle`. The [audit](verification/axioms.txt) lists dependencies for all 157 declarations, including supporting lemmas. The [tests](Tests.lean) give forty additional examples.
+The [manuscript](text/addendum-210-what-closes-at-perihelion.md) contains nineteen numbered theorems and six corollaries. The [entry point](R2D210.lean) imports all twenty modules. Each list below uses the short names within the linked module. The full name of the main result is `R2D210.Bridge.count_to_angle`. The [audit](verification/axioms.txt) lists dependencies for all 196 declarations, including supporting lemmas. The [tests](Tests.lean) give 56 additional examples.
 
 The orbit calculation measures the excess in turns. Multiply the mean excess η by 2π for the angle δ in radians. The shell compactness t = m/R varies over the cycle. The orbital scale x = m/p stays fixed. At radial phase χ, q = e cos χ and t = x(1 + q). The function C is the completion fraction relative to its value at infinity.
 
@@ -112,3 +112,34 @@ For 0 < x < 1/6, taking the limit through small positive eccentricities recovers
 ## Scope of §210.18
 
 The formal results use the stated readings of the clock, support and compatible count. Identifying them physically, adopting test-body geodesic motion and assigning the quoted elements to turning labels are steps in the manuscript. The S2 calculation and independent integration in [checks.py](checks.py) are numerical checks. [clock_checks.py](clock_checks.py) provides additional finite and high-precision checks.
+
+## What survives one crossing?
+
+In §§210.19–22, Φ is a swept angle in radians from the initial direction. Lean uses **a** and **b** for the profile parameters λ and μ, **u** for χ and **l** for the label assignment. The polynomial Jₑ is called **wave** and g is called **gain**. The interval integral is taken directly over the profile of Theorem 210.14. These integral identities hold for arbitrary real parameters λ and μ. The text restricts their physical use to the positive band verified in that theorem.
+
+### Theorem 210.16 · §210.19 · (210.40)–(210.42)
+
+[Crossing](R2D210/Crossing.lean) · `harmonic`, `radius_iff`, `direction`, `two_passages`, `rate_split`, `integral_drift`, `swept`, `difference`, `apses`.
+
+The harmonic mean of the turning radii equals p. At the two marks the radial derivatives are pe and −pe. After the square root in the profile cancels the denominator, direct integration gives the difference between angles at an arbitrary phase. Aphelion and the full return both erase it. The harmonic identity assumes p > 0. The integral uses 0 < x ≤ 1/16 and |e| ≤ 1.
+
+### Theorem 210.17 and Corollary 210.17.1 · §210.20 · (210.43)–(210.46)
+
+[Signal](R2D210/Signal.lean) · `at_one`, `odd`, `circle`, `origin`, `mono`, `positive`, `zero_iff`, `magnitude`, `bound`, `peak_iff`.  
+[Crossing](R2D210/Crossing.lean) · `at_shell`, `outward`, `inward`, `recover`, `separation`, `greatest_iff`.
+
+For 0 < e < 1 the gain is positive. For distinct parameters the absolute angular separation reaches its upper bound exactly at R = p, where the rates agree. The sign distinguishes the two passages for a given nonzero change in parameter. One exact outward reading recovers λ in the specified family. At zero eccentricity the polynomial vanishes identically.
+
+### Theorem 210.18 and Corollary 210.18.1 · §210.21 · (210.47)–(210.49)
+
+[AngleCounts](R2D210/AngleCounts.lean) · `constant`, `single`, `affine`, `unmarked`.  
+[Marked](R2D210/Marked.lean) · `erased`, `retained`, `outward_count`, `unique_outward`, `direction_dropped`, `overlap`, `resolution`.
+
+The count is the cardinality of the labels in a fiber. Theorems for the actual integrals specialize the affine counting identity to the phase-dependent response. Each turning angle retains the full label count. Each nonturning mark preserves the multiplicity of the parameter, including repeated labels. The sum for an unmarked crossing concerns **signed differences from the corresponding reciprocal angle**. The two occurrences remain distinct even if their numerical values agree. The resolution theorem characterizes overlap of closed intervals by the weak inequality. Its negation is precisely (210.49). Intervals touching at one point overlap.
+
+### Theorem 210.19 · §210.22 · (210.50)
+
+[CrossingMercury](R2D210/CrossingMercury.lean) · `radians`, `milliarcseconds`.  
+[Marked](R2D210/Marked.lean) · `mercury_angle`.
+
+The first two certificates bound the gain in radians and milliarcseconds for the rational inputs of (210.29). The final certificate identifies the difference of two definite integrals for λ = 1 and λ = 0 with that same interval. The conversion uses 648000000/π milliarcseconds per radian and no period factor. [Independent checks](crossing_checks.py) compare the two original angular densities by numerical quadrature and enumerate small finite families exactly.

@@ -1,5 +1,9 @@
 import R2D210
 
+#print axioms R2D210.AngleCounts.affine
+#print axioms R2D210.AngleCounts.constant
+#print axioms R2D210.AngleCounts.single
+#print axioms R2D210.AngleCounts.unmarked
 #print axioms R2D210.Blind.band
 #print axioms R2D210.Blind.distinct
 #print axioms R2D210.Blind.equal_advance
@@ -36,6 +40,23 @@ import R2D210
 #print axioms R2D210.Control.rem_slope
 #print axioms R2D210.Control.return_ratio
 #print axioms R2D210.Control.solved
+#print axioms R2D210.Crossing.apses
+#print axioms R2D210.Crossing.at_shell
+#print axioms R2D210.Crossing.difference
+#print axioms R2D210.Crossing.direction
+#print axioms R2D210.Crossing.greatest_iff
+#print axioms R2D210.Crossing.harmonic
+#print axioms R2D210.Crossing.integral_drift
+#print axioms R2D210.Crossing.inward
+#print axioms R2D210.Crossing.outward
+#print axioms R2D210.Crossing.radius_iff
+#print axioms R2D210.Crossing.rate_split
+#print axioms R2D210.Crossing.recover
+#print axioms R2D210.Crossing.separation
+#print axioms R2D210.Crossing.swept
+#print axioms R2D210.Crossing.two_passages
+#print axioms R2D210.CrossingMercury.milliarcseconds
+#print axioms R2D210.CrossingMercury.radians
 #print axioms R2D210.Dyadic.cascade
 #print axioms R2D210.Dyadic.change_iff
 #print axioms R2D210.Dyadic.difference
@@ -63,6 +84,14 @@ import R2D210
 #print axioms R2D210.Labels.rotate_balance
 #print axioms R2D210.Labels.rotate_focus
 #print axioms R2D210.Labels.unchanged
+#print axioms R2D210.Marked.direction_dropped
+#print axioms R2D210.Marked.erased
+#print axioms R2D210.Marked.mercury_angle
+#print axioms R2D210.Marked.outward_count
+#print axioms R2D210.Marked.overlap
+#print axioms R2D210.Marked.resolution
+#print axioms R2D210.Marked.retained
+#print axioms R2D210.Marked.unique_outward
 #print axioms R2D210.Mean.coarse
 #print axioms R2D210.Mean.comparison
 #print axioms R2D210.Mean.finite_bound
@@ -135,6 +164,16 @@ import R2D210
 #print axioms R2D210.Radial.rem_at
 #print axioms R2D210.Radial.return_ratio
 #print axioms R2D210.Radial.semilatus
+#print axioms R2D210.Signal.at_one
+#print axioms R2D210.Signal.bound
+#print axioms R2D210.Signal.circle
+#print axioms R2D210.Signal.magnitude
+#print axioms R2D210.Signal.mono
+#print axioms R2D210.Signal.odd
+#print axioms R2D210.Signal.origin
+#print axioms R2D210.Signal.peak_iff
+#print axioms R2D210.Signal.positive
+#print axioms R2D210.Signal.zero_iff
 #print axioms R2D210.Static.circular_iff
 #print axioms R2D210.Static.common_support
 #print axioms R2D210.Static.conserved_iff

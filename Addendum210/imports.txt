@@ -10,6 +10,7 @@ Mathlib.Data.Complex.Basic
 Mathlib.Data.Finset.Card
 Mathlib.Data.Fintype.Card
 Mathlib.Data.Fintype.Pi
+Mathlib.Data.Fintype.Sum
 Mathlib.Data.Nat.ModEq
 Mathlib.Data.Real.Pi.Bounds
 Mathlib.Data.ZMod.Basic

@@ -78,3 +78,46 @@ example : Mean.pairCoefficient 0 ≠ Mean.correction e := by
   norm_num [e]
 example : 0 < century (Orbit.advance x e) - century (3*x) := by
   linarith [Certificate.integral.1, leading.2]
+
+-- An exact interior reading at Mercury's nominal scale.
+open R2D210.Crossing R2D210.AngleCounts
+example (p : ℝ) (hp : 0 < p) : 2*(p/(1+e))*(p/(1-e))/(p/(1+e)+p/(1-e)) = p :=
+  harmonic hp eccentricity.1 eccentricity.2
+example (p : ℝ) : HasDerivAt (radius p e) (p*e) (π/2) := (two_passages p e).1
+example (p : ℝ) : HasDerivAt (radius p e) (-(p*e)) (3*π/2) := (two_passages p e).2
+example (a : ℝ) : angle x e a π = angle x e 0 π :=
+  (apses domain.1 domain.2 Certificate.eccentric a).1
+example (a : ℝ) : angle x e a (2*π) = angle x e 0 (2*π) :=
+  (apses domain.1 domain.2 Certificate.eccentric a).2
+example (a : ℝ) : rate x e a (π/2) = rate x e 0 (π/2) :=
+  at_shell domain.1 domain.2 Certificate.eccentric a _ cos_pi_div_two
+example (p : ℝ) (hp : 0 < p) (u : ℝ) :
+    |angle x e 1 u - angle x e 0 u| = |(1:ℝ)-0| * Signal.gain x e ↔ radius p e u = p :=
+  greatest_iff domain.1 domain.2 eccentricity.1 eccentricity.2 hp one_ne_zero u
+example (a : ℝ) : (angle x e a (π/2) - angle x e 0 (π/2))/Signal.gain x e = a :=
+  Crossing.recover domain.1 domain.2 eccentricity.1 eccentricity.2 a
+example (a : ℝ) : angle x e a (3*π/2) - angle x e 0 (3*π/2) =
+    -(angle x e a (π/2) - angle x e 0 (π/2)) := by
+  rw [inward domain.1 domain.2 Certificate.eccentric a,
+    outward domain.1 domain.2 Certificate.eccentric a]
+  ring
+example (a u : ℝ) : angle x 0 a u = angle x 0 0 u := by
+  rw [swept domain.1 domain.2 (by norm_num : |(0:ℝ)| ≤ 1) a, Signal.circle]
+  ring
+
+-- Repeated parameter values are counted with their original multiplicity.
+example (l : Fin 7 → ℝ) : count (fun i => angle x e (l i) (2*π)) (angle x e 0 (2*π)) = 7 := by
+  rw [Marked.erased domain.1 domain.2 Certificate.eccentric l _ sin_two_pi, Fintype.card_fin]
+example (l : Fin 7 → ℝ) (y : ℝ) :
+    count (fun i => angle x e (l i) (π/2)) (angle x e y (π/2)) = count l y :=
+  Marked.outward_count domain.1 domain.2 eccentricity.1 eccentricity.2 l y
+example (l : Fin 7 → ℝ) (hl : Function.Injective l) (i : Fin 7) :
+    count (fun j => angle x e (l j) (π/2)) (angle x e (l i) (π/2)) = 1 :=
+  Marked.unique_outward domain.1 domain.2 eccentricity.1 eccentricity.2 hl i
+example (l : Fin 7 → ℝ) : count (Marked.residuals x e l) (0:ℝ) = count l 0 + count l 0 := by
+  simpa using Marked.direction_dropped domain.1 domain.2 eccentricity.1 eccentricity.2 l 0
+example (d : ℝ) : (∃ r : ℝ, |r-angle x e 1 (π/2)| ≤ d ∧ |r-angle x e 0 (π/2)| ≤ d) ↔
+    Signal.gain x e ≤ 2*d := by
+  simpa using Marked.resolution domain.1 domain.2 eccentricity.1 eccentricity.2 1 0 d
+example : 1.0974679535 < CrossingMercury.mas (angle x e 1 (π/2) - angle x e 0 (π/2)) :=
+  Marked.mercury_angle.1
