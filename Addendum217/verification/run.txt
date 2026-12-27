@@ -1,0 +1,21 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/11] Built R2D.Readings217
+✔ [3/11] Built R2D.Attention217
+✔ [4/11] Built R2D.Components217
+✔ [5/11] Built R2D.Calibration217
+✔ [6/11] Built R2D.Bounds217
+✔ [7/11] Built R2D.Assembly217
+✔ [8/11] Built R2D.Table217
+✔ [9/11] Built R2D.Examples217
+✔ [10/11] Built R2D
+Build completed successfully.
+PASS. 8 modules and 257 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+Audited named Lean theorems: {'public': 64, 'private': 39}
+Axiom allowlist: Classical.choice, Quot.sound, propext
+Labelled binary tables through 4 by 4, no unused labels: 46312
+Each interval complete. Every strict-gain test passed.
+All wirings, every sampled subset on 2–7 positions: (n-k)! completions.
+Unordered full sweeps coincide for every wiring.
+Exact integer shear comparisons: 2401
+PASS

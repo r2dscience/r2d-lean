@@ -1,0 +1,111 @@
+## Assembly217.lean
+R2D.Addendum217.blockSize_valid217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.tag_preserves217 [private] none
+R2D.Addendum217.lift_link217 [private] propext
+R2D.Addendum217.tagged_common217 [public] propext
+R2D.Addendum217.tag_reached217 [public] Classical.choice, propext
+R2D.Addendum217.tagged_joint217 [public] propext
+R2D.Addendum217.family_bounds217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.hundred_table217 [public] none
+R2D.Addendum217.realize_block217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.realize_family217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.family_iff217 [public] Classical.choice, Quot.sound, propext
+## Attention217.lean
+R2D.Addendum217.Attention.total_cons [private] propext
+R2D.Addendum217.Attention.total_nil [private] propext
+R2D.Addendum217.Attention.total_zero [private] propext
+R2D.Addendum217.Attention.total_add [private] propext
+R2D.Addendum217.Attention.mul_total [private] propext
+R2D.Addendum217.Attention.total_swap [private] Quot.sound, propext
+R2D.Addendum217.Attention.dot_transpose [public] Quot.sound, propext
+R2D.Addendum217.Attention.score_preserved [public] Quot.sound, propext
+R2D.Addendum217.Attention.scores_preserved [public] Quot.sound, propext
+R2D.Addendum217.Attention.output_preserved [public] Quot.sound, propext
+R2D.Addendum217.Attention.dot_two [private] propext
+R2D.Addendum217.Attention.shear_inverse [public] Quot.sound, propext
+R2D.Addendum217.Attention.shear_scores [public] Quot.sound, propext
+R2D.Addendum217.Attention.shear_geometry [public] propext
+## Bounds217.lean
+R2D.Addendum217.rectangle_identity [private] Quot.sound, propext
+R2D.Addendum217.component_excess [private] Quot.sound, propext
+R2D.Addendum217.excess_bounds [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.joint_bounds [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.singletons [private] Quot.sound, propext
+R2D.Addendum217.concentrated_valid [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.profile_iff [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.joint_interval_width [public] Quot.sound, propext
+R2D.Addendum217.strict_joint_gain [public] Classical.choice, Quot.sound, propext
+## Calibration217.lean
+R2D.Addendum217.Calibration.all_labels_reached [public] Quot.sound, propext
+R2D.Addendum217.Calibration.finite_same_classes [public] Quot.sound, propext
+R2D.Addendum217.Calibration.all_but_one [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Calibration.enough_tests [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Calibration.undo_swap [private] Quot.sound, propext
+R2D.Addendum217.Calibration.missing [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Calibration.two_unseen [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Calibration.length_run [private] propext
+R2D.Addendum217.Calibration.replay [private] Quot.sound, propext
+R2D.Addendum217.Calibration.adaptive_lower_bound [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Calibration.one_offset_test [public] Quot.sound, propext
+R2D.Addendum217.Calibration.two_offsets [public] Quot.sound, propext
+## Components217.lean
+R2D.Addendum217.mem_labels217 [public] Quot.sound, propext
+R2D.Addendum217.nodup_labels217 [public] Quot.sound, propext
+R2D.Addendum217.mem_left217 [public] Quot.sound, propext
+R2D.Addendum217.mem_right217 [public] Quot.sound, propext
+R2D.Addendum217.nodup_left217 [public] Quot.sound, propext
+R2D.Addendum217.nodup_right217 [public] Quot.sound, propext
+R2D.Addendum217.count_subset217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.labels_mono217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.labels_add217 [private] Quot.sound, propext
+R2D.Addendum217.labels_old217 [private] Quot.sound, propext
+R2D.Addendum217.crossing217 [private] Quot.sound, propext
+R2D.Addendum217.grow217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.rectangle_length217 [private] propext
+R2D.Addendum217.mem_rectangle217 [private] Quot.sound, propext
+R2D.Addendum217.component_bounds217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.rectangle_nodup217 [private] Quot.sound, propext
+R2D.Addendum217.positive_range217 [private] Quot.sound, propext
+R2D.Addendum217.grid_nodup217 [private] Quot.sound, propext
+R2D.Addendum217.grid_axes217 [private] Quot.sound, propext
+R2D.Addendum217.component_interval217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.component_min217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.component_max217 [public] Classical.choice, Quot.sound, propext
+## Examples217.lean
+R2D.Addendum217.Examples.lost_pairing [public] none
+R2D.Addendum217.Examples.common_one [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Examples.can_reach [private] none
+R2D.Addendum217.Examples.add_fourth_square [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.Examples.rectangle_work [public] Classical.choice, Quot.sound, propext
+## Readings217.lean
+R2D.Addendum217.reads_iff_decoder [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.chain_append [public] none
+R2D.Addendum217.chain_reverse [public] none
+R2D.Addendum217.common_eq_iff [public] Quot.sound, propext
+R2D.Addendum217.common_iff [public] Quot.sound, propext
+R2D.Addendum217.joint_iff [public] none
+R2D.Addendum217.recover_joint_iff [public] none
+R2D.Addendum217.common_can_only_lose [public] Quot.sound, propext
+R2D.Addendum217.joint_can_only_gain [public] none
+R2D.Addendum217.gain_iff [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.fixed_processing [public] none
+R2D.Addendum217.same_required_classes [public] none
+R2D.Addendum217.tests_survive [public] Quot.sound, propext
+R2D.Addendum217.four_common_constant [public] none
+R2D.Addendum217.four_joint_complete [public] none
+R2D.Addendum217.both_requires_pair [public] none
+## Table217.lean
+R2D.Addendum217.follow217 [private] none
+R2D.Addendum217.endpoint217 [private] none
+R2D.Addendum217.reverse217 [private] none
+R2D.Addendum217.index_eq217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.chosen217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.tag_correct217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.link_chain217 [public] none
+R2D.Addendum217.union_count217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.split_labels217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.lift_link217 [private] none
+R2D.Addendum217.restrict_link217 [private] none
+R2D.Addendum217.singleton_length217 [private] Classical.choice, Quot.sound, propext
+R2D.Addendum217.decompose217 [public] Classical.choice, Quot.sound, propext
+R2D.Addendum217.table_bounds217 [public] Classical.choice, Quot.sound, propext

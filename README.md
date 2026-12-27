@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 217 · What Must Different Intelligences Agree Upon?
+
+[Open the Lean project](Addendum217/README.md) · [Proof guide](Addendum217/PROOFS.md) · [Theorem index](Addendum217/verification/theorems.csv) · [Verification record](Addendum217/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-217-what-must-different-intelligences-agree-upon.md)
+
+Two observers may have no varying answer that each can give independently and still be able to identify every assignment together. If each distinguishes 100 classes and the common classification has one class, every joint count from 199 to 10,000 is attainable.
+
+The eight Lean modules contain 64 public theorem declarations and 39 private helpers. They also establish the one-versus-99 calibration result for two dials with 100 positions each and prove that a change of query and key coordinates can preserve every attention score. The manuscript proposes a human–AI collaboration test and gives the rationale for the R²D Critical Evaluation Project.
+
 ## Addendum 216 · Who Is Taking the Turing Test?
 
 [Open the Lean project](Addendum216/README.md) · [Proof guide](Addendum216/PROOFS.md) · [Theorem index](Addendum216/verification/theorems.csv) · [Verification record](Addendum216/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-216-who-is-taking-the-turing-test.md)
