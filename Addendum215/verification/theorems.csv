@@ -1,0 +1,86 @@
+module file,source line,visibility,theorem,axiom dependencies
+Area.lean,19,public,R2D215.Area.local_weight,"[propext, Quot.sound]"
+Area.lean,32,public,R2D215.Area.inverse_split,"[propext, Quot.sound, Classical.choice]"
+Area.lean,67,public,R2D215.Area.sample_gap,"[Classical.choice, propext, Quot.sound]"
+Area.lean,73,public,R2D215.Area.sample_order,"[propext, Quot.sound]"
+Area.lean,83,public,R2D215.Area.third_order,"[propext, Quot.sound, Classical.choice]"
+Area.lean,90,public,R2D215.Area.opening,[]
+Clock.lean,30,private,R2D215.Clock.positive_total,"[propext, Quot.sound]"
+Clock.lean,42,private,R2D215.Clock.sum_scaled,[propext]
+Clock.lean,52,private,R2D215.Clock.shares_of_scaled,"[propext, Quot.sound]"
+Clock.lean,64,public,R2D215.Clock.clock_of_reciprocal_shares,"[Classical.choice, propext, Quot.sound]"
+Clock.lean,84,public,R2D215.Clock.reciprocal_shares_iff,"[Classical.choice, propext, Quot.sound]"
+Clock.lean,95,public,R2D215.Clock.fixed_total_iff,"[propext, Classical.choice, Quot.sound]"
+Clock.lean,128,public,R2D215.Clock.four_reciprocals,[propext]
+Clock.lean,142,public,R2D215.Clock.four_profiles,[]
+Clock.lean,150,public,R2D215.Clock.four_totals,[]
+Clock.lean,158,public,R2D215.Clock.exchanged_fails,[propext]
+Inverse.lean,34,private,R2D215.Inverse.dvd_of_square_dvd_square,[propext]
+Inverse.lean,46,public,R2D215.Inverse.clear_square,[propext]
+Inverse.lean,53,private,R2D215.Inverse.total_of_row,[propext]
+Inverse.lean,64,private,R2D215.Inverse.total_pos,"[propext, Quot.sound]"
+Inverse.lean,78,public,R2D215.Inverse.pair_square,"[propext, Quot.sound]"
+Inverse.lean,91,public,R2D215.Inverse.cross_rows,"[propext, Quot.sound]"
+Inverse.lean,104,public,R2D215.Inverse.normalized_unique,"[propext, Quot.sound]"
+Inverse.lean,110,public,R2D215.Inverse.coefficient_unique,"[propext, Quot.sound]"
+Inverse.lean,129,public,R2D215.Inverse.roots_realize,"[propext, Quot.sound]"
+Inverse.lean,141,public,R2D215.Inverse.finite_inverse_iff,"[propext, Quot.sound, Classical.choice]"
+Inverse.lean,156,public,R2D215.Inverse.recover_phase_and_factor,"[propext, Quot.sound]"
+Inverse.lean,168,public,R2D215.Inverse.four_cells_inverse,"[propext, Quot.sound]"
+Inverse.lean,193,public,R2D215.Inverse.two_cells_impossible,"[propext, Quot.sound]"
+Pairing.lean,30,private,R2D215.Pairing.length_rows,[propext]
+Pairing.lean,39,public,R2D215.Pairing.pair_count,[propext]
+Pairing.lean,43,public,R2D215.Pairing.total_pairs,[propext]
+Pairing.lean,53,private,R2D215.Pairing.gap_identity_le,"[propext, Quot.sound]"
+Pairing.lean,60,public,R2D215.Pairing.gap_identity,"[propext, Quot.sound]"
+Pairing.lean,68,public,R2D215.Pairing.gap_zero,"[propext, Quot.sound]"
+Pairing.lean,88,private,R2D215.Pairing.row_identity,"[propext, Quot.sound]"
+Pairing.lean,99,public,R2D215.Pairing.dispersion_identity,"[propext, Quot.sound]"
+Pairing.lean,114,public,R2D215.Pairing.count_bound,"[propext, Quot.sound]"
+Pairing.lean,118,public,R2D215.Pairing.denominator_positive,"[propext, Quot.sound]"
+Pairing.lean,124,private,R2D215.Pairing.row_zero,"[propext, Quot.sound]"
+Pairing.lean,131,public,R2D215.Pairing.dispersion_zero,"[propext, Quot.sound]"
+Pairing.lean,138,public,R2D215.Pairing.equality_iff_uniform,"[propext, Quot.sound, Classical.choice]"
+Pairing.lean,143,public,R2D215.Pairing.strict_iff_nonuniform,"[propext, Quot.sound, Classical.choice]"
+Pairing.lean,157,private,R2D215.Pairing.replicate_totals,"[propext, Quot.sound]"
+Pairing.lean,167,public,R2D215.Pairing.coarse_totals,"[propext, Quot.sound]"
+Pairing.lean,179,public,R2D215.Pairing.split_totals,"[propext, Quot.sound]"
+Pairing.lean,196,public,R2D215.Pairing.equal_split_invariance,"[propext, Quot.sound]"
+Pairing.lean,206,public,R2D215.Pairing.same_terms_different_profiles,[]
+Pairing.lean,214,private,R2D215.Pairing.append_K,[propext]
+Pairing.lean,220,private,R2D215.Pairing.append_Q,[propext]
+Pairing.lean,227,public,R2D215.Pairing.regroup_K,[propext]
+Pairing.lean,233,private,R2D215.Pairing.regroup_M,[propext]
+Pairing.lean,245,private,R2D215.Pairing.regroup_Q,"[propext, Quot.sound]"
+Pairing.lean,261,public,R2D215.Pairing.refinement_identity,"[propext, Quot.sound]"
+Pairing.lean,271,public,R2D215.Pairing.refinement_monotone,"[propext, Quot.sound]"
+Pairing.lean,277,private,R2D215.Pairing.total_dispersion_zero,"[propext, Quot.sound]"
+Pairing.lean,285,public,R2D215.Pairing.refinement_equality_iff,"[propext, Quot.sound, Classical.choice]"
+Pairing.lean,313,private,R2D215.Pairing.plus_row_total,"[propext, Quot.sound]"
+Pairing.lean,322,public,R2D215.Pairing.plus_table,"[propext, Quot.sound]"
+Pairing.lean,331,public,R2D215.Pairing.minus_table,"[propext, Quot.sound]"
+Pairing.lean,346,public,R2D215.Pairing.two_shares,"[propext, Quot.sound, Classical.choice]"
+Pairing.lean,355,public,R2D215.Pairing.zero_smaller_iff_uniform,"[propext, Quot.sound, Classical.choice]"
+Refinement.lean,12,public,R2D215.Refinement.same_density,"[propext, Quot.sound]"
+Refinement.lean,19,public,R2D215.Refinement.replication_forces_weight,[propext]
+Refinement.lean,28,public,R2D215.Refinement.split_dispersion,"[propext, Quot.sound]"
+Refinement.lean,34,public,R2D215.Refinement.square_compare,"[propext, Quot.sound, Classical.choice]"
+Refinement.lean,59,public,R2D215.Refinement.refine_criterion,"[propext, Quot.sound, Classical.choice]"
+Refinement.lean,68,public,R2D215.Refinement.four_cells,[]
+Returns.lean,37,public,R2D215.Returns.within_lap,[]
+Returns.lean,40,public,R2D215.Returns.keep_at_cut,[]
+Returns.lean,42,public,R2D215.Returns.flip_at_cut,[]
+Returns.lean,44,public,R2D215.Returns.full_return_iff,[]
+Returns.lean,56,public,R2D215.Returns.period_one_vs_two,[]
+Returns.lean,63,public,R2D215.Returns.returns_keep,[]
+Returns.lean,68,public,R2D215.Returns.returns_flip,[]
+Returns.lean,85,public,R2D215.Returns.identical_records,[]
+Returns.lean,89,public,R2D215.Returns.same_data_different_counts,[]
+Returns.lean,105,public,R2D215.Returns.no_universal_decoder,[]
+Returns.lean,119,public,R2D215.Returns.first_cut_separates,[]
+Returns.lean,122,public,R2D215.Returns.fixed_contribution,[]
+Returns.lean,130,public,R2D215.Returns.equivalent_peers,[]
+Shells.lean,19,public,R2D215.Shells.cross_excess,"[propext, Quot.sound]"
+Shells.lean,26,public,R2D215.Shells.cross_strict,"[propext, Quot.sound]"
+Shells.lean,39,public,R2D215.Shells.no_rank_one,"[propext, Quot.sound]"
+Shells.lean,49,public,R2D215.Shells.no_common_row_scaling,"[propext, Quot.sound]"

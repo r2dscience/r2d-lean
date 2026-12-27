@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 215 · The Form of an Orbit
+
+[Open the Lean project](Addendum215/README.md) · [Proof index](Addendum215/PROOFS.md) · [Verification record](Addendum215/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-215-the-form-of-an-orbit.md)
+
+Four sampled clock weights give $32/41$ on an ellipse with axis ratio $4/5$. The manuscript derives the difference between samples and integrated intervals. It then recovers normalized area and relative radius from timing and direction at the focus.
+
+The seven Lean modules contain 68 public theorem declarations and 17 private helpers. They give a criterion for recovering integer phase counts and exhibit two clocks with the same overall fraction of agreement. The return counterexample shows why a complete ordinary orbital record can leave the enclosing count unresolved.
+
 ## Addendum 214 · What Must Occur Together?
 
 [Open the Lean project](Addendum214/README.md) · [Proof index](Addendum214/PROOFS.md) · [Verification record](Addendum214/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-214-what-must-occur-together.md)

@@ -1,0 +1,36 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/10] Built R2D215.Clock
+✔ [3/10] Built R2D215.Returns
+✔ [4/10] Built R2D215.Shells
+✔ [5/10] Built R2D215.Refinement
+✔ [6/10] Built R2D215.Inverse
+✔ [7/10] Built R2D215.Pairing
+✔ [8/10] Built R2D215.Area
+✔ [9/10] Built R2D215
+Build completed successfully.
+PASS. 7 modules and 160 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+68 public theorems and 17 private helpers matched the source index.
+50 comparisons of sampled and integrated phase readings passed.
+Opening coefficient and paired shares passed.
+Integer criterion on 8019 two-cell catalogues. 2267 admit exact recovery and 5752 fail the square test.
+625 finite tables passed the two-share identity.
+7936 ordered three-cell examples passed. Four-class example 32/41 [Fraction(20, 41), Fraction(8, 41), Fraction(5, 41), Fraction(8, 41)]
+e=.6 M=   4 B=0.9010522025 TV (exact clock, reversed) = 0.0218947388 0.3453350012
+e=.6 M=  16 B=0.8081920733 TV (exact clock, reversed) = 0.0029051953 0.4014400782
+e=.6 M=  64 B=0.8004783600 TV (exact clock, reversed) = 0.0002339636 0.4094950416
+e=.6 M= 256 B=0.8000300471 TV (exact clock, reversed) = 0.0000144375 0.4096377546
+e=.6 M=1024 B=0.8000018785 TV (exact clock, reversed) = 0.0000009027 0.4096646606
+Ideal clock, comparison clock, reversed assignment, phase and direction checks passed.
+Time and angle only. e=0  area ratio=1.00000000  max radius error=8.16e-13  max phase error=4.33e-13
+Time and angle only. e=0.205636  area ratio=0.97862856  max radius error=8.45e-09  max phase error=4.2e-10
+Time and angle only. e=0.6  area ratio=0.80000002  max radius error=9.73e-08  max phase error=1.83e-08
+Time and angle only. e=0.88  area ratio=0.47497406  max radius error=1.54e-06  max phase error=8.18e-07
+Second harmonic retains B and fails the one-cosine test.
+Mercury nominal m/p 2.66248205558218656331303404227194979380333681377877262E-8
+model -1 near/far contrast in ppb 5.7065387
+model 0 near/far contrast in ppb 10.9500406
+model 1 near/far contrast in ppb 16.1935425
+Two-shell example squared factors 50/91 68/117 74/119 100/153 cross-product gap 32/13923
+Shell inversion and obstruction checks passed.
+PASS. Manifest, build, audit, source index and three numerical tables verified.
