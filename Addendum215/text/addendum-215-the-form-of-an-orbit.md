@@ -514,9 +514,15 @@ I then covered every distance. With the clock and the directions still in view, 
 
 In muscle I could read the force and velocity of the enclosing shortening separately from the displacement and recurrence in the working body. Kepler’s equal-area law gives the orbital counterpart of the latter reading. The count that entered the proposed shortening-heat comparison also reads the form of the orbit. Neither the partition of the enclosing gravitational constraint nor its renewal follows from that count alone.
 
-In Addendum 213 I asked which changes a muscle could sustain while remaining one muscle. Here I can restore the entire ellipse, restore its timing and restore every ordinary mark, while leaving a further question open.
+In Addendum 213 I asked which changes a muscle could sustain while remaining one muscle.
 
-**What must this orbit carry into the next for the enclosing One to have returned?**
+Consider a muscle that shortens. Its molecular switches repeatedly return. With each return, the muscle can become shorter. The recurrence of the subordinate ones is compatible with a change in the enclosing One.
+
+Now consider the Moon. It repeatedly returns to perigee while its orbit recedes from Earth.
+
+In both comparisons I can read the form of the subordinate closure. In muscle I can also read the enclosing change realized through those closures.
+
+**When the molecular switches return, the muscle shortens. When the Moon returns, what is the enclosing gravitational change being realized?**
 
 ### Sources
 
