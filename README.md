@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 214 · What Must Occur Together?
+
+[Open the Lean project](Addendum214/README.md) · [Proof index](Addendum214/PROOFS.md) · [Verification record](Addendum214/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-214-what-must-occur-together.md)
+
+The same 464 marked beginnings and ends admit 465 different occurrence distributions. Requiring complementary pairs fixes the distribution while leaving every choice at any 116 of the 232 variable places available. At 117 places, some choices have no paired completion.
+
+The nine modules contain 85 named theorems and supporting lemmas. Lean also checks two converse examples. Even equal occurrence counts for all four joint states can leave the returns impossible to pair. The pairing in muscle remains a proposed physical condition.
+
 ## Addendum 213 · The Form of Muscle
 
 [Open the Lean project](Addendum213/README.md) · [Proof index](Addendum213/PROOFS.md) · [Verification record](Addendum213/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-213-the-form-of-muscle.md)

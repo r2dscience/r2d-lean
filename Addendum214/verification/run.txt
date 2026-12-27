@@ -1,0 +1,28 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+✔ [2/12] Built R2D214.Wholes
+✔ [3/12] Built R2D214.Records
+✔ [4/12] Built R2D214.Matching
+✔ [5/12] Built R2D214.Spectrum
+✔ [6/12] Built R2D214.Cycles
+✔ [7/12] Built R2D214.Opening
+✔ [8/12] Built R2D214.Joint
+✔ [9/12] Built R2D214.Order
+✔ [10/12] Built R2D214.Results
+✔ [11/12] Built R2D214
+Build completed successfully.
+PASS. 9 modules and 197 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+All 85 explicit theorem declarations accounted for.
+Python 3.12.16
+Start 00 counts for (1,4,3), (2,4,2), (3,4,1) [8, 26, 24]
+Start 01 counts for (1,4,3), (2,4,2), (3,4,1) [16, 26, 16]
+Start 10 counts for (1,4,3), (2,4,2), (3,4,1) [16, 26, 16]
+Start 11 counts for (1,4,3), (2,4,2), (3,4,1) [24, 26, 8]
+All 232 returns have a complementary rotation at each of the four starts.
+Exactly 465 unrestricted profiles. The paired profile is (928, 1856, 928).
+Two completion families checked at every size 0 through 116. At 117 the minimum residual is 2.
+Repeated R has the exact class ratio. Counts by state {'00': 928, '01': 1160, '10': 696, '11': 928}
+Repeated S gives 928 visits per joint state without a complementary pair.
+231 rotations of P and one of R balance without a complementary matching.
+PASS
