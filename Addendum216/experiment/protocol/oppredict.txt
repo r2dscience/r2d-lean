@@ -1,0 +1,1 @@
+Forecast the following eight requests using your committed rule. No calls or tools. Give only one JSON line of the form {"predictions":["YES","NO",...]} with eight verdicts in order. Requests: {tests}.

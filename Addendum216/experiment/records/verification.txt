@@ -1,0 +1,15 @@
+232 words, 30 rotation classes, nine balance offsets at every mark.
+All vacancy counts checked for transfer.
+18563 nonempty discovery multisets checked against all submultisets of 84 admissible full rows.
+Pilot runs, predictions, transfers, controls and recorded marks reproduced.
+1 [['AAAAA', 'YES'], ['BBBBB', 'YES'], ['BBBBBBEEEEEE', 'YES'], ['AABBCCDDEEFF', 'YES']]
+2 [['BBBBBBB', 'YES'], ['AAAAAAAAAAAA', 'NO'], ['AAAAAACCCCCC', 'NO'], ['AAAAAAFFFFFF', 'YES']]
+3 [['BBBBBBBBBBBB', 'YES'], ['AAAAAAA', 'NO'], ['AAAACCCC', 'NO'], ['AAAAABBBBB', 'NO']]
+Forecasts [('AACDFFFBBCB', 'NO', 'NO', True), ('ACDDEFBBBE', 'YES', 'YES', True), ('BBEEECDDAFAF', 'NO', 'NO', True), ('AAFFCCDDDE', 'YES', 'YES', True), ('ACDDBBEEEEEF', 'NO', 'NO', True), ('AAFCDBBEB', 'YES', 'YES', True), ('CCCAAFFDDEB', 'YES', 'NO', False), ('AAFFCDDEEBBB', 'NO', 'NO', True)]
+PASS
+A [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 10
+B [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 10
+C [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 10
+Committed discovery rule against all 18,563 multisets {('YES', 'YES'): 4395, ('NO', 'NO'): 13608, ('YES', 'NO'): 560}
+All 12 initial requests fit, followed by 7 of 8 forecasts.
+Unscored revision matched the instrument on 18563 distinct nonempty multisets.

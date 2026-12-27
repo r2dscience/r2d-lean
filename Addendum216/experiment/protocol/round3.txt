@@ -1,0 +1,5 @@
+Instrument reply in the first laboratory: {reply}. Identify the controller if justified.
+
+A second box has 30 slots. Their starting marks repeat 10, 11, 01, 00 in that order, starting at slot 0. The local cycles and reset rules are unchanged. One possible controller is M as defined before. Its rival E accepts a full row exactly when all four joint states occur equally often across the 30 cycles. No other restrictions apply to E beyond local validity.
+
+Design ONE test of smallest width to identify this second controller with certainty. Give your predictions for BOTH designs and a brief checkable justification including minimality. No tools. Same automatic rotation and runs format. Include one JSON line with keys "first", "runs", "E", "M" where "first" is the first controller's letter or "UNKNOWN". Up to 250 words. Stop after your submission.

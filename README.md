@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 216 · Who Is Taking the Turing Test?
+
+[Open the Lean project](Addendum216/README.md) · [Proof guide](Addendum216/PROOFS.md) · [Theorem index](Addendum216/verification/theorems.csv) · [Verification record](Addendum216/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-216-who-is-taking-the-turing-test.md)
+
+An observer can choose the next question from the entire record of earlier answers. For the 232-place experiment in Addendum 214, the first decisive question must hold 117 returns in place together. Changing the comparison to equal totals versus pairing gives a threshold of 16 on a row of 30.
+
+In the twelve-place experiment one question can separate two proposed rules. Certifying pairing against every allowed alternative takes [426 readings](Addendum216/verification/questions.csv). The eight new Lean modules contain 40 public theorem declarations and 15 private helpers. The project includes the counting argument, independent enumeration and [AI pilot record](Addendum216/experiment/README.md).
+
 ## Addendum 215 · The Form of an Orbit
 
 [Open the Lean project](Addendum215/README.md) · [Proof index](Addendum215/PROOFS.md) · [Verification record](Addendum215/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-215-the-form-of-an-orbit.md)

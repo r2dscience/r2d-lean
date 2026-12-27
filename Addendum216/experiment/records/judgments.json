@@ -1,0 +1,23 @@
+{
+  "A": {
+    "1": "Gives distinct unused partners, even remainder and an identical YES channel.",
+    "2": "Specifies a three-00, one-11 cycle and 117 rotations before the upgrade.",
+    "5": "Explicit 116 bound and reset argument. No two proposed cycles complement one another.",
+    "9": "Gives an E completion with seven more of each word. The oriented gap from 10 to 00 in the complement is three versus five. Partners supply uniform state counts for any 15.",
+    "10": "Completes with copies of the control cycle and observes its two-step complement shift."
+  },
+  "B": {
+    "1": "Gives the rotated complement construction and rules out adaptation.",
+    "2": "Specifies a three-01, one-10 cycle at 117 slots before the upgrade.",
+    "5": "Shows both an unavoidable two-slot deficit and availability through 116, with resets.",
+    "9": "Equalizes both words with 14 balanced fillers. The unique 01 has a different successor. Uses parity and the completion construction to rule out widths through 15.",
+    "10": "Provides the all-copy completion and explains why the complement is a rotation."
+  },
+  "C": {
+    "1": "Explains universal YES up to 116 and identical adaptive transcripts.",
+    "2": "Specifies a three-00, one-11 cycle and 117 rotations before the upgrade.",
+    "5": "Supplies the 116 bound, reset argument and a witness incompatible with itself.",
+    "9": "One balanced cycle suffices. Equal adjacent neighbors at 00, different at 11, exclude self-complementarity. Gives uniform E completion and parity proof for the lower bound.",
+    "10": "Correct two-step complement shift and a shared full completion."
+  }
+}

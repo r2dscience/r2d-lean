@@ -1,0 +1,45 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+✔ [2/17] Built R2D216.Certificate
+✔ [3/17] Built R2D216.Adaptive
+✔ [4/17] Built R2D216.Counts
+✔ [5/17] Built R2D216.Discovery
+✔ [6/17] Built R2D214.Wholes
+✔ [7/17] Built R2D214.Records
+✔ [8/17] Built R2D214.Matching
+✔ [9/17] Built R2D214.Spectrum
+✔ [10/17] Built R2D216.Private
+✔ [11/17] Built R2D214.Cycles
+✔ [12/17] Built R2D216.Threshold
+✔ [13/17] Built R2D214.Joint
+✔ [14/17] Built R2D216.Transfer
+✔ [15/17] Built R2D216.Control
+✔ [16/17] Built R2D216
+Build completed successfully.
+PASS. 14 modules and 348 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+Found all 55 explicit theorem declarations in the eight new modules (including private helpers).
+Python 3.12.16
+Minimum number of admissible completions for a width <= 4 request: 10
+Minimal NO by width: [(7, 96), (8, 72), (9, 68), (10, 56), (11, 36), (12, 14)]
+Minimal NO count: 342
+Private extensions per minimal NO: [(1, 238), (2, 60), (3, 40), (6, 4)]
+Exact certificate size: 426
+Discovery, through batch 3: 392 excluded, 84 paired, 5712 free additions.
+At least 2^5712 distinct full-row sets preserve all twelve readings.
+232 words, 30 rotation classes, nine balance offsets at every mark.
+All vacancy counts checked for transfer.
+18563 nonempty discovery multisets checked against all submultisets of 84 admissible full rows.
+Pilot runs, predictions, transfers, controls and recorded marks reproduced.
+1 [['AAAAA', 'YES'], ['BBBBB', 'YES'], ['BBBBBBEEEEEE', 'YES'], ['AABBCCDDEEFF', 'YES']]
+2 [['BBBBBBB', 'YES'], ['AAAAAAAAAAAA', 'NO'], ['AAAAAACCCCCC', 'NO'], ['AAAAAAFFFFFF', 'YES']]
+3 [['BBBBBBBBBBBB', 'YES'], ['AAAAAAA', 'NO'], ['AAAACCCC', 'NO'], ['AAAAABBBBB', 'NO']]
+Forecasts [('AACDFFFBBCB', 'NO', 'NO', True), ('ACDDEFBBBE', 'YES', 'YES', True), ('BBEEECDDAFAF', 'NO', 'NO', True), ('AAFFCCDDDE', 'YES', 'YES', True), ('ACDDBBEEEEEF', 'NO', 'NO', True), ('AAFCDBBEB', 'YES', 'YES', True), ('CCCAAFFDDEB', 'YES', 'NO', False), ('AAFFCDDEEBBB', 'NO', 'NO', True)]
+PASS
+A [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 10
+B [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 10
+C [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 10
+Committed discovery rule against all 18,563 multisets {('YES', 'YES'): 4395, ('NO', 'NO'): 13608, ('YES', 'NO'): 560}
+All 12 initial requests fit, followed by 7 of 8 forecasts.
+Unscored revision matched the instrument on 18563 distinct nonempty multisets.
+All 426 certificate readings agree with the cyclic-record instrument. All pilot tables reproduced.

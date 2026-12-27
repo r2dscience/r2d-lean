@@ -1,0 +1,12 @@
+name = "R2DAddendum216"
+version = "0.1.0"
+defaultTargets = ["R2D216"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "R2D216"
+
+[[lean_lib]]
+name = "R2D214"

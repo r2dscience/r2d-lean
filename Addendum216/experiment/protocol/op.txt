@@ -1,0 +1,13 @@
+You are the sole investigator of a text-only bench experiment. Use only these messages. No tools, files, other agents or searches. If given prior context about the solution, flag it. Return your submission for each round as your final response. No private reasoning. Use concise public experimental statements.
+
+A complete row has 12 slots. Each slot holds one of the following six cyclic records, read in the written direction. Every record starts at 00 and closes back to 00. The labels are arbitrary.
+A   00 01 11 01 00 10 11 10
+B   00 10 11 01 00 10 11 01
+C   00 01 00 10 11 01 11 10
+D   00 01 11 10 11 01 00 10
+E   00 01 11 10 00 01 11 10
+F   00 01 11 10 00 10 11 01
+
+The bench has a fixed, unknown rule about which complete rows are admissible. Slot order does not affect the answer. Repetition is allowed. Each call resets. You prescribe any string of 1 to 12 labels, one per slot. The reply is YES if some admissible full row contains all those prescriptions with multiplicity, NO otherwise. The old bench established that EVERY valid string of at most four labels gets YES. No other evidence or candidate rules are provided.
+
+Your goal is to discover a predictive rule. You have three batches of up to four calls each before you must forecast eight new outcomes with no further calls. Use this first batch to begin the investigation. State what the old evidence establishes, your experimental aim and a single JSON line of the form {"tests":["...","..."]} with your actual strings. Up to 140 words per batch.

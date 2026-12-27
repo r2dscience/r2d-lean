@@ -1,0 +1,1 @@
+Readouts in order: {reply}. Commit your predictive rule now, before seeing the forecast items. State its limits. Up to 170 words. No additional calls or tools.

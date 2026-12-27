@@ -1,0 +1,1 @@
+Readouts in order: {reply}. Submit batch {index} (up to four strings) with the same JSON format. Briefly state what you are testing. No tools.

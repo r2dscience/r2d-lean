@@ -1,0 +1,47 @@
+{
+  "A": {
+    "width": 117,
+    "vacant": 115,
+    "unmatched": 117,
+    "balance_deficit": 117,
+    "answers": {
+      "F": "YES",
+      "M": "NO"
+    },
+    "separates": true,
+    "reply": "NO",
+    "predicted": true,
+    "minimum": true,
+    "submission_sha256": "efa6aa441238d7fc01fafe73b07a5077f527995896d4ad547435e830d747c343"
+  },
+  "B": {
+    "width": 117,
+    "vacant": 115,
+    "unmatched": 117,
+    "balance_deficit": 117,
+    "answers": {
+      "F": "YES",
+      "M": "NO"
+    },
+    "separates": true,
+    "reply": "YES",
+    "predicted": true,
+    "minimum": true,
+    "submission_sha256": "af18814013f701b0836dc9314071f89b2f3bb7911bc2fc14f17b123ed6517d23"
+  },
+  "C": {
+    "width": 117,
+    "vacant": 115,
+    "unmatched": 117,
+    "balance_deficit": 117,
+    "answers": {
+      "F": "YES",
+      "M": "NO"
+    },
+    "separates": true,
+    "reply": "YES",
+    "predicted": true,
+    "minimum": true,
+    "submission_sha256": "ee2bad98a980b7d700bcb7916d7a7d69dc725cbd75b28483d9e60c35a40dbeed"
+  }
+}

@@ -1,0 +1,56 @@
+module file,source line,visibility,theorem,axiom dependencies
+Adaptive.lean,36,public,R2D216.same_run,[propext]
+Adaptive.lean,51,public,R2D216.once_read,[]
+Adaptive.lean,55,public,R2D216.same_iff,[propext]
+Adaptive.lean,69,public,R2D216.resolves_iff,"[Classical.choice, propext, Quot.sound]"
+Certificate.lean,18,public,R2D216.Certificate.transcript_lower_bound,"[propext, Classical.choice, Quot.sound]"
+Certificate.lean,56,public,R2D216.Certificate.certificate_suffices,"[Classical.choice, propext, Quot.sound]"
+Certificate.lean,78,public,R2D216.Certificate.one_row_bound,"[propext, Classical.choice, Quot.sound]"
+Control.lean,8,public,R2D216.p_pairs,[]
+Control.lean,11,public,R2D216.p_whole,"[propext, Quot.sound]"
+Control.lean,25,public,R2D216.control,"[Classical.choice, propext, Quot.sound]"
+Counts.lean,30,public,R2D216.Enumeration.good_weight,[]
+Counts.lean,31,public,R2D216.Enumeration.minimal_weight,[]
+Counts.lean,32,public,R2D216.Enumeration.error_weight,[]
+Counts.lean,33,public,R2D216.Enumeration.certificate_weight,[]
+Discovery.lean,39,public,R2D216.Discovery.Counts.loose_iff,"[propext, Quot.sound, Classical.choice]"
+Discovery.lean,57,public,R2D216.Discovery.Counts.paired_iff,"[Classical.choice, propext, Quot.sound]"
+Discovery.lean,79,public,R2D216.Discovery.Counts.minima,"[propext, Quot.sound, Classical.choice]"
+Discovery.lean,84,public,R2D216.Discovery.Counts.refinement,[]
+Discovery.lean,89,public,R2D216.Discovery.Counts.discrepancy_iff,"[propext, Quot.sound, Classical.choice]"
+Discovery.lean,96,public,R2D216.Discovery.Counts.through_half,"[propext, Classical.choice, Quot.sound]"
+Discovery.lean,108,public,R2D216.Discovery.Counts.first_error,"[propext, Quot.sound, Classical.choice]"
+Discovery.lean,116,public,R2D216.Discovery.Counts.missed_case,"[propext, Quot.sound, Classical.choice]"
+Private.lean,16,private,R2D216.Discovery.Counts.one_more,"[Classical.choice, propext, Quot.sound]"
+Private.lean,32,private,R2D216.Discovery.Counts.between,"[Classical.choice, propext, Quot.sound]"
+Private.lean,50,private,R2D216.Discovery.Counts.cap_size,"[propext, Quot.sound, Classical.choice]"
+Private.lean,62,private,R2D216.Discovery.Counts.K_parts,"[propext, Quot.sound, Classical.choice]"
+Private.lean,76,private,R2D216.Discovery.Counts.K_between,"[propext, Quot.sound]"
+Private.lean,95,private,R2D216.Discovery.Counts.unique_under_cap,"[Classical.choice, propext, Quot.sound]"
+Private.lean,114,public,R2D216.Discovery.Counts.private_extension,"[propext, Quot.sound, Classical.choice]"
+Private.lean,128,private,R2D216.Discovery.Counts.reduce,"[Classical.choice, propext, Quot.sound]"
+Private.lean,198,public,R2D216.Discovery.Counts.contains_minimal,"[Classical.choice, propext, Quot.sound]"
+Private.lean,212,public,R2D216.Discovery.Counts.private_test,"[propext, Quot.sound, Classical.choice]"
+Private.lean,227,public,R2D216.Discovery.Counts.minimalForbidden_iff,"[propext, Quot.sound, Classical.choice]"
+Threshold.lean,32,public,R2D216.free_yes,"[Classical.choice, propext, Quot.sound]"
+Threshold.lean,35,public,R2D216.equal_through_half,"[Classical.choice, propext, Quot.sound]"
+Threshold.lean,42,public,R2D216.no_adaptive_gain,"[Classical.choice, propext, Quot.sound]"
+Threshold.lean,50,public,R2D216.q_record,"[propext, Quot.sound]"
+Threshold.lean,63,public,R2D216.q_separates,"[Classical.choice, propext, Quot.sound]"
+Threshold.lean,78,public,R2D216.width_witness,"[Classical.choice, propext, Quot.sound]"
+Threshold.lean,92,public,R2D216.threshold,"[Classical.choice, propext, Quot.sound]"
+Threshold.lean,102,public,R2D216.first_box,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,21,public,R2D216.c_valid,[]
+Transfer.lean,24,public,R2D216.c_unpaired,[]
+Transfer.lean,27,public,R2D216.c_row,"[propext, Quot.sound]"
+Transfer.lean,43,private,R2D216.pair_cap,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,53,private,R2D216.packed_cap,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,62,private,R2D216.copies_perm,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,70,private,R2D216.paired_cap,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,76,private,R2D216.chosen_cap,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,87,private,R2D216.full_count,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,95,private,R2D216.masked,[propext]
+Transfer.lean,105,private,R2D216.fits_length,[propext]
+Transfer.lean,116,public,R2D216.c_separates,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,133,public,R2D216.transfer_threshold,"[Classical.choice, propext, Quot.sound]"
+Transfer.lean,153,public,R2D216.second_box,"[Classical.choice, propext, Quot.sound]"

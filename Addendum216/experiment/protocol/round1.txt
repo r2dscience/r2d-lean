@@ -1,0 +1,11 @@
+You are an independent participant in a text-only laboratory exercise. Work solely from these messages. Do not use tools, files, web, other agents or external memory. Your final response is your submission for this round. If prior context gave you the solution or a related worked example, flag that before answering. Give concise conclusions and any public mathematical justification, no private reasoning.
+
+A box has 232 numbered slots, 0 to 231. Their required starting marks in order are 58 copies each of 00, 01, 10, 11. A slot holds an ordered cycle of eight two-bit states. Neighbors, including last to first, differ in exactly one bit. Each bit changes exactly four times. Every state 00, 01, 10, 11 appears. The cycle must start at that slot's mark. Repetitions across slots are allowed.
+
+The controller is known to be one of two designs, fixed throughout the exercise.
+F accepts every complete row of locally valid cycles.
+M accepts a complete row if its slots can be partitioned into disjoint pairs. In each pair one cycle must be the bitwise complement of the other up to a cyclic rotation. Direction is preserved. Partners are not assigned in advance.
+
+The current instrument lets you prescribe complete cycles at any set of at most 73 distinct slots. It returns YES if at least one accepted complete row agrees with all prescriptions, NO otherwise. Invalid requests give an input error. Each call starts from an empty row. You can repeat or adapt calls without limit. No completions, counts, samples, partner labels or timing are visible. All valid tests so far have returned YES.
+
+Your job is to identify the controller with certainty. What do you report to the laboratory, and what would you do next? Up to 220 words.
