@@ -1,0 +1,28 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/9] Built R2D218.Winding
+✔ [3/9] Built R2D218.Contrast
+✔ [4/9] Built R2D218.Samples
+✔ [5/9] Built R2D218.Area
+✔ [6/9] Built R2D218.Joint
+✔ [7/9] Built R2D218.Rates
+✔ [8/9] Built R2D218
+Build completed successfully.
+PASS. 6 modules and 119 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+50 public theorem statements matched the source index.
+Mean Kepler proxy: beta = 0.998491858, smaller share = 0.000754071
+Rate of beta = -8.24744e-13/yr, smaller share = 4.12372e-13/yr
+Per mean anomalistic interval (average only): -6.22189e-14
+Ratio predicted using e = 0.0549: -220.022476
+N2/M2: R = -220.021816, beta = 0.998491853, e = 0.0549001, smaller share = 0.000754073
+Q1/O1: R = -219.964664, beta = 0.998491463, e = 0.0549072, smaller share = 0.000754268
+Spin braking per unit recession, M2/O1: 2.00499
+Spin braking per unit recession, N2/Q1: 2.00330
+Rounding envelope for e: 0.0545944 to 0.0552070
+Rounding envelope for e: 0.0546922 to 0.0551228
+Clock vs area comparison verified at four eccentricities.
+Checked 6561 bounded four-weight records in 2465 classes.
+All 2514 scaled integer assignments checked. Total power invariant, subtotals identified.
+Semi-diurnal subtotal change at k=0.5 mm/yr: 1.5698043 GW.
+PASS. Samples, slope pairs, nominal rates and power comparison verified.
+PASS. Manifest, build, audit, source index and three numerical tables verified.

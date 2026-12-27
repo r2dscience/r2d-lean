@@ -1,0 +1,51 @@
+module file,source line,visibility,theorem,axiom dependencies
+Area.lean,19,public,R2D218.Area.recover_scaled_area,"[Classical.choice, propext, Quot.sound]"
+Area.lean,25,public,R2D218.Area.unique_scaled_area,"[Classical.choice, propext, Quot.sound]"
+Area.lean,32,public,R2D218.Area.slope_signs,"[Classical.choice, propext, Quot.sound]"
+Area.lean,39,public,R2D218.Area.ratio_residual,"[propext, Classical.choice, Quot.sound]"
+Area.lean,51,public,R2D218.Area.inverse_from_ratio,"[propext, Quot.sound, Classical.choice]"
+Area.lean,70,public,R2D218.Area.unique_fraction,"[propext, Quot.sound]"
+Area.lean,80,public,R2D218.Area.admissible_ratio_iff,"[propext, Quot.sound, Classical.choice]"
+Area.lean,100,public,R2D218.Area.rounded_ratio,"[Classical.choice, propext, Quot.sound]"
+Area.lean,113,public,R2D218.Area.semidiurnal,[]
+Area.lean,119,public,R2D218.Area.diurnal,[]
+Contrast.lean,20,public,R2D218.Contrast.exchange_change,"[propext, Quot.sound]"
+Contrast.lean,28,public,R2D218.Contrast.unchanged_iff,"[propext, Quot.sound, Classical.choice]"
+Contrast.lean,36,public,R2D218.Contrast.identifies_iff,"[propext, Quot.sound, Classical.choice]"
+Contrast.lean,47,public,R2D218.Contrast.dissipation_contrasts,"[Classical.choice, propext, Quot.sound]"
+Contrast.lean,53,public,R2D218.Contrast.total_invariant,"[propext, Quot.sound, Classical.choice]"
+Contrast.lean,61,public,R2D218.Contrast.semidiurnal_change,"[Classical.choice, propext, Quot.sound]"
+Contrast.lean,68,public,R2D218.Contrast.diurnal_change,"[propext, Classical.choice, Quot.sound]"
+Contrast.lean,76,public,R2D218.Contrast.either_subtotal_identifies,"[propext, Classical.choice, Quot.sound]"
+Joint.lean,32,public,R2D218.Joint.fourTotals_iff_margins,"[propext, Classical.choice, Quot.sound]"
+Joint.lean,39,public,R2D218.Joint.fourTotals_eq_iff,"[Classical.choice, propext, Quot.sound]"
+Joint.lean,51,public,R2D218.Joint.one_weight_suffices,"[Classical.choice, propext, Quot.sound]"
+Joint.lean,59,public,R2D218.Joint.four_distinct_mixtures,[]
+Joint.lean,65,public,R2D218.Joint.no_universal_decoder,"[Classical.choice, propext, Quot.sound]"
+Joint.lean,75,public,R2D218.Joint.shift_nonnegative_iff,"[Classical.choice, propext, Quot.sound]"
+Joint.lean,88,public,R2D218.Joint.mem_assignments_iff,"[propext, Quot.sound, Classical.choice]"
+Joint.lean,100,public,R2D218.Joint.assignments_nodup,"[propext, Quot.sound, Classical.choice]"
+Joint.lean,110,public,R2D218.Joint.assignments_count,"[propext, Quot.sound]"
+Joint.lean,117,public,R2D218.Joint.four_per_margin,[]
+Rates.lean,20,public,R2D218.Rates.injective_readings,"[propext, Quot.sound, Classical.choice]"
+Rates.lean,36,public,R2D218.Rates.readings_iff_shift,"[propext, Quot.sound, Classical.choice]"
+Rates.lean,42,public,R2D218.Rates.two_records,[]
+Rates.lean,49,public,R2D218.Rates.both_calibrations,[]
+Rates.lean,55,public,R2D218.Rates.scale_total,"[propext, Quot.sound]"
+Samples.lean,18,public,R2D218.Samples.opposite_product,"[propext, Quot.sound]"
+Samples.lean,25,public,R2D218.Samples.split_den,"[propext, Quot.sound]"
+Samples.lean,33,public,R2D218.Samples.valid_samples,"[propext, Classical.choice, Quot.sound]"
+Samples.lean,45,public,R2D218.Samples.cleared_reciprocals,"[propext, Quot.sound]"
+Samples.lean,53,public,R2D218.Samples.four_share_fraction,"[propext, Quot.sound]"
+Samples.lean,62,public,R2D218.Samples.strict_decrease,"[propext, Quot.sound]"
+Samples.lean,77,public,R2D218.Samples.replicate_counts,[propext]
+Samples.lean,85,public,R2D218.Samples.replication,"[propext, Quot.sound]"
+Samples.lean,93,public,R2D218.Samples.four_readings,[]
+Winding.lean,28,public,R2D218.Winding.proportional,"[propext, Quot.sound]"
+Winding.lean,37,public,R2D218.Winding.compatible_iff,"[propext, Quot.sound]"
+Winding.lean,51,public,R2D218.Winding.zero_radial_weight,"[propext, Quot.sound]"
+Winding.lean,56,public,R2D218.Winding.one_radial_weight,"[propext, Quot.sound]"
+Winding.lean,66,public,R2D218.Winding.two_weights_identified,"[Classical.choice, propext, Quot.sound]"
+Winding.lean,72,public,R2D218.Winding.distinct_mixtures,[]
+Winding.lean,77,public,R2D218.Winding.same_sum,"[propext, Quot.sound]"
+Winding.lean,81,public,R2D218.Winding.sum_difference_identify,"[Classical.choice, propext, Quot.sound]"

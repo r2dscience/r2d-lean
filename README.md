@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 218 · When the Moon Returns
+
+[Open the Lean project](Addendum218/README.md) · [Proof guide](Addendum218/PROOFS.md) · [Theorem index](Addendum218/verification/theorems.csv) · [Verification record](Addendum218/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-218-when-the-moon-returns.md)
+
+Two ways of changing an orbit recover the normalized area of Addendum 215 under a common tidal calibration. Recession, change in eccentricity and slowing of Earth together leave one pairing undetermined among four tidal constituents. Total dissipation preserves the ambiguity. An independent reading of the selected semidiurnal or diurnal contribution resolves it in this model.
+
+Six Lean modules contain 50 named theorems. The [worked example](Addendum218/verification/exchange.csv) keeps the three rates and total dissipated power fixed while exchanging contributions between the two tidal orders.
+
 ## Addendum 217 · What Must Different Intelligences Agree Upon?
 
 [Open the Lean project](Addendum217/README.md) · [Proof guide](Addendum217/PROOFS.md) · [Theorem index](Addendum217/verification/theorems.csv) · [Verification record](Addendum217/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-217-what-must-different-intelligences-agree-upon.md)
