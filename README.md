@@ -6,6 +6,20 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 236–237 · The Form of an Atomic Orbital
+
+**[236 · The Angular Form of an Atomic Orbital](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-236-the-angular-form-of-an-atomic-orbital.md)**
+
+A zero of one axial contribution at the magic angle allows the crystal doublet to retain up to one third of the total weight. Opposite signed occupancy differences give a normalized angular partition for every order before the cap fraction is assigned an angle.
+
+[Lean project](Addendum236/README.md) · [Proof map](Addendum236/PROOFS.md) · [68 named theorems](Addendum236/verification/theorems.csv) · [Axiom audit](Addendum236/verification/axioms.txt) · [Verification record](Addendum236/verification/run.txt) · [Independent checks](Addendum236/verification/checks.txt)
+
+**[237 · The Radial Form of an Atomic Orbital](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-237-the-radial-form-of-an-atomic-orbital.md)**
+
+The hydrogenic $2s$ and $2p$ states have different radial nodes and the same reciprocal mean length $4a$. The separate weights, common totals and two-mark comparison determine a common replacement rule. Its incidence counts lead to the inverse-count term and a radial difference equation.
+
+[Lean project](Addendum237/README.md) · [Proof map](Addendum237/PROOFS.md) · [70 named theorems](Addendum237/verification/theorems.csv) · [Axiom audit](Addendum237/verification/axioms.txt) · [Verification record](Addendum237/verification/run.txt) · [Independent checks](Addendum237/verification/checks.txt) · [Radial supplement](Addendum237/text/supplement-237-common-response-and-radial-node.md)
+
 ## Addenda 233–235 · Mathematics Before Occupancy
 
 [Open the shared Lean project](Addenda233-235/README.md) · [Proof guide](Addenda233-235/PROOFS.md) · [Theorem index](Addenda233-235/THEOREMS.md) · [Axiom audit](Addenda233-235/verification/axioms.txt) · [Verification record](Addenda233-235/verification/clean-run.txt)

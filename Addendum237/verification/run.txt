@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/11] Built Routes
+✔ [4/11] Built Shell
+✔ [6/11] Built Edits
+✔ [8/11] Built Channels
+✔ [10/11] Built Lifts
+Build completed successfully.
+PASS. 5 modules and 225 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+70 named theorems matched the index.

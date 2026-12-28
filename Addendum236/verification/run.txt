@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/5] Built Partition
+✔ [4/5] Built Contrasts
+Build completed successfully.
+PASS. 2 modules and 217 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+68 named theorems matched the index.

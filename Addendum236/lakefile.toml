@@ -1,0 +1,9 @@
+name = "r2d236"
+version = "0.1.0"
+defaultTargets = ["Contrasts", "Partition"]
+
+[[lean_lib]]
+name = "Contrasts"
+
+[[lean_lib]]
+name = "Partition"

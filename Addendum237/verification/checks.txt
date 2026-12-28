@@ -1,0 +1,18 @@
+tests/check_bias.py
+PASS  Symbolic balance, conjugation and mass 2(1+q)/(1-q)^3 for 0<q<1.
+PASS  2304 directed balance and conjugation checks, 48 changed entries.
+PASS  42 bound states, 3150 exact generator rows through n=6.
+tests/check_doublet.py
+PASS  General sector identity and exact eigenfunctions at h=1 and h=x.
+PASS  Splitting derivatives -1/32 and -5/486. Tangent -243/80, common shift 9/640.
+PASS  Wronskian and moving node. dx/depsilon=(63-515e^(-2)+690e^(-4))/320 = 0.0185628748949095 > 0.
+tests/check_incidence.py
+PASS  Angular norms and moments: 171 orders. Lift and adjoint: 2109 splits.
+PASS  Exact radial recurrence, generating identity and Laguerre limit: 24 cases.
+PASS  Exact degree-weighted infinite overlaps: 20 cases, including 4 adjacent tests.
+PASS  Full amplitude, 15 states at s=400,4000,40000. Max |error|/(1+|target|): 0.00869, 0.000871, 8.71e-05
+tests/check_routes.py
+PASS  Two-mark kernel and independent raw editing tables through 10 marks.
+PASS  Alternative exact affine mode, equilibrium mean and limiting node 3a/2.
+PASS  Two-route identity with arbitrary ground profile and angular operator after calibration.
+PASS  Ground-relative s-to-p derivative for shells 2 through 12.

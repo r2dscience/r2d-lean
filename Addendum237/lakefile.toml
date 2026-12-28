@@ -1,0 +1,18 @@
+name = "r2d237"
+version = "0.1.0"
+defaultTargets = ["Channels", "Edits", "Lifts", "Routes", "Shell"]
+
+[[lean_lib]]
+name = "Channels"
+
+[[lean_lib]]
+name = "Edits"
+
+[[lean_lib]]
+name = "Lifts"
+
+[[lean_lib]]
+name = "Routes"
+
+[[lean_lib]]
+name = "Shell"
