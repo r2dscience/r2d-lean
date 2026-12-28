@@ -1,0 +1,46 @@
+file,line,visibility,theorem,dependencies
+CommonAnswers.lean,27,public,R2D230.chain_symm,[]
+CommonAnswers.lean,33,public,R2D230.constant_on_chains,[]
+CommonAnswers.lean,40,public,R2D230.survival_iff,[Classical.choice]
+CommonAnswers.lean,53,public,R2D230.same_component,"[Quot.sound, propext]"
+CommonAnswers.lean,63,public,R2D230.component_survives,"[Classical.choice, Quot.sound, propext]"
+CommonAnswers.lean,79,public,R2D230.factor_through_components,[Classical.choice]
+CommonAnswers.lean,88,public,R2D230.list_cover,"[propext, Classical.choice, Quot.sound]"
+CommonAnswers.lean,104,public,R2D230.onto_bound,"[propext, Classical.choice, Quot.sound]"
+CommonAnswers.lean,113,public,R2D230.maximum_of_components,"[Classical.choice, propext, Quot.sound]"
+CommonAnswers.lean,126,public,R2D230.chains_from_hubs,[]
+CommonAnswers.lean,142,public,R2D230.components_from_hubs,[]
+CommonAnswers.lean,149,public,R2D230.maximum_from_hubs,"[Classical.choice, propext, Quot.sound]"
+CommonAnswers.lean,160,public,R2D230.enumerate_distinct,"[propext, Classical.choice, Quot.sound]"
+CommonAnswers.lean,198,public,R2D230.finite_components,"[propext, Classical.choice, Quot.sound]"
+CommonAnswers.lean,215,public,R2D230.maximum_iff_components,"[propext, Classical.choice, Quot.sound]"
+GroupBounds.lean,15,public,R2D230.total_add,"[propext, Quot.sound]"
+GroupBounds.lean,23,public,R2D230.total_const,"[propext, Quot.sound]"
+GroupBounds.lean,31,public,R2D230.total_swap,"[propext, Quot.sound]"
+GroupBounds.lean,43,public,R2D230.total_congr,"[propext, Quot.sound]"
+GroupBounds.lean,52,public,R2D230.selected_total,"[Quot.sound, propext]"
+GroupBounds.lean,72,public,R2D230.balance_by_answer,"[Quot.sound, propext]"
+GroupBounds.lean,90,public,R2D230.reduced_groups,[propext]
+GroupBounds.lean,103,public,R2D230.group_units,[propext]
+GroupBounds.lean,127,public,R2D230.common_divisor,"[propext, Quot.sound]"
+GroupBounds.lean,137,public,R2D230.gcd_scale,[propext]
+GroupBounds.lean,145,public,R2D230.regrouping_iff,"[propext, Quot.sound]"
+GroupBounds.lean,155,public,R2D230.attain_group_bound,"[propext, Quot.sound]"
+GroupBounds.lean,159,public,R2D230.total_lower,"[propext, Quot.sound]"
+GroupBounds.lean,170,public,R2D230.answer_bounds,"[propext, Quot.sound]"
+GroupBounds.lean,189,public,R2D230.indicator_once,"[propext, Quot.sound]"
+GroupBounds.lean,208,public,R2D230.total_group_sizes,"[propext, Quot.sound]"
+GroupBounds.lean,225,public,R2D230.uniform_table_bounds,"[propext, Quot.sound]"
+GroupBounds.lean,243,public,R2D230.fixed_total_limit,[propext]
+GroupBounds.lean,255,public,R2D230.every_index,[propext]
+GroupBounds.lean,258,public,R2D230.indices_distinct,"[propext, Quot.sound]"
+GroupBounds.lean,272,public,R2D230.finite_answer_bound,"[propext, Quot.sound]"
+SwitchTables.lean,52,public,R2D230.Switches.one_reference,[]
+SwitchTables.lean,82,public,R2D230.Switches.certified,"[Classical.choice, propext, Quot.sound]"
+SwitchTables.lean,102,public,R2D230.Switches.uu_table,"[propext, Classical.choice, Quot.sound]"
+SwitchTables.lean,118,public,R2D230.Switches.vu_table,"[propext, Classical.choice, Quot.sound]"
+SwitchTables.lean,134,public,R2D230.Switches.uv_table,"[propext, Classical.choice, Quot.sound]"
+SwitchTables.lean,150,public,R2D230.Switches.linked_table,"[propext, Classical.choice, Quot.sound]"
+SwitchTables.lean,166,public,R2D230.Switches.vv_table,"[propext, Classical.choice, Quot.sound]"
+SwitchTables.lean,182,public,R2D230.Switches.all_maxima,"[propext, Quot.sound, Classical.choice]"
+SwitchTables.lean,198,public,R2D230.Switches.joint_count,"[propext, Quot.sound]"

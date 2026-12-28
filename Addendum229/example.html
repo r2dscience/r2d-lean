@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What does the background count? · R²D</title>
+<style>
+:root{--ink:#162f40;--quiet:#48616f;--sea:#006358;--light:#e5f2ed;--line:#b4cdc8;--warm:#fbecdf;--rust:#943c15}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fafbf7;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(916px,92%);margin:auto;padding:24px 0 42px}
+header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:7px;font-size:.8rem}
+header{color:var(--sea);font-size:.76rem;text-transform:uppercase;font-weight:700;letter-spacing:.08em;padding-bottom:12px;border-bottom:1px solid var(--line)}
+footer{color:var(--quiet);margin-top:23px;border-top:1px solid var(--line);padding-top:12px}
+h1{font:700 clamp(2rem,5vw,3rem)/1.1 Georgia,serif;letter-spacing:-.025em;margin:22px 0 11px}
+h2{font-size:1.16rem;color:var(--sea);line-height:1.25;margin:23px 0 8px}
+p{margin:7px 0 13px}a{color:var(--sea)}
+.lead{font:1.19rem/1.42 Georgia,serif;max-width:44em}
+button,select{font:600 .9rem/1.3 system-ui,sans-serif;background:white;color:var(--ink);border:1px solid var(--line);border-radius:5px;min-height:37px;padding:6px 12px;cursor:pointer}
+button:hover,select:hover{background:var(--light)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bb761e;outline-offset:3px}
+table{width:100%;border-collapse:collapse;font-size:.91rem;background:white}
+th,td{text-align:center;border-block:1px solid var(--line);padding:9px 5px}
+thead{color:var(--sea);background:var(--light);font-size:.83rem}
+tbody th{color:var(--sea)}
+.strong{font:700 1.12rem Georgia,serif}
+.controls,.blockrow,.groups{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.controls{margin:14px 0}
+label{color:var(--quiet);font-size:.94rem;font-weight:600}
+select{margin-inline:6px}
+.blockrow{min-height:46px}
+.blockrow button{width:49px;padding:5px 6px;font:700 1rem system-ui;border-color:var(--sea);color:var(--sea)}
+.blockrow button[aria-pressed=true]{background:var(--sea);color:white}
+small{font:500 .72rem system-ui}
+.scores{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:14px 0 12px}
+.scores>div{padding:13px 5px 14px;display:flex;flex-direction:column;gap:5px}
+.scores span{color:var(--quiet);font-size:.82rem;font-weight:600}
+.scores strong{font:700 clamp(1.32rem,3vw,1.9rem)/1.2 Georgia,serif;color:var(--ink)}
+.scores>div:last-child strong{color:var(--sea)}
+.help,details p{font-size:.9rem;color:var(--quiet)}
+summary{color:var(--sea);font-weight:650;cursor:pointer}
+details{margin:11px 0 0}
+#trail{margin-top:12px}
+.groups{gap:5px;margin-top:12px}
+.groups button{flex:1;min-width:57px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 3px}
+.groups button b{font:700 1.28rem Georgia,serif}
+.groups button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+.groups button.same{border-color:var(--rust);color:var(--rust);background:var(--warm)}
+.note{padding:12px 15px;background:var(--light);border-left:3px solid var(--sea);margin-top:15px;font-size:.94rem}
+.note.warn{background:var(--warm);border-color:var(--rust)}
+.note b{display:block;margin-bottom:3px}
+#proof p{font:1.05rem/1.52 Georgia,serif;max-width:49em}
+#proof{margin-top:20px;padding-top:13px;border-top:1px solid var(--line)}
+@media(max-width:600px){
+ main{width:94%;padding-top:18px}header{font-size:.67rem}body{font-size:15px}button,select{font-size:.82rem;padding-inline:9px}
+ td,th{font-size:.8rem;padding:7px 4px;overflow-wrap:anywhere}main>table{table-layout:fixed}main>table th:first-child{width:14%}main>table th:last-child{width:24%}main>table th:nth-child(2){width:26%}.strong{font-size:.95rem}.scores{grid-template-columns:1fr 1fr}.scores>div{padding-block:8px}.scores>div:first-child{grid-column:1 / -1}.scores span{font-size:.78rem}.blockrow button{width:43px}
+ .groups button{min-width:53px}.controls{gap:5px}.blockrow{gap:5px}#trail td{word-break:normal;overflow-wrap:anywhere}#trail{table-layout:fixed}#trail th:first-child{width:19%}#trail th:last-child{width:24%}
+}
+</style>
+<main>
+<header><span>R²D &nbsp; / &nbsp; Recursive replacement</span><span>Eight switches</span></header>
+<h1>What does the background count?</h1>
+<p class="lead">From a starting count of 20, either block reaches 80. Block A takes two completed returns and block B takes three. Each return is one opposed-leg comparison. Which tally can you recover from the final count?</p>
+<table aria-label="Two blocks starting at twenty">
+<thead><tr><th>Block</th><th>Splits</th><th>Background counts</th><th>Returns</th></tr></thead>
+<tbody><tr><th>A</th><td>(2, 6) · (1, 7)</td><td class="strong">20 → 35 → 80</td><td>2</td></tr>
+<tr><th>B</th><td>(3, 5) · (4, 4) · (3, 5)</td><td class="strong">20 → 32 → 50 → 80</td><td>3</td></tr></tbody>
+</table>
+<h2>1. Choose A or B for each passage</h2>
+<p class="help">Tap any letter to exchange A and B. Keep the block count fixed and watch which readings change.</p>
+<div class="controls">
+<label>Blocks <i>m</i><select id="m"></select></label>
+<button type="button" id="allA">All A</button>
+<button type="button" id="mix">Alternate</button>
+<button type="button" id="allB">All B</button>
+</div>
+<div class="blockrow" id="blocks" role="group" aria-label="Tap to exchange a block"></div>
+<div class="scores" role="status" aria-live="polite">
+<div><span>Final background · 20 × 4ᵐ</span><strong id="final"></strong></div>
+<div><span>Blocks of type B · j</span><strong id="bc"></strong></div>
+<div><span>Comparisons · 2m + j</span><strong id="count"></strong></div>
+</div>
+<details><summary>Follow the intermediate counts</summary>
+<table id="trail" aria-label="Background after each comparison">
+<thead><tr><th>Block</th><th>Background path</th><th>Cumulative tally</th></tr></thead>
+<tbody id="trailrows"></tbody>
+</table>
+</details>
+<h2>2. How many labels recover the tally?</h2>
+<p id="explain"></p>
+<div class="controls">
+<label>Available labels <i>k</i><select id="k"></select></label>
+<button type="button" id="enough">Use the minimum</button>
+<button type="button" id="less">One label</button>
+</div>
+<p class="help">Each button shows a possible comparison tally, the number of block sequences giving that tally and a label. The label is the remainder when <i>j</i> is divided by <i>k</i>. The block count and labels are independent controls. Select a tally to see one sequence that realizes it.</p>
+<div id="groups" class="groups" role="group" aria-label="Possible comparison tallies"></div>
+<div id="note" class="note" role="status" aria-live="polite"><b id="verdict"></b><span id="why"></span></div>
+<h2>3. Which endings complete the enclosing count?</h2>
+<p id="target"></p>
+<p class="help" id="witness"></p>
+<details id="proof" open>
+<summary>Why the distinction persists</summary>
+<p><b>Continuation.</b> Both blocks multiply the starting count by four. At each new block, multiply every count in its row by the same power of four. All intermediate counts remain whole for any mixture at any finite length. What recurs is the choice of blocks. The background value changes at each block boundary.</p>
+<p><b>Exact recovery.</b> At a block boundary the value 20 × 4<sup>m</sup> uniquely determines <i>m</i>. There are <i>m</i> + 1 possible totals of completed comparisons, from 2<i>m</i> through 3<i>m</i>. If a supplementary record has fewer labels, two totals must share one label. Recording the number of B blocks suffices. A fixed finite number of labels eventually fails as the permitted block count increases.</p>
+<p><b>Scope.</b> For a split (<i>i</i>, 8 − <i>i</i>) this model assigns the ratio (<i>i</i> + 1)(9 − <i>i</i>) / [<i>i</i>(8 − <i>i</i>)]. The permitted blocks, their free concatenation, the fixed counting unit and the application of <a href="https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/addenda/addendum-164-where-is-entropy-produced.md#L386-L452">Addendum 164, §9</a> are stipulated for this example. Their physical identification in muscle remains open.</p>
+</details>
+<details style="margin-top:22px">
+<summary>Reproduce the finite checks in Python</summary>
+<p>Run this independent verification with Python 3.10 or newer and assertions enabled. It checks the determinants for two through seven switches, the count relation for eight, the whole counts in every sequence through twelve blocks, and the finite completion tests. It also checks the phase readings on page 1.</p>
+<pre style="max-height:26rem;overflow:auto;padding:14px;background:#fff;font-size:.83rem"><code>&quot;&quot;&quot;Finite verification of the working note. Standard library Python 3.10+.&quot;&quot;&quot;
+from fractions import Fraction as F
+from math import prod, comb
+from itertools import product
+from collections import Counter
+
+def r(N,i):
+    return F((i+1)*(N+1-i),i*(N-i))
+def ordp(n,p):
+    a=0
+    while n%p==0:
+        n//=p
+        a+=1
+    return a
+def exponent(q,p):
+    return ordp(q.numerator,p)-ordp(q.denominator,p)
+def det(M):
+    if not M:return 1
+    return sum((-1)**i*a*det([row[:i]+row[i+1:] for row in M[1:]]) for i,a in enumerate(M[0]))
+for N,ps,expected in [(2,[2],2),(3,[3],1),(4,[2,3],4),(5,[2,5],-1),(6,[2,3,5],6),(7,[3,5,7],1)]:
+    row=[r(N,i) for i in range(1,N//2+1)]
+    assert all(r(N,i)==r(N,N-i) for i in range(1,N))
+    E=[[exponent(q,p) for q in row] for p in ps]
+    assert det(E)==expected
+    print(&quot;N, factors, determinant&quot;,N,*row,expected)
+a,b,c,d=[r(8,i) for i in range(1,5)]
+assert a*b==c*c*d==4
+assert det([[exponent(q,p) for q in (a,b,c)] for p in (2,5,7)])!=0
+def route(x,word):
+    yield x
+    for t in word:
+        i=t
+        y=x*r(8,t)
+        assert y.denominator==1
+        assert x*(i+1)*(9-i)==y*i*(8-i)
+        x=y.numerator
+        yield x
+A=(2,1)
+B=(3,4,3)
+assert list(route(20,A))==[20,35,80]
+assert list(route(20,B))==[20,32,50,80]
+for m in range(13):
+    counts=Counter()
+    for path in product((A,B),repeat=m):
+        x=20
+        for w in path:x=list(route(x,w))[-1]
+        assert x==20*4**m
+        n=sum(map(len,path))
+        assert n==2*m+path.count(B)
+        counts[n]+=1
+    assert counts==Counter({2*m+j:comb(m,j) for j in range(m+1)})
+print(&quot;Mixtures verified&quot;,2**13-1)
+for m in range(1,101):
+    for j in range(m+1):
+        for h in range(m+1):
+            assert ((2*m+h)+(2*m+(m-j))==5*m)==(h==j)
+    for i in range(2*m+1):
+        assert (i%(m+1)==m)==(i==m)
+for m in range(1,10):
+    for word in product((0,1),repeat=2*m):
+        reg=0
+        for a in word:reg=(reg+a)%(m+1)
+        assert (reg==m)==(sum(word)==m)
+print(&quot;Whole words for the completion test&quot;, sum(4**m for m in range(1,10)))
+for k in range(1,14):
+    for n in range(2**(k+1)+1):
+        bits=[n//2**j%2 for j in range(k)]
+        assert sum(x*2**j for j,x in enumerate(bits))==n%2**k
+        assert (n//2)%(2**(k-1))==(n%2**k)//2
+        assert (1-bits[0])==(n+1)%2
+print(&quot;All finite checks passed.&quot;)
+</code></pre>
+</details>
+<noscript>Enable JavaScript to vary the blocks and labels.</noscript>
+<footer><span>Josh E. Baker · R²D Addendum 229 · Published</span><a href="https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/addenda/addendum-225-what-counts-the-returns.md#L46-L73">Addendum 225 · Exact retention</a></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),num=v=>v.toLocaleString('en-US');
+const put=(id,t)=>{el(id).textContent=t};
+const splits={A:[2,1],B:[3,4,3]};
+function trajectory(word){
+ let b=20,c=0;
+ const steps=word.map((type,ix)=>{
+  const path=[b];
+  for(const i of splits[type]){
+   b=b*(i+1)*(9-i)/(i*(8-i)); c++;
+   if(!Number.isSafeInteger(b))throw new Error('Count is outside the calibrated range.');
+   path.push(b)
+  }
+  return {path,c,type,ix}
+ });
+ return {steps,b,c}
+}
+function choose(n,j){let v=1;for(let i=1;i<=j;i++)v=v*(n-i+1)/i;return v}
+let word=[];
+function labels(){
+ const m=word.length,j=word.filter(t=>t==='B').length,k=Number(el('k').value);
+ const buttons=[],same=[];
+ for(let i=0;i<=m;i++){
+  const n=2*m+i,ways=choose(m,i),tag=i%k;
+  if(tag===j%k&&i!==j)same.push(n);
+  buttons.push('<button type="button" data-j="'+i+'" aria-pressed="'+(i===j)+'" class="'+(i!==j&&tag===j%k?'same':'')+'" aria-label="'+n+' comparisons, '+ways+' sequences, label '+tag+'"><b>'+n+'</b><small>'+ways+(ways===1?' way':' ways')+'</small><small>label '+tag+'</small></button>')
+ }
+ el('groups').innerHTML=buttons.join('');
+ el('note').className='note'+(k<=m?' warn':'');
+ put('target',m?'After '+(2*m)+' blocks, were exactly '+(5*m)+' comparisons completed? The selected first half has '+j+(j===1?' B block. Append ':' B blocks. Append ')+j+' of type A and '+(m-j)+' of type B. The combined tally is '+(2*m+j)+' + '+(3*m-j)+' = '+5*m+'.':'At zero length the only possible total is zero.');
+ put('witness',m?(k<=m?'For the two prefixes labeled 0 with '+2*m+' and '+(2*m+k)+' comparisons, append an identical ending with '+k+' of type A and '+(m-k)+' of type B. The totals are '+(5*m-k)+' and '+5*m+'. Only one passes.':'With the selected ending, a first half containing fewer B blocks falls short, and one with more exceeds the target.')+' A suitable common ending separates any two different midpoint tallies. Even this yes-or-no question requires '+(m+1)+' midpoint labels.':'A single label suffices.');
+ if(k>m){
+  put('verdict','Every tally is distinguishable.');
+  put('why','The minimum is '+(m+1)+(m?' labels. ':' label. ')+'Label '+j+' identifies '+(2*m+j)+' completed comparisons at this block count.')
+ }else{
+  put('verdict','Two or more tallies must share a label.');
+  put('why','Tallies '+(2*m)+' and '+(2*m+k)+' both have label 0 under this rule. '+(same.length?'Other tallies sharing the selected label are shown in rust.':'The selected tally has a unique label, but the rule fails for another tally.'))
+ }
+}
+function render(){
+ const m=word.length,j=word.filter(t=>t==='B').length,{steps,b,c}=trajectory(word);
+ el('blocks').innerHTML=word.map((t,i)=>'<button type="button" aria-label="Block '+(i+1)+' is '+t+', exchange it" aria-pressed="'+(t==='B')+'" data-i="'+i+'">'+t+'</button>').join('')||'<span class="help">The empty sequence leaves the starting count unchanged.</span>';
+ put('final',num(b));put('count',String(c));put('bc',String(j));
+ el('trailrows').innerHTML=steps.map(o=>'<tr><th scope="row">'+(o.ix+1)+' · '+o.type+'</th><td>'+o.path.map(num).join(' → ')+'</td><td>'+o.c+'</td></tr>').join('')||'<tr><td>Start</td><td>20</td><td>0</td></tr>';
+ put('explain',m?'All '+num(2**m)+' sequences end at '+num(b)+'. They admit '+(m+1)+' possible tallies.':'With zero blocks, exactly one sequence is possible. Its comparison tally is zero.');
+ labels()
+}
+function fill(fn){word=Array.from({length:Number(el('m').value)},(_,i)=>fn(i));render()}
+for(let i=0;i<=12;i++)el('m').add(new Option(i,i));
+for(let i=1;i<=13;i++)el('k').add(new Option(i,i));
+el('m').addEventListener('change',()=>fill(i=>word[i]||(i%2?'B':'A')));
+el('k').addEventListener('change',labels);
+el('blocks').addEventListener('click',e=>{
+ const i=e.target.dataset.i;if(i===undefined)return;
+ word[i]=word[i]==='A'?'B':'A';render();
+ el('blocks').querySelector('[data-i="'+i+'"]').focus({preventScroll:true})
+});
+el('groups').addEventListener('click',e=>{
+ const btn=e.target.closest('[data-j]');if(!btn)return;
+ const j=Number(btn.dataset.j);
+ if(word.filter(t=>t==='B').length!==j)fill(i=>i<j?'B':'A');
+ el('groups').querySelector('[data-j="'+j+'"]').focus({preventScroll:true})
+});
+for(const [id,fn] of Object.entries({allA:i=>'A',mix:i=>i%2?'B':'A',allB:i=>'B'}))el(id).addEventListener('click',()=>fill(fn));
+el('enough').addEventListener('click',()=>{el('k').value=word.length+1;labels()});
+el('less').addEventListener('click',()=>{el('k').value=1;labels()});
+el('m').value=2;el('k').value=2;fill(i=>i%2?'B':'A')
+</script>
+</html>

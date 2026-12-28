@@ -1,0 +1,12 @@
+name = "r2d227"
+version = "0.1.0"
+defaultTargets = ["Cuts", "Orientation", "Repetition"]
+
+[[lean_lib]]
+name = "Cuts"
+
+[[lean_lib]]
+name = "Orientation"
+
+[[lean_lib]]
+name = "Repetition"

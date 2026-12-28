@@ -1,0 +1,24 @@
+name = "r2d229"
+version = "0.1.0"
+defaultTargets = ["Calibration", "Decisions", "Eight", "Growth", "Minimality", "Phases", "Substitution"]
+
+[[lean_lib]]
+name = "Calibration"
+
+[[lean_lib]]
+name = "Decisions"
+
+[[lean_lib]]
+name = "Eight"
+
+[[lean_lib]]
+name = "Growth"
+
+[[lean_lib]]
+name = "Minimality"
+
+[[lean_lib]]
+name = "Phases"
+
+[[lean_lib]]
+name = "Substitution"

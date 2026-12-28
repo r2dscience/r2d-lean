@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which comparisons can recur? · R²D</title>
+<style>
+:root{--bg:#f9faf6;--ink:#162f40;--sea:#006358;--quiet:#48616f;--light:#e7f2ee;--line:#b9cfca;--rust:#96380f;--warm:#faece2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(940px,93%);margin:0 auto;padding:26px 0 50px}
+header,footer{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:.8rem;color:var(--quiet)}
+header{border-bottom:1px solid var(--line);padding-bottom:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sea)}
+footer{border-top:1px solid var(--line);padding-top:14px;margin-top:26px}
+h1{font:700 clamp(2rem,5vw,3.1rem)/1.08 Georgia,serif;letter-spacing:-.028em;margin:22px 0 10px}
+h2{font-size:1.2rem;line-height:1.28;color:var(--sea);margin:1.2em 0 .45em}p{margin:.4em 0 .7em}a{color:var(--sea)}
+.lead{font:1.21rem/1.45 Georgia,serif;max-width:44em;margin-bottom:21px}
+button,select{color:var(--ink);font:600 .89rem/1.3 system-ui,sans-serif;border:1px solid var(--line);border-radius:5px;background:white;min-height:36px;cursor:pointer;padding:6px 11px}
+button:hover,select:hover{background:var(--light)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b56920;outline-offset:2px}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+label{font-size:.91rem;color:var(--quiet);font-weight:600}select{margin:0 8px 0 5px}
+.read{display:grid;grid-template-columns:1.25fr 1fr 1.5fr;border-block:1px solid var(--line);margin:20px 0 0;gap:10px}
+.read>div{display:flex;flex-direction:column;gap:6px;padding:16px 4px}
+.read span{font-size:.8rem;color:var(--quiet);font-weight:600}
+.read strong{font:700 clamp(1.32rem,3vw,1.9rem)/1.1 Georgia,serif;overflow-wrap:anywhere}
+#result{color:var(--sea)}
+#reason{background:var(--light);padding:12px 15px;border-left:3px solid var(--sea);margin:0 0 15px;font-size:.94rem}
+.bad #reason{background:var(--warm);border-color:var(--rust)}.bad #result{color:var(--rust)}
+.help{font-size:.91rem;color:var(--quiet)}
+table{border-collapse:collapse;width:100%;table-layout:fixed;background:white;font-variant-numeric:tabular-nums}
+th,td{text-align:center;padding:9px 5px;overflow-wrap:anywhere;border-bottom:1px solid var(--line)}
+thead{background:#e9f1ee;color:var(--sea);font-size:.81rem}
+tbody th{font-size:.88rem;color:var(--quiet);font-weight:600}
+td{font-size:1rem}
+.col1{width:14%}.col2{width:30%}.col3{width:16%}
+.choices{display:flex;gap:4px}.choices button{flex:1;font-size:.91rem;min-width:0;padding:5px 3px}
+button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+button.minus[aria-pressed=true]{background:#90411c;border-color:#90411c}
+.fraction{color:var(--rust);font-weight:650;background:var(--warm)}
+.trace{font:700 1.22rem/1.65 Georgia,serif;color:var(--sea);margin:7px 0 0;overflow-wrap:anywhere}
+.catalog{margin-top:19px;border-block:1px solid var(--line);padding:16px 0}
+summary{color:var(--sea);cursor:pointer;font-weight:700}
+.fields{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 0 13px}
+.scroll{overflow:auto;max-height:280px}
+.scroll thead{position:sticky;top:0;background:#e9f1ee}
+.scroll button{font:650 .98rem ui-monospace,monospace;letter-spacing:.03em;white-space:normal;overflow-wrap:anywhere;padding:3px 6px;max-width:100%}
+.scroll tr[aria-current=true]{background:var(--light)}
+.scroll tbody td{font-size:.9rem}.mono{font-family:ui-monospace,monospace}
+.explain{max-width:52em;font:1.05rem/1.52 Georgia,serif}.explain b{color:var(--sea)}
+.formula{font:1.13rem/1.5 Georgia,serif;text-align:center;margin:.8em auto;color:var(--sea)}
+@media(max-width:620px){
+body{font-size:15px}main{width:94%;padding-top:16px}header{font-size:.68rem}label{font-size:.84rem}
+.controls label{width:100%}.controls button{font-size:.79rem;padding-inline:8px}th,td{padding:7px 2px}thead{font-size:.71rem}tbody th{font-size:.79rem}.choices{flex-direction:column}.choices button{font-size:.78rem;min-height:31px}td{font-size:.81rem}
+.read{gap:5px;grid-template-columns:1fr 1fr}.read>div{padding:10px 2px}.read>div:last-child{grid-column:1/-1;padding:0 2px 12px}.read span{font-size:.78rem}
+.read strong{font-size:1.32rem}.col2{width:24%}.col3{width:18%}
+.scroll button{font-size:.77rem;padding:2px}.scroll tbody td{font-size:.77rem}
+}
+</style>
+<main>
+<header><span>R²D &nbsp; / &nbsp; Recursive replacement</span><span>Finite comparison</span></header>
+<h1>Which comparisons can recur?</h1>
+<p class="lead">Suppose one enclosing relationship requires every interior split of <i>N</i> switches exactly once per round. Can the same sequence repeat indefinitely from one finite starting count?</p>
+<section class="controls" aria-label="Examples">
+<label>Switches <select id="n" aria-label="Number of switches"></select></label>
+<button type="button" id="four">Four · all increases</button>
+<button type="button" id="fail">Four · first decrease</button>
+<button type="button" id="five">Five · first decrease</button>
+<button type="button" id="three">Three · exact return</button>
+</section>
+<div id="panel" role="status" aria-live="polite">
+<div class="read">
+<div><span>Smallest start for one round · D</span><strong id="initial"></strong></div>
+<div><span>Product per round · R</span><strong id="product"></strong></div>
+<div><span>Indefinite whole counts</span><strong id="result"></strong></div>
+</div>
+<p id="reason"></p>
+</div>
+<h2>Compare the two assignments at each split</h2>
+<p class="help">Multiply by the larger ratio (+) or its reciprocal (−). Both factors are positive. The table uses the smallest positive whole count that works for the first round. The second round begins at the first round’s ending count.</p>
+<table aria-label="Background counts at successive cuts">
+<thead><tr><th class="col1">Split</th><th class="col2">Selected factor</th><th class="col3">Product so far</th><th>Round 1</th><th>Round 2</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<div class="trace" id="trace" aria-label="First round"></div>
+<p class="help" id="floor"></p>
+<details class="catalog" open>
+<summary id="total">All patterns</summary>
+<p id="summary" class="help"></p>
+<div class="fields">
+<label>Show <select id="filter"><option value="all">All patterns</option><option value="whole">Repeatable in whole units</option><option value="floor">Real units ≥ 1 only</option><option value="down">Eventually below one</option></select></label>
+<span class="help">Choose a pattern to inspect it above.</span></div>
+<div class="scroll"><table aria-label="Enumerated patterns"><thead><tr><th style="width:32%">Pattern</th><th>Start D</th><th>Product R</th><th style="width:26%">Repeats in</th></tr></thead><tbody id="list"></tbody></table></div>
+</details>
+<section class="explain">
+<h2>What the comparison assumes</h2>
+<p>The enclosing relationship assigns a positive background count <i>b</i> at each cut in one fixed unit. A comparison at split (<i>i</i>, <i>N</i> − <i>i</i>) accounts for the full change in this count. Its two possible factors are <i>r</i> and 1/<i>r</i>, where</p>
+<p class="formula"><i>r</i> = (<i>i</i> + 1)(<i>N</i> − <i>i</i> + 1) / [<i>i</i>(<i>N</i> − <i>i</i>)].</p>
+<p>This model applies the additional reference-renewal hypothesis in <a href="https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/addenda/addendum-164-where-is-entropy-produced.md#L386-L452">Addendum 164, §9</a> to separate comparisons. The sequence of splits and their assignment to one account are stipulated. A physical muscle experiment would have to establish both independently. The two signs specify assignments to successive cuts in a proposed ordering.</p>
+<h2>Why the test works</h2>
+<p><b>One round.</b> Reduce each successive product to lowest terms. The starting count must be divisible by every denominator. Their least common multiple is <i>D</i>.</p>
+<p><b>Every round.</b> If the full product <i>R</i> is an integer, each later round scales every first-round count by an integer. If <i>R</i> = <i>p</i>/<i>q</i> in lowest terms with <i>q</i> greater than one, completing <i>k</i> rounds in whole units requires a starting count divisible by <i>q</i><sup>k</sup>. No fixed positive integer works for every <i>k</i>.</p>
+<p><b>Change the unit requirement.</b> If real counts of at least one are allowed, the same start <i>D</i> works indefinitely whenever <i>R</i> ≥ 1. Below one, repeated multiplication eventually crosses the lower bound. With only strict positivity and no uniform lower bound, every pattern is possible.</p>
+<p><b>What returns?</b> Every repeated round restores the prescribed sequence of comparisons. Only <i>R</i> = 1 restores the background count as well. Other enclosing distinctions can still change.</p>
+</section>
+<details class="catalog">
+<summary>Reproduce the finite checks in Python</summary>
+<p class="help">The independent check below covers 3,969 systems with two types and 4,094 assignments for 2 through 12 switches. The interactive table above covers 2 through 10 switches. Copy this code into Python 3.10 or newer with assertions enabled.</p>
+<pre style="overflow:auto;max-height:24rem;padding:12px;background:white;font-size:.85rem"><code>&quot;&quot;&quot;Independent finite checks for What Must a Return Renew? Uses Python 3.10+.&quot;&quot;&quot;
+from fractions import Fraction as F
+from math import lcm, prod, isqrt
+from itertools import product
+from collections import Counter
+def denom(xs):
+    return lcm(*(x.denominator for x in xs))
+def walk(xs):
+    z=F(1)
+    yield z
+    for a in xs:
+        z*=a
+        yield z
+def check_word(xs):
+    pp=list(walk(xs)); d=denom(pp); k=pp[-1]
+    def viable(v):
+        for q in xs:
+            v,r=divmod(v*q.numerator,q.denominator)
+            if r:return False
+        return True
+    assert viable(d)
+    assert not any(viable(v) for v in range(1,min(25,d)))
+    if k.denominator==1:
+        assert all(viable(d*k.numerator**j) for j in range(5))
+    else:
+        m=d.bit_length()
+        assert (d*k**m).denominator&gt;1
+    return k,d
+def graphs():
+    result=Counter()
+    opts=(None,F(1,3),F(1,2),F(2,3),F(1),F(3,2),F(2),F(3))
+    for e in product(opts,repeat=4):
+        if not any(e[:2]) or not any(e[2:]):continue
+        cycles=[q for q in (e[0],e[3]) if q]
+        if e[1] and e[2]:cycles.append(e[1]*e[2])
+        int_ok=all(z.denominator==1 for z in cycles)
+        real_ok=all(z&gt;=1 for z in cycles)
+        # There is only one nonempty simple path per starting type at most.
+        D=[(t or F(1)).denominator for t in (e[1],e[2])]
+        d=[max(F(1),1/(t or F(1))) for t in (e[1],e[2])]
+        vals=[(i//2,i%2,q) for i,q in enumerate(e) if q]
+        assert int_ok==all((q*D[x]/D[y]).denominator==1 for x,y,q in vals)
+        assert real_ok==all(q*d[x]&gt;=d[y] for x,y,q in vals)
+        # Direct recursion for the requirements at depth 1, 2 and 3.
+        paths=[{F(1)},{F(1)}]
+        for _ in range(3):
+            prev=paths
+            paths=[{F(1)}|{q*p for i,j,q in vals if i==x for p in prev[j]} for x in range(2)]
+        assert int_ok==([denom(row) for row in paths]==D)
+        assert real_ok==([1/min(row) for row in paths]==d)
+        result[int_ok,real_ok]+=1
+    return result
+def splits(N):
+    return [F((i+1)*(N-i+1),i*(N-i)) for i in range(1,N)]
+def schedules():
+    rows=[]
+    for N in range(2,13):
+        ratios=splits(N)
+        assert prod(ratios)==N*N
+        assert all(v==F(N*(j+1),N-j) for j,v in enumerate(walk(ratios)))
+        counts=Counter()
+        for signs in product((1,-1),repeat=N-1):
+            word=[r**s for r,s in zip(ratios,signs)]
+            k,d=check_word(word)
+            z=F(N,1)/prod((r for r,s in zip(ratios,signs) if s==-1),start=F(1))
+            assert z*z==k
+            if k.denominator==1:
+                assert isqrt(k.numerator)**2==k and z.denominator==1
+                counts[k.numerator]+=1
+        rows.append((N,2**(N-1),sum(counts.values()),dict(sorted(counts.items()))))
+    return rows
+if __name__==&#x27;__main__&#x27;:
+    if not __debug__:raise RuntimeError(&#x27;Run with assertions enabled.&#x27;)
+    tests=graphs()
+    print(&#x27;Two-type systems (whole, floor) and frequencies&#x27;,sum(tests.values()),tests)
+    rows=schedules()
+    print(&#x27;N, patterns, indefinitely repeatable patterns, frequency by multiplier&#x27;)
+    for row in rows:print(*row)
+    assert rows[2][2:]==(1,{16:1})
+    assert rows[3][2:]==(7,{1:4,4:2,25:1})
+    print(&#x27;Patterns checked&#x27;,sum(x[1] for x in rows))
+    print(&#x27;All checks passed.&#x27;)
+</code></pre>
+</details>
+<footer><span>Josh E. Baker · R²D Addendum 228 · Published</span><span>Exact fractions · 2 to 10 switches</span></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const gcd=(a,b)=>{while(b)[a,b]=[b,a%b];return a};
+const pair=(p,q)=>{let g=gcd(p,q);return [p/g,q/g]};
+const mult=([a,b],[c,d])=>pair(a*c,b*d);
+const show=([a,b])=>b===1n?String(a):a+'/'+b;
+const ratio=(n,i)=>pair(BigInt((i+1)*(n-i+1)),BigInt(i*(n-i)));
+function compute(n,mask){
+ let prefix=[[1n,1n]],D=1n;
+ for(let i=1;i<n;i++){
+  let r=ratio(n,i),z=mult(prefix[i-1],mask&(1<<(i-1))?[r[1],r[0]]:r);
+  prefix.push(z);D=D/gcd(D,z[1])*z[1]
+ }
+ const R=prefix[n-1],counts=prefix.map(r=>mult([D,1n],r));
+ const kind=R[1]===1n?'whole':R[0]>=R[1]?'floor':'down';
+ return {mask,prefix,D,R,counts,kind}
+}
+let n,mask,all;
+function signs(m){return Array.from({length:n-1},(_,i)=>m&(1<<i)?'−':'+').join('')}
+const set=(id,text)=>{el(id).textContent=text};
+function list(){
+ const filter=el('filter').value,labels={whole:'Whole units',floor:'Real units ≥ 1',down:'No fixed floor'};
+ el('list').innerHTML=all.filter(x=>filter==='all'||filter===x.kind).map(x=>'<tr aria-current="'+(mask===x.mask)+'"><td><button type="button" data-mask="'+x.mask+'" aria-label="Inspect '+signs(x.mask)+'">'+signs(x.mask)+'</button></td><td>'+x.D+'</td><td>'+show(x.R)+'</td><td>'+labels[x.kind]+'</td></tr>').join('')||'<tr><td colspan="4">No matching patterns for this number of switches.</td></tr>'
+}
+function render(){
+ const {D,R,prefix,counts,kind}=all[mask],whole=kind==='whole',second=counts.map(b=>mult(b,R)),ix=second.findIndex(x=>x[1]!==1n);
+ el('panel').className=whole?'':'bad';
+ set('initial',String(D));set('product',show(R));set('result',whole?'Possible':'Impossible');
+ set('reason',whole?(R[0]===1n?'The background returns exactly. The same counts recur at each cut.':'Each round multiplies every count by '+R[0]+'. All positive multiples of '+D+' work as initial counts.'):'The denominator '+R[1]+' grows in powers under repetition. '+(ix<0?'A fractional count appears after the second round.':'At the selected start, round 2 first fails at split ('+ix+', '+(n-ix)+') with count '+show(second[ix])+'.'));
+ const cell=q=>'<td class="'+(q[1]===1n?'':'fraction')+'">'+show(q)+'</td>';
+ let rows='<tr><th scope="row">Start</th><td>—</td><td>1</td>'+cell(counts[0])+cell(second[0])+'</tr>';
+ for(let i=1;i<n;i++){
+  const r=ratio(n,i),neg=!!(mask&(1<<(i-1)));
+  const btn=rev=>'<button type="button" class="'+(rev?'minus':'plus')+'" data-i="'+i+'" data-rev="'+Number(rev)+'" aria-label="Split '+i+', '+(n-i)+' multiply by '+show(rev?[r[1],r[0]]:r)+'" aria-pressed="'+(neg===rev)+'">'+(rev?'(−) ':'(+) ')+show(rev?[r[1],r[0]]:r)+'</button>';
+  rows+='<tr><th scope="row">('+i+', '+(n-i)+')</th><td><div class="choices">'+btn(false)+btn(true)+'</div></td><td>'+show(prefix[i])+'</td>'+cell(counts[i])+cell(second[i])+'</tr>'
+ }
+ el('rows').innerHTML=rows;
+ set('trace',counts.map(show).join(' → '));
+ set('floor',kind==='down'?'Even with real units, the count eventually falls below one.':'If real counts of at least one are allowed, this pattern can continue indefinitely.');
+ const k=all.filter(x=>x.kind==='whole').length,s=all.filter(x=>x.kind!=='down').length;
+ set('total',k+' of '+all.length+' patterns can repeat in whole units');
+ set('summary','With real counts bounded below by one, '+s+' patterns can repeat. With only strict positivity, all '+all.length+' can repeat.');
+ list()
+}
+function select(size,m){
+ n=size;mask=m;el('n').value=String(n);el('filter').value='all';
+ all=Array.from({length:1<<(n-1)},(_,i)=>compute(n,i));render()
+}
+el('rows').addEventListener('click',e=>{
+ const d=e.target.dataset;if(!d.i)return;
+ const b=1<<(Number(d.i)-1);mask=d.rev==='1'?mask|b:mask&~b;render();
+ el('rows').querySelector('[data-i="'+d.i+'"][data-rev="'+d.rev+'"]').focus({preventScroll:true})
+});
+el('list').addEventListener('click',e=>{
+ const m=e.target.dataset.mask;if(m===undefined)return;
+ mask=Number(m);render();el('panel').scrollIntoView({block:'start'});el('rows').querySelector('button').focus({preventScroll:true})
+});
+for(let i=2;i<=10;i++)el('n').add(new Option(String(i),String(i)));
+el('n').addEventListener('change',()=>select(Number(el('n').value),0));
+el('filter').addEventListener('change',list);
+for(const [k,p] of Object.entries({four:[4,0],fail:[4,1],five:[5,1],three:[3,1]}))el(k).addEventListener('click',()=>select(...p));
+select(4,0);
+</script>
+</html>

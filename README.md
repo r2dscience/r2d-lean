@@ -6,6 +6,46 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 231 · When Must the Background Increase?
+
+[Open the Lean project](Addendum231/README.md) · [Proof guide](Addendum231/PROOFS.md) · [Theorem index](Addendum231/verification/theorems.csv) · [Verification record](Addendum231/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-231-when-must-the-background-increase.md)
+
+A positive increment is necessary when every successful permitted uniform reading has fewer labels than the first reading. If nondecreasing steps can be freely composed along the indicated paths, sustained necessity in a finite comparison is equivalent to the absence of a reachable cycle of unit steps.
+
+The 4 modules contain 60 named theorems. The independent enumeration tests 74,954 permitted-pair tables through four rows and four columns. The five projects for Addenda 227–231 contain 315 distinct public theorems in 23 modules.
+
+## Addendum 230 · What Survives the Same Background Increase?
+
+[Open the Lean project](Addendum230/README.md) · [Proof guide](Addendum230/PROOFS.md) · [Theorem index](Addendum230/verification/theorems.csv) · [Verification record](Addendum230/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-230-what-survives-the-same-background-increase.md)
+
+The occupied positions of a joint table determine which answers remain readable in both classifications. Five four-switch comparisons give the same ratio of 9/4 and attain every possible maximum from one through four common answers.
+
+The 3 modules contain 45 named theorems. The checks include 3,042 comparisons of answer profiles and initial group sizes. Identifying the ratio with a realized loss requires the additional correspondence specified in the manuscript.
+
+## Addendum 229 · Does the Background Count the Returns?
+
+[Open the Lean project](Addendum229/README.md) · [Proof guide](Addendum229/PROOFS.md) · [Theorem index](Addendum229/verification/theorems.csv) · [Verification record](Addendum229/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-229-does-the-background-count-the-returns.md)
+
+At eight switches, a background count of 20 can reach 80 in either two or three returns. In the specified family of split comparisons, eight is the smallest fixed ensemble permitting equal products with different tallies.
+
+The 7 modules contain 89 named theorems. The calculation checks 8,191 mixtures of the two complete passages and 349,524 arrangements for the completion test. The physical interpretation of the return unit is specified separately.
+
+## Addendum 228 · What Must a Return Renew?
+
+[Open the Lean project](Addendum228/README.md) · [Proof guide](Addendum228/PROOFS.md) · [Theorem index](Addendum228/verification/theorems.csv) · [Verification record](Addendum228/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-228-what-must-a-return-renew.md)
+
+When the same factor carries every viable count into a viable count at the next cut, the count in units of the minimum required for continuation cannot decrease. A repeatable five-switch pattern can still contain a decreasing step.
+
+The 6 modules contain 91 named theorems. The distinction between a positive lower bound and an indivisible unit is tested on 3,969 two-type systems. The switch checks cover 4,094 assignments of orientation.
+
+## Addendum 227 · Which End of a Passage Is Later?
+
+[Open the Lean project](Addendum227/README.md) · [Proof guide](Addendum227/PROOFS.md) · [Theorem index](Addendum227/verification/theorems.csv) · [Verification record](Addendum227/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-227-which-end-of-a-passage-is-later.md)
+
+Simultaneous reversal preserves the comparisons of Addendum 226. Under Postulate 5, a whole background count required at an intermediate cut can distinguish two chronologies even when both give whole counts at the endpoints.
+
+The 3 modules contain 30 named theorems. The order test uses the directional assignment of the Second Law. Independent checks cover 228,528 comparisons of two consecutive segments.
+
 ## Addendum 226 · What Makes a Correspondence Spatial or Temporal?
 
 [Open the Lean project](Addendum226/README.md) · [Proof guide](Addendum226/PROOFS.md) · [Theorem index](Addendum226/verification/theorems.csv) · [Verification record](Addendum226/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-226-what-makes-a-correspondence-spatial-or-temporal.md)

@@ -1,0 +1,5 @@
+46 228528 Counter({(False, False): 166302, (True, False): 54876, (False, True): 5142, (True, True): 2208})
+Repeated-ratio criterion verified.
+PASS. 228528 Two-step divisibility comparisons
+PASS. 2116 Common starting counts
+PASS. 368 Repeated ratios

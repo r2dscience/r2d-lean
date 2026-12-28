@@ -1,0 +1,5 @@
+test,cases,range
+Reciprocal permutation,8,all three-bit inputs
+Repeated enclosure,10,stages 0 through 9
+Admissibility tables,74954,all binary tables with each side from 1 through 4
+Uniformly realizable tables,40254,subset condition and separate whole-count search agree

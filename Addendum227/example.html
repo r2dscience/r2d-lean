@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which end is later? · R²D</title>
+<style>
+:root{--ink:#162f40;--muted:#465d69;--sea:#006358;--line:#b5cbc8;--pale:#e4f3ed;--rust:#993a13;--clay:#fceee5}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fafbf8;font:16px/1.48 system-ui,sans-serif}main{max-width:890px;margin:auto;padding:28px 5%}header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px;color:var(--sea);font-size:.76rem;font-weight:650;letter-spacing:.09em;text-transform:uppercase}header{padding-bottom:12px;border-bottom:1px solid var(--line)}
+h1{font:700 clamp(2.1rem,5.2vw,3rem)/1.05 Georgia,serif;letter-spacing:-.03em;margin:25px 0 10px}p{margin:10px 0 15px}p.lead{font:1.2rem/1.45 Georgia,serif;max-width:47em}h2{font-size:1.18rem;line-height:1.35;margin:0;color:var(--sea)}.presets{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
+button,select,input{font:inherit;accent-color:var(--sea)}button,select{padding:7px 12px;color:var(--ink);border:1px solid var(--line);background:white;border-radius:5px}button{font-size:.84rem;font-weight:600;cursor:pointer}button:hover{background:var(--pale)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cb8f39;outline-offset:3px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px;padding:16px 0;border-block:1px solid var(--line)}.controls label{font-size:.88rem;font-weight:600;color:var(--muted)}.controls select,.controls input{display:block;width:100%;height:38px;margin:6px 0 0}output{font-size:1.1rem;color:var(--sea);margin-left:4px}.switches{display:flex;flex-wrap:wrap;gap:9px 24px;padding:16px 0;font-size:.9rem}.switches label{display:flex;gap:7px;align-items:center;cursor:pointer}.switches input{width:18px;height:18px;margin:0}
+.table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums;border-block:1px solid var(--line)}td,th{padding:12px 7px;text-align:center}td:first-child,th:first-child{text-align:left;width:23%}th:last-child{width:21%}thead{font:600 .82rem system-ui;color:var(--muted)}tbody tr{border-top:1px solid var(--line);background:#fff}tbody th{font-size:.95rem}tbody td{font:1.47rem Georgia,serif}.table td:last-child{font:600 .85rem system-ui}.yes{background:var(--pale);color:var(--sea)}.no{background:var(--clay);color:var(--rust)}.omitted{color:#66737a;background:#f3f5f3;font-style:italic}.outcome{margin:18px 0;padding:16px 18px;border-left:3px solid var(--sea);background:#eff5f2}.outcome p{margin:6px 0 0;font-size:.93rem}
+details{padding:10px 0;color:var(--muted);font-size:.93rem}summary{cursor:pointer;font-weight:650;color:var(--sea)}footer{font-weight:500;padding-top:13px;margin-top:18px;border-top:1px solid var(--line);color:var(--muted);letter-spacing:.04em;text-transform:none}a{color:var(--sea)}
+@media(max-width:600px){main{padding:19px 4%}.controls{grid-template-columns:1fr 1fr;gap:5px 14px}.controls label:first-child{grid-column:1 / span 2}tbody td{font-size:1.05rem;overflow-wrap:anywhere}tbody th{font-size:.78rem}th,td{padding:10px 2px}.table td:last-child,thead{font-size:.73rem}th:first-child{width:21%}button{padding:6px 8px}.switches{display:grid;gap:12px}.presets{margin:12px 0}}
+</style>
+<main>
+<header><span>R²D &nbsp; / &nbsp; The direction of time</span><span>Finite comparison</span></header>
+<h1>Which end is later?</h1>
+<p class="lead">A, B and C mark three cuts in one passage. B is between the other two. Only the enclosing count at A is known. Can the two opposed-leg ratios determine which end came first?</p>
+<div class="presets" aria-label="Examples">
+<button type="button" id="first">One order</button>
+<button type="button" id="both">Both orders</button>
+<button type="button" id="none">Neither order</button>
+<button type="button" id="other">Opposite order</button>
+<button type="button" id="five">Five switches</button>
+</div>
+<section aria-label="Parameters" class="controls">
+<label for="a">Count at A <output id="aOut" for="a">2</output><input type="range" id="a" min="1" max="108" value="2" step="1"></label>
+<label for="x">Ratio on AB<select id="x"></select></label>
+<label for="y">Ratio on BC<select id="y"></select></label>
+</section>
+<section class="switches" aria-label="Conditions">
+<label><input type="checkbox" id="whole" checked> Require whole counts</label>
+<label><input type="checkbox" id="mid" checked> Test the intermediate cut B</label>
+</section>
+<table class="table" aria-label="Background assignments in fixed column order">
+<thead><tr><th>Earlier to later</th><th>At A</th><th>At B</th><th>At C</th><th>Count test</th></tr></thead>
+<tbody>
+<tr><th scope="row">A → B → C</th><td id="aa"></td><td id="ab"></td><td id="ac"></td><td id="ao"></td></tr>
+<tr><th scope="row">C → B → A</th><td id="za"></td><td id="zb"></td><td id="zc"></td><td id="zo"></td></tr>
+</tbody></table>
+<div role="status" aria-live="polite" class="outcome"><h2 id="verdict"></h2><p id="note"></p><p id="how"></p></div>
+<noscript>This comparison requires JavaScript to calculate the two assignments.</noscript>
+<details open><summary>What is being tested?</summary>
+<p>The R²D Second Law assigns the higher-to-lower ratio of two complete-leg occurrence counts to the later-to-earlier ratio of the corresponding background counts. The table assumes the comparison exhausts that change. It holds each ratio fixed on its segment. Starting from A, multiply by the ratios in the first row and divide by them in the second. Columns always refer to the same cuts.</p>
+<p>Try clearing the intermediate test for the first example. Both endpoint assignments then pass. Require a whole count at B again, and one assignment fails even though no value was measured at B.</p>
+<p>The five-switch example uses the two population splits (2, 3) and (1, 4) with the reference renewal proposed in Addendum 164. This is a conditional counting model. A physical test would need to establish the common unit, the background and the correspondence of the occurrences independently.</p>
+</details>
+<footer><span>Josh E. Baker · R²D Addendum 227 · Published</span><span><a href="https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/canon/part-i.md#L2221-L2254">Part I, §3.10.4</a> &nbsp; · &nbsp; <a href="https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/addenda/addendum-164-where-is-entropy-produced.md#L386-L454">Addendum 164</a></span></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+function gcd(a,b){while(b){[a,b]=[b,a%b]}return a}
+const reduce=(n,d)=>{const g=gcd(n,d);return [n/g,d/g]};
+const str=([n,d])=>d===1?String(n):n+'/'+d;
+const parse=s=>s.split('/').map(Number);
+const mul=([a,b],[c,d])=>reduce(a*c,b*d);
+const inv=([a,b])=>[b,a];
+function test(a,x,y,whole,mid){
+ const b=mul([a,1],x), c=mul(b,y);
+ const skip=!whole, goodB=skip||!mid||b[1]===1, goodC=skip||c[1]===1;
+ const n=mid?x[1]:1, m=mul(x,y)[1];
+ return {b,c,pass:goodB&&goodC,goodB,goodC,div:n*m/gcd(n,m)}
+}
+function row(prefix,a,z,mid){
+ const set=(k,t,cls)=>{let d=el(prefix+k);d.textContent=t;d.className=cls};
+ set('a',String(a),'');set('b',str(z.b),!mid?'omitted':z.goodB?'':'no');
+ set('c',str(z.c),z.goodC?'':'no');set('o',z.pass?'Pass':'Fail',z.pass?'yes':'no')
+}
+function render(){
+ const a=Number(el('a').value),x=parse(el('x').value),y=parse(el('y').value),whole=el('whole').checked,mid=el('mid').checked;
+ el('aOut').textContent=String(a);
+ const f=test(a,x,y,whole,mid),r=test(a,inv(x),inv(y),whole,mid);
+ row('a',a,f,mid);row('z',a,r,mid);
+ el('verdict').textContent=f.pass?(r.pass?'Both orders are compatible.':'Only A to C is compatible.'):(r.pass?'Only C to A is compatible.':'Neither order is compatible.');
+ el('note').textContent=!whole?'Every positive fraction is permitted. The ratios alone leave both assignments available.':(mid?'Every cut must carry a whole count. ':'Only the endpoints are tested. The italic value at B is excluded from the test. ')+'A to C requires a multiple of '+f.div+' at A. C to A requires a multiple of '+r.div+'.';
+ el('how').textContent=!f.pass&&!r.pass?'Check the proposed unit, the matched returns and the assumption that the two ratios account for the entire change.':(whole&&mid&&f.goodC&&r.goodC&&f.pass!==r.pass?'The endpoints alone admit both orders. The intermediate count decides between them.':'The two rows assign possible counts to unmeasured cuts. The time orientation in the Second Law is assumed throughout.')
+}
+const ratios=[];
+for(let u=1;u<=12;u++)for(let v=1;v<=u;v++)if(gcd(u,v)===1)ratios.push([u,v]);
+ratios.sort((a,b)=>a[0]*b[1]-b[0]*a[1]);
+for(const name of ['x','y'])for(const rat of ratios)el(name).add(new Option(str(rat),rat.join('/')));
+const presets={first:[2,'3/2','4/3'],both:[6,'3/2','4/3'],none:[3,'3/2','4/3'],other:[3,'3/2','2/1'],five:[5,'2/1','5/2']};
+function choose(id){[el('a').value,el('x').value,el('y').value]=presets[id];el('whole').checked=el('mid').checked=true;render()}
+for(const k of Object.keys(presets))el(k).addEventListener('click',()=>choose(k));
+for(const k of ['a','x','y','mid','whole'])el(k).addEventListener('input',render);
+choose('first');
+</script>
+</html>

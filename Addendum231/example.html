@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When must the background increase? · R²D</title>
+<style>
+:root{--ink:#162f40;--muted:#425c6a;--sea:#006358;--rule:#b7cecb;--tint:#e6f3ee;--warn:#943615}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fafbf8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:30px 5%}header,footer{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:.83rem;color:var(--sea);border-bottom:1px solid var(--rule);padding-bottom:12px}
+h1,h2{font:700 clamp(1.95rem,5vw,2.8rem)/1.14 Georgia,serif;letter-spacing:-.025em;margin-bottom:.25em}h2{font-size:1.42rem}p{max-width:70ch}fieldset{border:0;padding:0;margin:1.3em 0}
+legend{padding:0;color:var(--sea);font-weight:650;margin-bottom:7px}label{display:inline-flex;gap:.5em;align-items:center;flex-wrap:wrap;background:white;border:1px solid var(--rule);border-radius:6px;padding:.5em .68em;margin:0 .3em .4em 0;cursor:pointer}
+input{accent-color:var(--sea);width:1.15em;height:1.15em;margin:0}label:has(:checked){background:var(--tint);border-color:var(--sea)}
+#out{background:var(--tint);padding:12px 18px;border-left:4px solid var(--sea);margin:1.1em 0}#head{font-size:1.16rem}#details{margin:.3em 0}
+table{width:100%;border-collapse:collapse;background:white;font-variant-numeric:tabular-nums;font-size:.94em}
+th,td{text-align:left;border-bottom:1px solid var(--rule);padding:.6em .5em}th{color:var(--sea);background:var(--tint)}.fail{color:var(--warn)}.ok{color:var(--sea);font-weight:650}
+footer{border:0;border-top:1px solid var(--rule);padding-top:15px;margin-top:2em}#example{color:var(--muted)}.wide{overflow:auto}
+@media(max-width:580px){th,td{font-size:.87rem;padding:.48em .3em}main{padding:20px 4%}}
+</style>
+</head>
+<body>
+<main>
+<header><b>R²D &nbsp;/&nbsp; ADDENDUM 231</b><span>§§231.2–231.4</span></header>
+<h1>When must the background increase?</h1>
+<p>All eight triples of binary marks <i>(s, i, j)</i> occur once. The initial label <i>(s, i)</i> has two cases. The distinction <i>d</i> is 1 when <i>s</i> and <i>i</i> differ and 0 when they agree.</p>
+<fieldset><legend>Which readings does the enclosure permit?</legend>
+<label><input type="checkbox" id="A" checked>A &nbsp; (i, j)</label>
+<label><input type="checkbox" id="B" checked>B &nbsp; d</label>
+<label><input type="checkbox" id="C">C &nbsp; (d, j)</label></fieldset>
+<fieldset><legend>What must the reading preserve?</legend>
+<label><input type="radio" id="need" name="demand" checked>Agreement or disagreement</label>
+<label><input type="radio" id="free" name="demand">A constant answer</label>
+</fieldset>
+<section id="out" aria-live="polite"><strong id="head"></strong><p id="details"></p></section>
+<div class="wide"><table><thead><tr><th>Reading</th><th>Labels</th><th>Cases per label</th><th>Result</th></tr></thead><tbody id="readings"></tbody></table></div>
+<p id="example"></p>
+<h2>The same eight cases</h2>
+<p>Compare the first and fifth rows. They agree on <i>A</i>. They give different values of <i>d</i>.</p>
+<table><thead><tr><th>s</th><th>i</th><th>j</th><th>Initial</th><th>A</th><th>B</th><th>C</th><th>Required</th></tr></thead><tbody id="traces"></tbody></table>
+<footer><span>Josh E. Baker · R²D Addendum 231 · Published</span><span>8 joint cases · 4 initial labels</span></footer>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+function comparison(mask,need){
+ const cases=Array.from({length:8},(_,x)=>{
+  const s=x>>2,i=(x>>1)&1,j=x&1,d=s^i;
+  return {s,i,j,first:''+s+i,A:''+i+j,B:String(d),C:''+d+j,answer:need?d:0};
+ });
+ const choices=['A','B','C'].map((name,k)=>{
+  const groups=new Map();
+  for(const row of cases){
+   const y=row[name];
+   if(!groups.has(y))groups.set(y,[]);
+   groups.get(y).push(row.answer);
+  }
+  const recovers=Array.from(groups.values()).every(group=>new Set(group).size===1);
+  return {name,n:groups.size,v:8/groups.size,admit:!!(mask&(1<<k)),recovers};
+ });
+ const good=choices.filter(x=>x.admit&&x.recovers);
+ const best=good.length?Math.max(...good.map(x=>x.n)):null;
+ return {cases,choices,best,required:best===null?null:best<4};
+}
+function draw(){
+ const mask=['A','B','C'].reduce((s,n,k)=>s+(byId(n).checked?1<<k:0),0);
+ const need=byId('need').checked;
+ const {cases,choices,best,required}=comparison(mask,need);
+ byId('head').textContent=best===null?'No successful replacement':required?'The background must double':'The original group size suffices';
+ byId('details').textContent=best===null?'The permitted family has no minimum increment. A failed requirement supplies no completed return.':'The largest successful label count is '+best+'. The least ratio is 4 / '+best+' = '+(4/best)+'. The least logarithmic increment is '+(required?'ln 2.':'zero.');
+ byId('readings').innerHTML=choices.map(x=>'<tr><td>'+x.name+'</td><td>'+x.n+'</td><td>'+x.v+'</td><td class="'+(x.admit?(x.recovers?'ok':'fail'):'')+'">'+(!x.admit?'Excluded':x.recovers?'Succeeds':'Fails')+'</td></tr>').join('');
+ byId('example').textContent=need?'With A and B selected, toggle C. The observed doubling via B remains available. Allowing C changes whether that doubling is necessary.':'A constant answer can be recovered from any permitted reading.';
+ byId('traces').innerHTML=cases.map(r=>'<tr>'+Object.values(r).map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+}
+for(const id of ['A','B','C','need','free']) byId(id).addEventListener('change',draw);
+draw();
+</script>
+</body>
+</html>

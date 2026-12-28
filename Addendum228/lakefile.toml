@@ -1,0 +1,21 @@
+name = "r2d228"
+version = "0.1.0"
+defaultTargets = ["Cycles", "Experiments", "Paths", "Requirements", "Rounds", "Switches"]
+
+[[lean_lib]]
+name = "Cycles"
+
+[[lean_lib]]
+name = "Experiments"
+
+[[lean_lib]]
+name = "Paths"
+
+[[lean_lib]]
+name = "Requirements"
+
+[[lean_lib]]
+name = "Rounds"
+
+[[lean_lib]]
+name = "Switches"

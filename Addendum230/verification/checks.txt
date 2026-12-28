@@ -1,0 +1,13 @@
+Common component sizes for the two-reference comparison [(36, 16)]
+Common component sizes for the two-reference comparison [(18, 8), (18, 8)]
+Common component sizes for the two-reference comparison [(18, 8), (18, 8)]
+Common component sizes for the two-reference comparison [(9, 4), (9, 4), (9, 4), (9, 4)]
+Common component sizes for linked references [(9, 4), (9, 4), (18, 8)]
+One-reference matrices by number of common answers Counter({1: 9, 2: 6})
+PASS. 4 Independent product tables
+PASS. 1 Linked reference table
+PASS. 729 One-reference row allocations
+PASS. 15 One-reference tables with prescribed margins
+PASS. 435 Switch count identities
+Profile and initial group size comparisons 3042
+PASS. 3042 Profiles and initial group sizes

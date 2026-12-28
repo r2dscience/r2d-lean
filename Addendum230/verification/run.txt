@@ -1,0 +1,22 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/7] Built CommonAnswers
+✔ [4/7] Built GroupBounds
+✔ [6/7] Built SwitchTables
+Build completed successfully.
+PASS. 3 modules and 64 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+45 named theorems matched the index.
+Common component sizes for the two-reference comparison [(36, 16)]
+Common component sizes for the two-reference comparison [(18, 8), (18, 8)]
+Common component sizes for the two-reference comparison [(18, 8), (18, 8)]
+Common component sizes for the two-reference comparison [(9, 4), (9, 4), (9, 4), (9, 4)]
+Common component sizes for linked references [(9, 4), (9, 4), (18, 8)]
+One-reference matrices by number of common answers Counter({1: 9, 2: 6})
+PASS. 4 Independent product tables
+PASS. 1 Linked reference table
+PASS. 729 One-reference row allocations
+PASS. 15 One-reference tables with prescribed margins
+PASS. 435 Switch count identities
+Profile and initial group size comparisons 3042
+PASS. 3042 Profiles and initial group sizes
+PASS. Checksums, clean build, audit, source index and enumeration verified.

@@ -1,0 +1,15 @@
+N, factors, determinant 2 4 2
+N, factors, determinant 3 3 1
+N, factors, determinant 4 8/3 9/4 4
+N, factors, determinant 5 5/2 2 -1
+N, factors, determinant 6 12/5 15/8 16/9 6
+N, factors, determinant 7 7/3 9/5 5/3 1
+Mixtures verified 8191
+Whole words for the completion test 349524
+All finite checks passed.
+PASS. 6 Small switch determinant tests
+PASS. 2 Alternative routes
+PASS. 8191 Route mixtures
+PASS. 348550 Complement tests
+PASS. 349524 Completion words
+PASS. 32777 Binary registers

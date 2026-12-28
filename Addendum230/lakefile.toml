@@ -1,0 +1,12 @@
+name = "r2d230"
+version = "0.1.0"
+defaultTargets = ["CommonAnswers", "GroupBounds", "SwitchTables"]
+
+[[lean_lib]]
+name = "CommonAnswers"
+
+[[lean_lib]]
+name = "GroupBounds"
+
+[[lean_lib]]
+name = "SwitchTables"

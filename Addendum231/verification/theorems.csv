@@ -1,0 +1,61 @@
+file,line,visibility,theorem,dependencies
+Continuation.lean,6,public,R2D231.Continuation.collision,"[Quot.sound, propext]"
+Continuation.lean,55,public,R2D231.Continuation.within_window,"[Quot.sound, propext, Classical.choice]"
+Continuation.lean,74,public,R2D231.Continuation.index_bounds,"[Classical.choice, propext, Quot.sound]"
+Continuation.lean,82,public,R2D231.Continuation.repeat_cycle,"[Classical.choice, propext, Quot.sound]"
+Continuation.lean,101,public,R2D231.Continuation.infinite_iff,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,32,public,R2D231.Hall.combine,"[propext, Quot.sound]"
+Hall.lean,42,public,R2D231.Hall.split_cuts,"[propext, Quot.sound]"
+Hall.lean,67,public,R2D231.Hall.choose_edge,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,78,public,R2D231.Hall.delete_pair,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,91,public,R2D231.Hall.pairing_of_cuts,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,126,public,R2D231.Hall.neighbor_iff,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,134,public,R2D231.Hall.count_monotone,"[propext, Quot.sound]"
+Hall.lean,149,public,R2D231.Hall.coverage_of_pairing,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,166,public,R2D231.Hall.cuts_of_coverage,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,184,public,R2D231.Hall.marriage,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,189,public,R2D231.Hall.length_copies,[propext]
+Hall.lean,197,public,R2D231.Hall.selected_copies,"[propext, Quot.sound, Classical.choice]"
+Hall.lean,206,public,R2D231.Hall.copy_membership,"[propext, Quot.sound]"
+Hall.lean,215,public,R2D231.Hall.same_neighbors,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,226,public,R2D231.Hall.copy_coverage,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,235,public,R2D231.Hall.repeated_marriage,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,249,public,R2D231.Hall.total_congr,"[propext, Quot.sound]"
+Hall.lean,254,public,R2D231.Hall.total_mono,[]
+Hall.lean,262,public,R2D231.Hall.total_add,"[propext, Quot.sound]"
+Hall.lean,270,public,R2D231.Hall.total_const,"[propext, Quot.sound]"
+Hall.lean,278,public,R2D231.Hall.total_swap,"[propext, Quot.sound]"
+Hall.lean,290,public,R2D231.Hall.selected_margin,"[propext, Quot.sound]"
+Hall.lean,309,public,R2D231.Hall.weighted_of_matrix,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,334,public,R2D231.Hall.count_once,"[propext, Quot.sound]"
+Hall.lean,346,public,R2D231.Hall.copies_count,"[propext, Quot.sound, Classical.choice]"
+Hall.lean,351,public,R2D231.Hall.copy_origin,"[propext, Quot.sound]"
+Hall.lean,355,public,R2D231.Hall.count_as_sum,[propext]
+Hall.lean,365,public,R2D231.Hall.pair_margin,"[propext, Quot.sound]"
+Hall.lean,390,public,R2D231.Hall.matrix_of_pairing,"[propext, Quot.sound, Classical.choice]"
+Hall.lean,428,public,R2D231.Hall.uniform_matrix,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,433,public,R2D231.Hall.separated_block,"[Classical.choice, propext, Quot.sound]"
+Hall.lean,445,public,R2D231.Hall.four_rows_obstruction,"[Classical.choice, propext, Quot.sound]"
+Necessity.lean,13,public,R2D231.strict_iff,"[propext, Classical.choice, Quot.sound]"
+Necessity.lean,18,public,R2D231.unit_iff,[propext]
+Necessity.lean,29,public,R2D231.antitone,[propext]
+Necessity.lean,35,public,R2D231.maximum_bounded,"[propext, Quot.sound, Classical.choice]"
+Necessity.lean,52,public,R2D231.capacity,[]
+Necessity.lean,60,public,R2D231.attained,"[propext, Quot.sound, Classical.choice]"
+Necessity.lean,74,public,R2D231.necessity,"[propext, Classical.choice, Quot.sound]"
+Necessity.lean,82,public,R2D231.strict_run_bound,"[propext, Quot.sound]"
+Renewal.lean,15,public,R2D231.initial,[]
+Renewal.lean,16,public,R2D231.A_fails,[]
+Renewal.lean,22,public,R2D231.B_succeeds,[]
+Renewal.lean,23,public,R2D231.C_succeeds,[]
+Renewal.lean,24,public,R2D231.control,[]
+Renewal.lean,32,public,R2D231.exhaustive,[propext]
+Renewal.lean,38,public,R2D231.equal_groups,[]
+Renewal.lean,46,public,R2D231.restricted,[propext]
+Renewal.lean,49,public,R2D231.extended,[propext]
+Renewal.lean,52,public,R2D231.increase_forced,[]
+Renewal.lean,73,public,R2D231.grow_left,[]
+Renewal.lean,76,public,R2D231.grow_right,[]
+Renewal.lean,79,public,R2D231.exchange_left,[]
+Renewal.lean,82,public,R2D231.exchange_right,[]
+Renewal.lean,86,public,R2D231.renewal_counts,"[Classical.choice, propext, Quot.sound]"

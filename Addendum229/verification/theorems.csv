@@ -1,0 +1,90 @@
+file,line,visibility,theorem,dependencies
+Calibration.lean,37,public,R2D229.Calibration.one_rep,[]
+Calibration.lean,40,public,R2D229.Calibration.rep_zero,[]
+Calibration.lean,45,public,R2D229.Calibration.add_reps,[]
+Calibration.lean,51,public,R2D229.Calibration.mul_reps,[]
+Calibration.lean,57,public,R2D229.Calibration.rep_sum,[]
+Calibration.lean,65,public,R2D229.Calibration.rep_lt,"[Classical.choice, propext, Quot.sound]"
+Calibration.lean,79,public,R2D229.Calibration.rep_inj,"[Classical.choice, propext, Quot.sound]"
+Calibration.lean,90,public,R2D229.Calibration.positive_rate,"[Classical.choice, propext, Quot.sound]"
+Calibration.lean,100,public,R2D229.Calibration.ordered_multiples,"[Classical.choice, propext, Quot.sound]"
+Calibration.lean,108,public,R2D229.Calibration.exclude_larger,"[propext, Quot.sound]"
+Calibration.lean,126,public,R2D229.Calibration.repeats_of_join,"[Classical.choice, propext, Quot.sound]"
+Calibration.lean,139,public,R2D229.Calibration.order_iff_calibration,"[propext, Quot.sound, Classical.choice]"
+Calibration.lean,175,public,R2D229.Calibration.three_odd,"[propext, Quot.sound]"
+Calibration.lean,180,public,R2D229.Calibration.product_unique,"[propext, Classical.choice, Quot.sound]"
+Calibration.lean,207,public,R2D229.Calibration.exact_without_order,"[propext, Classical.choice, Quot.sound]"
+Decisions.lean,20,public,R2D229.Decisions.copies_append,[propext]
+Decisions.lean,25,public,R2D229.Decisions.copies_bound,"[propext, Quot.sound]"
+Decisions.lean,30,public,R2D229.Decisions.replicated,[propext]
+Decisions.lean,38,public,R2D229.Decisions.word_length,"[propext, Quot.sound]"
+Decisions.lean,42,public,R2D229.Decisions.word_copies,[propext]
+Decisions.lean,45,public,R2D229.Decisions.tally_formula,"[propext, Quot.sound]"
+Decisions.lean,51,public,R2D229.Decisions.target_iff,"[propext, Quot.sound]"
+Decisions.lean,60,public,R2D229.Decisions.continuation_iff,"[propext, Quot.sound, Classical.choice]"
+Decisions.lean,70,public,R2D229.Decisions.same_completions_iff,"[propext, Quot.sound, Classical.choice]"
+Decisions.lean,87,public,R2D229.Decisions.range_bound,"[propext, Quot.sound]"
+Decisions.lean,129,public,R2D229.Decisions.necessary,"[propext, Quot.sound, Classical.choice]"
+Decisions.lean,147,public,R2D229.Decisions.register_update,[propext]
+Decisions.lean,151,public,R2D229.Decisions.register_bound,[propext]
+Decisions.lean,154,public,R2D229.Decisions.residue_iff,"[propext, Quot.sound, Classical.choice]"
+Decisions.lean,164,public,R2D229.Decisions.scan,[propext]
+Decisions.lean,175,public,R2D229.Decisions.final_test,"[propext, Quot.sound, Classical.choice]"
+Decisions.lean,184,public,R2D229.Decisions.sufficient,"[propext, Quot.sound, Classical.choice]"
+Decisions.lean,195,public,R2D229.Decisions.sharp_decision_bound,"[propext, Quot.sound, Classical.choice]"
+Eight.lean,20,public,R2D229.Eight.join,[]
+Eight.lean,29,public,R2D229.Eight.passage_A,"[Classical.choice, propext, Quot.sound]"
+Eight.lean,32,public,R2D229.Eight.passage_B,"[Classical.choice, propext, Quot.sound]"
+Eight.lean,40,public,R2D229.Eight.schedule_path,"[propext, Classical.choice, Quot.sound]"
+Eight.lean,56,public,R2D229.Eight.schedule_length,"[propext, Quot.sound]"
+Eight.lean,62,public,R2D229.Eight.count_formula,"[propext, Quot.sound]"
+Eight.lean,67,public,R2D229.Eight.exact_interval,"[propext, Quot.sound, Classical.choice]"
+Eight.lean,83,public,R2D229.Eight.boundary_identifies_length,"[propext, Classical.choice, Quot.sound]"
+Eight.lean,93,public,R2D229.Eight.step_unique,"[propext, Quot.sound]"
+Eight.lean,98,public,R2D229.Eight.path_unique,"[propext, Quot.sound]"
+Eight.lean,110,public,R2D229.Eight.interval_at_endpoint,"[propext, Quot.sound, Classical.choice]"
+Eight.lean,123,public,R2D229.Eight.four_places,"[propext, Quot.sound, Classical.choice]"
+Eight.lean,126,public,R2D229.Eight.four_place_backgrounds,[]
+Growth.lean,20,public,R2D229.Growth.cannot_be_constant,"[propext, Quot.sound]"
+Growth.lean,30,public,R2D229.Growth.negative_escapes,[]
+Growth.lean,44,public,R2D229.Growth.positive_increment,"[propext, Quot.sound]"
+Growth.lean,60,public,R2D229.Growth.strict_and_unbounded,"[propext, Quot.sound, Classical.choice]"
+Minimality.lean,9,public,R2D229.Minimality.Exact.mul,"[propext, Quot.sound]"
+Minimality.lean,19,public,R2D229.Minimality.Exact.pow,"[propext, Quot.sound]"
+Minimality.lean,27,public,R2D229.Minimality.Exact.le,"[propext, Quot.sound]"
+Minimality.lean,40,public,R2D229.Minimality.Exact.unique,"[propext, Quot.sound]"
+Minimality.lean,48,public,R2D229.Minimality.table2,[propext]
+Minimality.lean,51,public,R2D229.Minimality.size2,"[propext, Quot.sound]"
+Minimality.lean,62,public,R2D229.Minimality.table3,[propext]
+Minimality.lean,66,public,R2D229.Minimality.size3,"[propext, Quot.sound]"
+Minimality.lean,77,public,R2D229.Minimality.table4,[propext]
+Minimality.lean,82,public,R2D229.Minimality.size4,"[propext, Quot.sound, Classical.choice]"
+Minimality.lean,102,public,R2D229.Minimality.table5,[propext]
+Minimality.lean,108,public,R2D229.Minimality.size5,"[propext, Quot.sound, Classical.choice]"
+Minimality.lean,126,public,R2D229.Minimality.table6,[propext]
+Minimality.lean,133,public,R2D229.Minimality.size6,"[propext, Quot.sound, Classical.choice]"
+Minimality.lean,166,public,R2D229.Minimality.table7,[propext]
+Minimality.lean,174,public,R2D229.Minimality.size7,"[propext, Quot.sound, Classical.choice]"
+Minimality.lean,201,public,R2D229.Minimality.table8,[propext]
+Minimality.lean,210,public,R2D229.Minimality.size8,"[propext, Quot.sound, Classical.choice]"
+Minimality.lean,243,public,R2D229.Minimality.lengths,"[propext, Quot.sound, Classical.choice]"
+Phases.lean,14,public,R2D229.Phases.one_more_level,"[propext, Classical.choice, Quot.sound]"
+Phases.lean,19,public,R2D229.Phases.coarsen,"[propext, Classical.choice, Quot.sound]"
+Phases.lean,23,public,R2D229.Phases.both_positions,"[propext, Classical.choice, Quot.sound]"
+Phases.lean,29,public,R2D229.Phases.neighbors,"[propext, Quot.sound]"
+Phases.lean,33,public,R2D229.Phases.finite_resolution,[propext]
+Phases.lean,36,public,R2D229.Phases.positions,[propext]
+Phases.lean,39,public,R2D229.Phases.collision,[propext]
+Phases.lean,43,public,R2D229.Phases.finite_separation,"[propext, Quot.sound]"
+Phases.lean,50,public,R2D229.Phases.pairs,"[propext, Quot.sound]"
+Phases.lean,57,public,R2D229.Phases.paired_iff,"[propext, Classical.choice, Quot.sound]"
+Phases.lean,66,public,R2D229.Phases.exact_with_phase,"[propext, Classical.choice, Quot.sound]"
+Phases.lean,72,public,R2D229.Phases.failure_of_substitution,[]
+Substitution.lean,17,public,R2D229.Substitution.compatible_of_product,[]
+Substitution.lean,50,public,R2D229.Substitution.mix_count,[propext]
+Substitution.lean,56,public,R2D229.Substitution.mix_background,"[propext, Classical.choice, Quot.sound]"
+Substitution.lean,70,public,R2D229.Substitution.one_fiber,"[propext, Quot.sound, Classical.choice]"
+Substitution.lean,92,public,R2D229.Substitution.test_of_supplement,"[propext, Classical.choice, Quot.sound]"
+Substitution.lean,119,public,R2D229.Substitution.obstruction,"[propext, Quot.sound, Classical.choice]"
+Substitution.lean,125,public,R2D229.Substitution.uniform_iff_exact,"[propext, Quot.sound, Classical.choice]"
+Substitution.lean,136,public,R2D229.Substitution.no_uniform_test,"[propext, Quot.sound, Classical.choice]"

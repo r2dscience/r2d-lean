@@ -1,0 +1,15 @@
+name = "r2d231"
+version = "0.1.0"
+defaultTargets = ["Continuation", "Hall", "Necessity", "Renewal"]
+
+[[lean_lib]]
+name = "Continuation"
+
+[[lean_lib]]
+name = "Hall"
+
+[[lean_lib]]
+name = "Necessity"
+
+[[lean_lib]]
+name = "Renewal"

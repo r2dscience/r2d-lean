@@ -1,0 +1,28 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/15] Built Phases
+✔ [4/15] Built Calibration
+✔ [6/15] Built Decisions
+✔ [8/15] Built Growth
+✔ [10/15] Built Substitution
+✔ [12/15] Built Eight
+✔ [14/15] Built Minimality
+Build completed successfully.
+PASS. 7 modules and 215 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+89 named theorems matched the index.
+N, factors, determinant 2 4 2
+N, factors, determinant 3 3 1
+N, factors, determinant 4 8/3 9/4 4
+N, factors, determinant 5 5/2 2 -1
+N, factors, determinant 6 12/5 15/8 16/9 6
+N, factors, determinant 7 7/3 9/5 5/3 1
+Mixtures verified 8191
+Whole words for the completion test 349524
+All finite checks passed.
+PASS. 6 Small switch determinant tests
+PASS. 2 Alternative routes
+PASS. 8191 Route mixtures
+PASS. 348550 Complement tests
+PASS. 349524 Completion words
+PASS. 32777 Binary registers
+PASS. Checksums, clean build, audit, source index and enumeration verified.

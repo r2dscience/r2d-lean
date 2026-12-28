@@ -1,0 +1,7 @@
+test,cases,range
+Small switch determinant tests,6,N from 2 through 7
+Alternative routes,2,both eight-switch routes from 20 to 80
+Route mixtures,8191,all ordered mixtures from 0 to 12 blocks
+Complement tests,348550,m from 1 through 100 and both counts from 0 through m
+Completion words,349524,binary words of length 2m for m from 1 through 9
+Binary registers,32777,widths from 1 through 13 and counts from 0 through 2^(k+1)

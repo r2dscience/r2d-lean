@@ -1,0 +1,2 @@
+8191 1183 819
+After 6 blocks, were exactly 15 comparisons completed? The selected first half has 1 B block. Append 1 of type A and 2 of type B. The combined tally is 7 + 8 = 15. For the two prefixes labeled 0 with 6 and 8 comparisons, append an identical ending with 2 of type A and 1 of type B. The totals are 13 and 15. Only one passes. A suitable common ending separates any two different midpoint tallies. Even this yes-or-no question requires 4 midpoint labels.

@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/9] Built Necessity
+✔ [4/9] Built Renewal
+✔ [6/9] Built Continuation
+✔ [8/9] Built Hall
+Build completed successfully.
+PASS. 4 modules and 130 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+60 named theorems matched the index.
+PASS. 8 Reciprocal permutation
+PASS. 10 Repeated enclosure
+Repeated enclosure and the reciprocal alternative verified
+Admissibility tables up to 4 by 4 74954 with uniform realization 40254
+PASS. 74954 Admissibility tables
+PASS. 40254 Uniformly realizable tables
+PASS. Checksums, clean build, audit, source index and enumeration verified.

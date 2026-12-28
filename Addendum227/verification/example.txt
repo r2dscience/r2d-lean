@@ -1,0 +1,6 @@
+first 2 3 4 Pass 2 4/3 1 Fail
+both 6 9 12 Pass 6 4 3 Pass
+none 3 9/2 6 Fail 3 2 3/2 Fail
+other 3 9/2 9 Fail 3 2 1 Pass
+five 5 10 25 Pass 5 5/2 1 Fail
+OK [ 166302, 54876, 5142, 2208 ]

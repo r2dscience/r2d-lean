@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/7] Built Cuts
+✔ [4/7] Built Repetition
+✔ [6/7] Built Orientation
+Build completed successfully.
+PASS. 3 modules and 73 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+30 named theorems matched the index.
+46 228528 Counter({(False, False): 166302, (True, False): 54876, (False, True): 5142, (True, True): 2208})
+Repeated-ratio criterion verified.
+PASS. 228528 Two-step divisibility comparisons
+PASS. 2116 Common starting counts
+PASS. 368 Repeated ratios
+PASS. Checksums, clean build, audit, source index and enumeration verified.

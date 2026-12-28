@@ -1,0 +1,7 @@
+test,cases,range
+Independent product tables,4,ordered pairs of U and V
+Linked reference table,1,the specified conditional second reference
+One-reference row allocations,729,three choices in each of six rows
+One-reference tables with prescribed margins,15,row sum 2 and column sum 3
+Switch count identities,435,N from 2 through 30 and every interior split
+Profiles and initial group sizes,3042,partitions of 1 through 14 and group sizes 1 through 6

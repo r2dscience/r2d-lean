@@ -1,0 +1,31 @@
+file,line,visibility,theorem,dependencies
+Cuts.lean,22,public,R2D227.fit_one,"[propext, Quot.sound]"
+Cuts.lean,33,public,R2D227.multiple_iff,"[propext, Quot.sound]"
+Cuts.lean,43,public,R2D227.listed_order,"[propext, Quot.sound]"
+Cuts.lean,47,public,R2D227.reverse_order,"[propext, Quot.sound]"
+Cuts.lean,52,public,R2D227.simultaneous,"[propext, Quot.sound]"
+Cuts.lean,69,public,R2D227.adjacent,"[propext, Quot.sound]"
+Cuts.lean,79,public,R2D227.expand_cut,"[propext, Quot.sound]"
+Cuts.lean,92,public,R2D227.divisors,[propext]
+Cuts.lean,94,public,R2D227.ambiguity_examples,"[propext, Quot.sound]"
+Orientation.lean,15,public,R2D227.interval_symmetric,[propext]
+Orientation.lean,18,public,R2D227.reverse_both,[propext]
+Orientation.lean,22,public,R2D227.reverse_one,"[propext, Quot.sound]"
+Orientation.lean,27,public,R2D227.orientation_exclusive,"[propext, Quot.sound]"
+Orientation.lean,35,public,R2D227.strict_pass,"[propext, Classical.choice, Quot.sound]"
+Orientation.lean,42,public,R2D227.at_most_one,"[propext, Classical.choice, Quot.sound]"
+Orientation.lean,47,public,R2D227.reciprocal,[propext]
+Orientation.lean,50,public,R2D227.never_decreases,[]
+Orientation.lean,55,public,R2D227.compose,"[propext, Quot.sound]"
+Orientation.lean,64,public,R2D227.constant_between,"[propext, Quot.sound]"
+Orientation.lean,70,public,R2D227.equal_legs_of_return,[propext]
+Orientation.lean,73,public,R2D227.segment_example,"[Classical.choice, propext, Quot.sound]"
+Orientation.lean,84,public,R2D227.decrease_budget,"[propext, Quot.sound]"
+Orientation.lean,93,public,R2D227.finite_bound,"[propext, Quot.sound]"
+Orientation.lean,99,public,R2D227.marked_end,"[propext, Quot.sound]"
+Repetition.lean,9,public,R2D227.total,"[propext, Quot.sound]"
+Repetition.lean,17,public,R2D227.starting_divisor,"[propext, Quot.sound]"
+Repetition.lean,27,public,R2D227.form_of_run,"[propext, Quot.sound]"
+Repetition.lean,39,public,R2D227.realize,"[propext, Quot.sound]"
+Repetition.lean,46,public,R2D227.positive_values,[]
+Repetition.lean,50,public,R2D227.obstruction,"[propext, Quot.sound]"

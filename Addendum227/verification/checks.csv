@@ -1,0 +1,4 @@
+test,cases,range
+Two-step divisibility comparisons,228528,ordered reduced ratios from 1 to 12 with numerator at most 12 and starting counts 1 through 108
+Common starting counts,2116,one least common multiple per ratio pair
+Repeated ratios,368,one through eight repetitions of each reduced ratio

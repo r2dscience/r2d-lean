@@ -1,0 +1,6 @@
+PASS. 8 Reciprocal permutation
+PASS. 10 Repeated enclosure
+Repeated enclosure and the reciprocal alternative verified
+Admissibility tables up to 4 by 4 74954 with uniform realization 40254
+PASS. 74954 Admissibility tables
+PASS. 40254 Uniformly realizable tables

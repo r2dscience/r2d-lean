@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What survives the same background increase? · R²D</title>
+<style>
+:root{--ink:#162f40;--quiet:#48616f;--sea:#006358;--light:#e5f2ed;--line:#b4cdc8;--warm:#fbecdf;--rust:#943c15}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fafbf7;font:16px/1.46 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(936px,93%);margin:auto;padding:24px 0 40px}
+header,footer,.flex{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:7px}
+header{color:var(--sea);font-size:.76rem;text-transform:uppercase;font-weight:700;letter-spacing:.08em;padding-bottom:11px;border-bottom:1px solid var(--line)}
+footer{color:var(--quiet);margin-top:20px;padding-top:12px;border-top:1px solid var(--line);font-size:.8rem}
+h1{font:700 clamp(2rem,5vw,2.94rem)/1.08 Georgia,serif;letter-spacing:-.03em;margin:22px 0 11px}
+h2{font-size:1.14rem;color:var(--sea);line-height:1.25;margin:21px 0 8px}h3{margin:0;color:var(--ink);font-size:1rem}
+p{margin:7px 0 12px}.lead{font:1.19rem/1.45 Georgia,serif;max-width:47em}.quiet,.help{font-size:.91rem;color:var(--quiet)}.help{margin:8px 0}
+button,select{font:600 .9rem system-ui,sans-serif;color:var(--ink);background:white;border:1px solid var(--line);border-radius:5px;min-height:35px;padding:6px 12px;cursor:pointer;accent-color:var(--sea)}
+button:hover,select:hover{background:var(--light)}
+button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+button:focus-visible,select:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid #ba701c;outline-offset:2px}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin:16px 0 8px}
+table{border-collapse:collapse;background:white;width:100%;font-size:.91rem;table-layout:fixed}
+td,th{text-align:center;padding:2px 4px;border-block:1px solid #e0e9e5}
+.mini{margin-top:8px}.mini th{font-size:.82rem;font-weight:600;color:var(--quiet)}
+.mini thead th{background:var(--light);color:var(--sea);border-top:1px solid var(--line)}
+.mini tfoot th{background:#f2f4f2}.mini .one{background:#c8e6dc;color:#074d45;font-weight:650}.mini .two{background:#126f61;color:white;font-weight:650}
+.mini td{height:24px}.zero{color:#9eafae}
+.quiet{padding-top:3px}.metrics{display:grid;grid-template-columns:1fr 1fr 1.22fr;border-block:1px solid var(--line);margin:15px 0}
+.metrics>div{padding:14px 6px}.metrics>div:last-child{background:var(--light);padding-left:17px}
+.metrics span{display:block;color:var(--quiet);font-weight:600;font-size:.82rem}
+.metrics strong{font:700 1.55rem Georgia,serif;display:block;margin-top:3px}
+.metrics>div:last-child strong{color:var(--sea)}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.88rem;font-weight:600;color:var(--quiet)}
+select{margin-left:4px}
+#status{border-left:3px solid var(--sea);padding:9px 13px;background:var(--light);font-size:.92rem;margin:10px 0 12px}
+#legend{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+#legend span{color:var(--dark);background:var(--fill);padding:4px 9px;font-size:.81rem;border-radius:4px;font-weight:650}
+.g0{--dark:#065449;--fill:#c6e5da}.g1{--dark:#7f3a0c;--fill:#f8dbbd}.g2{--dark:#284778;--fill:#d6e3fa}.g3{--dark:#603270;--fill:#ebd9f2}
+.scroll{max-height:520px;overflow:auto;scrollbar-color:var(--line) white;border:1px solid var(--line);background:white}
+.big{border-collapse:separate;border-spacing:0;min-width:610px;font-size:.81rem}
+.big th,.big td{border:0;border-bottom:1px solid #e6eeee;height:23px;padding:0}
+.big tr:nth-child(6n) td,.big tr:nth-child(6n) th{border-bottom:1px solid #8ba8a6}
+.big td:nth-child(4n+2),.big thead th:nth-child(4n+2){border-left:1px solid #c6d4d0}
+.big thead th{position:sticky;top:0;z-index:2;background:#edf4f3;font-weight:600;padding:3px 0}
+.big thead th:first-child{z-index:3;left:0;width:104px}
+.big th:first-child{position:sticky;left:0;background:#f7faf8;z-index:1}
+.big thead span{display:block;background:var(--fill);color:var(--dark);font-size:.69rem}
+.big tbody th button{display:flex;align-items:center;justify-content:space-around;background:white;color:var(--dark);border:0;border-radius:0;width:100%;min-height:25px;font-size:.8rem;font-weight:600;padding:2px 3px}
+.big button span{font-size:.71rem}.big tbody th button:hover{background:#edf4f3}
+.big tbody th button[aria-pressed=true]{background:var(--ink);color:white}
+.big button:focus-visible{outline-offset:-2px}
+.big .positive{font-weight:650;background:var(--fill);color:var(--dark)}
+.big .active .positive{background:var(--dark);color:white}
+.big .active .zero{background:#f0f4f1}
+.big .selected td{box-shadow:inset 0 1px var(--ink),inset 0 -1px var(--ink)}
+.big .selected th button{font-weight:800}
+.big .lit span{background:var(--dark);color:white}
+summary{color:var(--sea);font-weight:650;cursor:pointer}
+details{margin-top:18px}details p{font:1.04rem/1.48 Georgia,serif;max-width:49em}
+@media(max-width:650px){body{font-size:15px}.dual{gap:10px}main{width:94%;padding-top:17px}
+ .dual .flex{flex-direction:column;align-items:flex-start}.dual h3{font-size:.87rem}.mini td,.mini th{font-size:.77rem;padding:2px 0}.mini td{height:22px}.mini th:first-child{width:31px}
+ .metrics{grid-template-columns:1fr 1fr}.metrics>div{padding:10px 4px}.metrics>div:last-child{grid-column:1/-1;padding-left:9px}.metrics strong{font-size:1.24rem}.controls{gap:7px}
+ select{padding:5px 7px}.big tbody th button{min-height:33px}.scroll{max-height:460px}.big{min-width:610px}.big thead th:first-child{width:85px}}
+</style>
+<main>
+<header><span>R²D &nbsp; / &nbsp; Recursive replacement</span><span>Four switches</span></header>
+<h1>What survives the same background increase?</h1>
+<p class="lead">The first reading groups 144 cases by pairs of sites. The second groups them by the sites that remain. Both sets of totals stay fixed as you change the correspondence. How many distinct answers can both readings preserve?</p>
+<section aria-label="Two references" class="dual">
+<div>
+<div class="flex"><h3>1. Attached pair A</h3><div role="group" aria-label="Attached reference"><button type="button" id="aU" aria-pressed="true">U</button> <button type="button" id="aV" aria-pressed="false">V</button></div></div>
+<div id="aTable"></div>
+</div>
+<div>
+<div class="flex"><h3>2. Vacant pair C</h3><div role="group" aria-label="Vacant reference"><button type="button" id="cU" aria-pressed="true">U</button> <button type="button" id="cV" aria-pressed="false">V</button></div></div>
+<div id="cTable"></div><div id="other" hidden></div>
+</div>
+</section>
+<div class="flex"><button id="link" type="button" aria-pressed="false">Linked references</button><span class="help">Use V for A. For C use V when <i>u</i> is 1 or 2, and U when <i>u</i> is 3 or 4.</span></div>
+<p class="help" id="preview" hidden>The upper C table uses V for <i>u</i> = 1, 2. Choose U or V above to return to independent references.</p>
+<p class="quiet">Choose U or V independently. Each pair has two cases. In U each site in the pair remains once. In V some pairs leave the same site twice. A 2 represents two distinct cases sharing both readings.</p>
+<section class="metrics" aria-live="polite">
+<div><span>Read by the pair of pairs</span><strong>36 × 4 = 144</strong></div>
+<div><span>Read by the remaining sites</span><strong>16 × 9 = 144</strong></div>
+<div><span>Maximum common answers</span><strong id="maximum"></strong></div>
+</section>
+<p class="help">A and C can overlap because they belong to different references. A joint entry multiplies the count for A leaving site <i>u</i> by the count for C leaving site <i>v</i>. The ratio 9/4 stays fixed.</p>
+<h2>Which readings must agree?</h2>
+<p>Give one answer to a row. Every column sharing a case with it must give that answer. Then all rows sharing those columns must also agree. Repeat until no new row or column is reached.</p>
+<div class="controls">
+<label>Start at A<select id="aPair"></select></label>
+<label>and C<select id="cPair"></select></label>
+<button type="button" id="clear">Show all groups</button>
+</div>
+<div id="status" role="status"></div>
+<div id="legend"></div>
+<p class="help" id="key">Each row reads A · C. Each column reads <i>u</i> · <i>v</i>. A dot means no shared case. Choose a row heading to follow its group. Dark cells belong to that group.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Joint cases. Scroll to inspect all rows and columns.">
+<table class="big" id="joint" aria-describedby="key" aria-label="Joint cases by pair readings and remaining sites"></table>
+</div>
+<details open>
+<summary>Why the common answer is limited</summary>
+<p>Each connected group of rows and columns must share a single answer. Giving each group its own label satisfies every equality. The number of groups is therefore the exact maximum number of distinct answers recoverable from either reading alone.</p>
+<p>Each reference using V separates sites 1 and 2 from sites 3 and 4. U connects all four sites. Using V on one reference preserves one binary distinction. Using V twice preserves both. Linking the two choices preserves the second distinction only when the remaining attached site is 1 or 2, giving three groups.</p>
+</details>
+<details>
+<summary>What the background comparison assumes</summary>
+<p>If 36 and 16 count opposed occurrences, and the corresponding uniform case counts 4 and 9 are independently identified as the enclosing background counts in this order, the logarithmic increase is ln(9/4). All five arrangements have identical marginal counts. They differ in which occurrences can be read together.</p>
+<p>These tables stipulate a finite comparison. They contain no measurements of muscle. Their identification with a physical occurrence and its background requires independent evidence.</p>
+</details>
+<details>
+<summary>Reproduce the finite checks in Python</summary>
+<p>The code checks the eight-case construction and repeated renewal, the five switch arrangements, the count bounds and the matching criterion. It uses Python 3.10 or later with assertions enabled. The web controls above run independently.</p>
+<pre style="max-height:26rem;overflow:auto;padding:14px;background:#fff;font-size:.83rem"><code>&quot;&quot;&quot;Checks for Does Further Replacement Require Irreversibility? Python 3.10+.&quot;&quot;&quot;
+from itertools import product
+from math import comb,gcd
+from collections import Counter
+
+def answers(M):
+    nr,nc=len(M),len(M[0])
+    seen=set()
+    for start in range(nr):
+        if start in seen: continue
+        rows={start}
+        while True:
+            cols={j for i in rows for j,a in enumerate(M[i]) if a}
+            new={i for i,r in enumerate(M) if any(r[j] for j in cols)}
+            if rows==new:break
+            rows=new
+        seen.update(rows)
+        yield len(rows),len(cols)
+    assert len(seen)==nr
+
+def margins(M,u,v):
+    assert all(sum(r)==u for r in M) and all(sum(c)==v for c in zip(*M))
+    h,l=len(M),len(M[0])
+    assert h*u==l*v
+    cc=list(answers(M))
+    assert len(cc)&lt;=gcd(h,l)
+    assert all(a*u==b*v for a,b in cc)
+    return cc
+
+def factors():
+    pairs=[&#x27;13&#x27;,&#x27;12&#x27;,&#x27;24&#x27;,&#x27;14&#x27;,&#x27;34&#x27;,&#x27;23&#x27;]
+    U=[[int(i in P) for i in &#x27;1234&#x27;] for P in pairs]
+    V=[[s.count(i) for i in &#x27;1234&#x27;] for s in [&#x27;11&#x27;,&#x27;12&#x27;,&#x27;22&#x27;,&#x27;44&#x27;,&#x27;34&#x27;,&#x27;33&#x27;]]
+    for X in (U,V):
+        margins(X,2,3)
+        for P,r in zip(pairs,X):
+            assert all(not c or i in P for i,c in zip(&#x27;1234&#x27;,r))
+    def tensor(X,Y):
+        return [[a*b for a in r for b in t] for r in X for t in Y]
+    for X,Y in product((U,V),repeat=2):
+        M=tensor(X,Y)
+        z=margins(M,4,9)
+        assert len(z)==(1+(X==V))*(1+(Y==V))
+        print(&#x27;Common component sizes for the two-reference comparison&#x27;,z)
+    linked=[[a*b for i,a in enumerate(r) for b in (V if i&lt;2 else U)[j]] for r in V for j in range(6)]
+    assert sorted(margins(linked,4,9))==[(9,4),(9,4),(18,8)]
+    print(&#x27;Common component sizes for linked references&#x27;,margins(linked,4,9))
+    # Enumerate every one-reference set of whole row weights using the same positions.
+    choices=[[(x,y) for x,y in ((2,0),(1,1),(0,2))] for P in pairs]
+    count=Counter()
+    for vals in product(*choices):
+        M=[[w[P.index(i)] if i in P else 0 for i in &#x27;1234&#x27;] for w,P in zip(vals,pairs)]
+        if [sum(c) for c in zip(*M)]!=[3]*4:continue
+        count[len(margins(M,2,3))]+=1
+    print(&#x27;One-reference matrices by number of common answers&#x27;,count)
+    assert count=={1:9,2:6}
+    for N in range(2,31):
+        for n in range(1,N):
+            h=comb(N,n)**2
+            l=comb(N,n-1)*comb(N,n+1)
+            assert h*n*(N-n)==l*(n+1)*(N-n+1)
+    return count
+
+def cases():
+    w=list(product((0,1),repeat=3))
+    def check(proj):
+        ys={}
+        for s,i,j in w:ys.setdefault(proj(s,i,j),[]).append(s^i)
+        assert len(set(map(len,ys.values())))==1
+        return len(ys),len(next(iter(ys.values()))),all(len(set(a))==1 for a in ys.values())
+    assert check(lambda s,i,j:(i,j))==(4,2,False)
+    assert check(lambda s,i,j:s^i)==(2,4,True)
+    assert check(lambda s,i,j:(s^i,j))==(4,2,True)
+
+    # A reciprocal renewal permutes the 8 cases. A fresh two-way reference
+    # for the restricted comparison is supplied at every renewal.
+    assert set((s^i,j,i) for s,i,j in w)==set(w)
+    for t in range(10):
+        cases=list(product((0,1), (0,1), (0,1),range(2**t)))
+        u=2**(t+1)
+        assert Counter((s,i) for s,i,j,k in cases)==Counter(dict.fromkeys(product((0,1),repeat=2),u))
+        assert Counter(s^i for s,i,j,k in cases)==Counter({0:2*u,1:2*u})
+        after={(s^i,a,j,2*k+i) for s,i,j,k in cases for a in (0,1)}
+        assert after==set(product((0,1),(0,1),(0,1),range(2**(t+1))))
+    print(&#x27;Repeated enclosure and the reciprocal alternative verified&#x27;)
+
+def subsets(rule,h,l):
+    # Test |S| l &lt;= |neighbors| h for every subset of incoming labels.
+    for mask in range(1,1&lt;&lt;h):
+        nb=0
+        for i in range(h):
+            if mask&amp;(1&lt;&lt;i):nb|=rule[i]
+        if mask.bit_count()*l&gt;nb.bit_count()*h:return False
+    return True
+def construct(rule,h,l):
+    # Independent feasibility test. Enumerate row allocations by recursion.
+    g=gcd(h,l);u=l//g;v=h//g
+    def search(i,left):
+        if i==h:return not any(left)
+        def row(j,qty):
+            if j==l:
+                return qty==0 and search(i+1,left)
+            top=min(qty,left[j]) if rule[i]&amp;(1&lt;&lt;j) else 0
+            for value in range(top,-1,-1):
+                left[j]-=value
+                ok=row(j+1,qty-value)
+                left[j]+=value
+                if ok:return True
+            return False
+        return row(0,u)
+    return search(0,[v]*l)
+def rules():
+    alln=good=0
+    for h,l in product(range(1,5),repeat=2):
+        for rule in product(range(1&lt;&lt;l),repeat=h):
+            ok=subsets(rule,h,l)
+            assert construct(rule,h,l)==ok
+            alln+=1;good+=ok
+    print(&#x27;Admissibility tables up to 4 by 4&#x27;,alln, &#x27;with uniform realization&#x27;,good)
+def profiles():
+    def partitions(n,start=1):
+        if n==0:yield ();return
+        for j in range(start,n+1):
+            for tail in partitions(n-j,j):yield (j,)+tail
+    k=0
+    for h in range(1,15):
+        for profile in partitions(h):
+            for u in range(1,7):
+                legal=[v for v in range(1,h*u+1) if all((u*a)%v==0 for a in profile)]
+                assert max(legal)==u*gcd(*profile)
+                assert max(legal)*len(profile)&lt;=h*u
+                for v in range(1,h*u+1):
+                    assert (v in legal)==(gcd(*profile)%(v//gcd(u,v))==0)
+                k+=1
+    print(&#x27;Profile and initial group size comparisons&#x27;,k)
+if __name__==&#x27;__main__&#x27;:
+    if not __debug__:raise RuntimeError(&#x27;Run with assertions enabled&#x27;)
+    cases();factors();profiles();rules()
+    print(&#x27;All finite checks passed&#x27;)
+</code></pre>
+</details>
+<noscript>Enable JavaScript to change the two references and inspect the common answers.</noscript>
+<footer><span>Josh E. Baker · R²D Addendum 230 · Published</span><span>36 rows · 16 columns · 144 cases</span></footer>
+
+</main>
+<script>
+'use strict';
+const pairs=['13','12','24','14','34','23'];
+const sites=[1,2,3,4];
+const U=pairs.map(p=>sites.map(i=>Number(p.includes(i))));
+const V=[[2,0,0,0],[1,1,0,0],[0,2,0,0],[0,0,0,2],[0,0,1,1],[0,0,2,0]];
+const refs={U,V};
+const product=(a,b)=>a.flatMap(x=>b.map(y=>[x,y]));
+const rows=product(pairs,pairs),cols=product(sites,sites);
+const el=id=>document.getElementById(id);
+function build(a,c,linked=false){
+ const m=rows.map((r,i)=>cols.map(([u,v])=>a[Math.floor(i/6)][u-1]*(linked&&u>2?U:c)[i%6][v-1]));
+ const graph=Array.from({length:52},()=>[]);
+ m.forEach((row,i)=>row.forEach((x,j)=>{if(x){graph[i].push(36+j);graph[36+j].push(i)}}));
+ const group=Array(52).fill(-1),parts=[];
+ for(let v=0;v<52;v++){
+  if(group[v]!==-1)continue;
+  const id=parts.length,q=[v];group[v]=id;
+  for(let t=0;t<q.length;t++)for(const w of graph[q[t]])if(group[w]===-1){group[w]=id;q.push(w)}
+  const rr=q.filter(i=>i<36),cc=q.filter(i=>i>=36).map(i=>i-36);
+  parts.push({rr,cc,cases:rr.reduce((s,i)=>s+m[i].reduce((a,b)=>a+b,0),0)})
+ }
+ return {m,gr:group.slice(0,36),gc:group.slice(36),parts}
+}
+function mini(name,key){
+ const mat=refs[key],left=name==='a',axis=left?'A':'C',site=left?'u':'v';
+ const row=(arr,tag='th')=>arr.map(x=>'<'+tag+'>'+x+'</'+tag+'>').join('');
+ const cell=x=>'<td class="'+['zero','one','two'][x]+'">'+(x||'·')+'</td>';
+ return '<table class="mini" aria-label="Reference '+axis+' using '+key+'"><thead><tr><th>'+axis+'</th>'+row(sites.map(i=>site+'='+i))+'<th>Σ</th></tr></thead><tbody>'+mat.map((r,i)=>'<tr><th scope="row">'+pairs[i]+'</th>'+r.map(cell).join('')+'<th>'+r.reduce((x,y)=>x+y)+'</th></tr>').join('')+'</tbody><tfoot><tr><th>Σ</th>'+row(sites.map(i=>mat.reduce((s,r)=>s+r[i-1],0)))+'<th>12</th></tr></tfoot></table>'
+}
+let mode={a:'U',c:'U'},selected=0,current,linked=false;
+function render(){
+ const {m,gr,gc,parts}=current,active=selected<0?-1:gr[selected],p=parts[active];
+ el('maximum').textContent=parts.length+' '+(parts.length===1?'answer':'answers');
+ el('clear').textContent=selected<0?'Highlight selected row':'Show all groups';
+ el('status').textContent=selected<0?(parts.length===1?'One group is':'All '+parts.length+' groups are')+' shown. Choose a row to inspect its required agreements.':'Row '+rows[selected].join(' · ')+' belongs to G'+(active+1)+'. The same answer is required on '+p.rr.length+' rows and '+p.cc.length+' columns, covering '+p.cases+' joint cases.';
+ el('legend').innerHTML=parts.map((p,i)=>'<span class="g'+i+'">G'+(i+1)+' · '+p.cases+' cases</span>').join('');
+ const heads=cols.map((c,i)=>'<th scope="col" class="g'+gc[i]+(gc[i]===active?' lit':'')+'">'+c.join('·')+'<span>G'+(gc[i]+1)+'</span></th>').join('');
+ el('joint').innerHTML='<thead><tr><th scope="col">A · C</th>'+heads+'</tr></thead><tbody>'+m.map((row,i)=>{
+  let classes='g'+gr[i]+(active===gr[i]?' active':'')+(selected===i?' selected':'');
+  return '<tr class="'+classes+'"><th scope="row"><button type="button" data-i="'+i+'" aria-pressed="'+(selected===i)+'" aria-label="A '+rows[i][0]+', C '+rows[i][1]+', group '+(gr[i]+1)+'">'+rows[i].join(' · ')+' <span>G'+(gr[i]+1)+'</span></button></th>'+row.map(x=>x?'<td class="positive">'+x+'</td>':'<td class="zero">·</td>').join('')+'</tr>'
+ }).join('')+'</tbody>'
+}
+function choose(k,v){
+ linked=k==='link'&&!linked;
+ if(linked)mode={a:'V',c:'V'};else if(k!=='link')mode[k]=v;
+ el('link').setAttribute('aria-pressed',String(linked));
+ el('preview').hidden=!linked;
+ el('other').hidden=!linked;
+ el('other').innerHTML=linked?'<details><summary>Show C for u = 3, 4</summary>'+mini('c','U')+'</details>':'';
+ for(const key of ['a','c']){
+   for(const r of ['U','V'])el(key+r).setAttribute('aria-pressed',String(!linked&&mode[key]===r));
+   el(key+'Table').innerHTML=mini(key,mode[key])
+ }
+ current=build(refs[mode.a],refs[mode.c],linked);render()
+}
+function pick(){
+ selected=Number(el('aPair').value)*6+Number(el('cPair').value);render()
+}
+for(const key of ['a','c']){
+ for(const r of ['U','V'])el(key+r).addEventListener('click',()=>choose(key,r));
+ pairs.forEach((p,i)=>el(key+'Pair').add(new Option(p,i)));
+ el(key+'Pair').value=0;el(key+'Pair').addEventListener('change',pick)
+}
+el('link').addEventListener('click',()=>choose('link'));
+el('clear').addEventListener('click',()=>{if(selected<0)pick();else{selected=-1;render()}});
+el('joint').addEventListener('click',e=>{
+ const btn=e.target.closest('button[data-i]');if(!btn)return;
+ selected=Number(btn.dataset.i);el('aPair').value=Math.floor(selected/6);el('cPair').value=selected%6;
+ render();el('joint').querySelector('button[data-i="'+selected+'"]').focus({preventScroll:true})
+});
+choose('a','U')
+</script>
+</html>
