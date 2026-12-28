@@ -1,0 +1,6 @@
+name = "addendum219"
+version = "1.0.0"
+defaultTargets = ["R2D219"]
+
+[[lean_lib]]
+name = "R2D219"

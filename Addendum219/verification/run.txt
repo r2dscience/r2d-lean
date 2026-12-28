@@ -1,0 +1,20 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/11] Built R2D219.Bound
+✔ [3/11] Built R2D219.Profiles
+✔ [4/11] Built R2D219.Tides
+✔ [5/11] Built R2D219.Simultaneous
+✔ [6/11] Built R2D219.Schwarz
+✔ [7/11] Built R2D219.Cyclic
+✔ [8/11] Built R2D219.Attainment
+✔ [9/11] Built R2D219.Contrast
+✔ [10/11] Built R2D219
+Build completed successfully.
+PASS. 8 modules and 180 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+90 public theorems and five private helpers matched the source index.
+All 17,576 ordered triples of active three-label profiles with counts 0–2 checked.
+Equality in 12 cases. Distinct-label constructions checked for n = 1 through 16.
+All 91 cyclic profiles of total 12 and the three manuscript examples checked.
+Directional contrasts, signed cancellation and six-peer count checked.
+First crossings in degrees, conditional on the stated calibration: 16.82 43.98 54.74
+PASS. Manifest, build, audit, source index and three numerical tables verified.

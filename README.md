@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 219 · What Does the Magic Angle Count?
+
+[Open the Lean project](Addendum219/README.md) · [Proof guide](Addendum219/PROOFS.md) · [Theorem index](Addendum219/verification/theorems.csv) · [Verification record](Addendum219/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-219-what-does-the-magic-angle-count.md)
+
+A single catalogue supplies the label counts for each part and for the whole. Three parts attain the magic angle together precisely when they share no readable labels and have equal numbers of internal agreements. With cyclic replacement, the second Legendre polynomial gives the ratio of cross-part agreement to internal agreement.
+
+Eight Lean modules contain 90 public theorems and five private helpers. The [cyclic examples](Addendum219/verification/cyclic.csv) keep all marginal totals fixed. The [directional contrasts](Addendum219/verification/contrast.csv) and [lunar comparison](Addendum219/verification/tides.csv) distinguish a single angular zero from the other balance conditions.
+
 ## Addendum 218 · When the Moon Returns
 
 [Open the Lean project](Addendum218/README.md) · [Proof guide](Addendum218/PROOFS.md) · [Theorem index](Addendum218/verification/theorems.csv) · [Verification record](Addendum218/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-218-when-the-moon-returns.md)
