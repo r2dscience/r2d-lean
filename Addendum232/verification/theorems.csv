@@ -1,0 +1,69 @@
+file,line,visibility,theorem,dependencies
+Area.lean,11,public,R2D.Addendum232.Area.four_positions,[]
+Area.lean,14,public,R2D.Addendum232.Area.growth_factors,"[propext, Classical.choice, Quot.sound]"
+Area.lean,23,public,R2D.Addendum232.Area.no_bounded_area,[]
+Area.lean,36,public,R2D.Addendum232.Area.paired_growth,[]
+Area.lean,41,public,R2D.Addendum232.Area.fixed_supply_fails,"[propext, Classical.choice, Quot.sound]"
+Area.lean,49,public,R2D.Addendum232.Area.factorization,[]
+Area.lean,54,public,R2D.Addendum232.Area.equal_area_different_states,[propext]
+Area.lean,61,public,R2D.Addendum232.Area.common_change,"[propext, Classical.choice, Quot.sound]"
+Area.lean,67,public,R2D.Addendum232.Area.row_bound,"[propext, Quot.sound]"
+Area.lean,77,public,R2D.Addendum232.Area.fixed_pair_unbounded,[propext]
+Catalogue.lean,19,public,R2D.Addendum232.Catalogue.value_bound,"[propext, Quot.sound]"
+Catalogue.lean,26,public,R2D.Addendum232.Catalogue.digits_length,[]
+Catalogue.lean,31,public,R2D.Addendum232.Catalogue.value_digits,"[propext, Quot.sound]"
+Catalogue.lean,43,public,R2D.Addendum232.Catalogue.digits_value,"[propext, Quot.sound]"
+Catalogue.lean,58,public,R2D.Addendum232.Catalogue.decode_length,[]
+Catalogue.lean,61,public,R2D.Addendum232.Catalogue.encode_decode,"[propext, Quot.sound]"
+Catalogue.lean,65,public,R2D.Addendum232.Catalogue.decode_encode,"[propext, Quot.sound]"
+Pairings.lean,16,public,R2D.Addendum232.Pairings.double_opp,[propext]
+Pairings.lean,21,public,R2D.Addendum232.Pairings.separates,[propext]
+Pairings.lean,31,public,R2D.Addendum232.Pairings.current_insufficient,[propext]
+Pairings.lean,45,public,R2D.Addendum232.Pairings.full_path_obstruction,[propext]
+Pairings.lean,58,public,R2D.Addendum232.Pairings.paired_iff,"[propext, Quot.sound]"
+Pairings.lean,71,public,R2D.Addendum232.Pairings.paired_eq,"[Quot.sound, propext]"
+Pairings.lean,76,public,R2D.Addendum232.Pairings.distinct_rows,"[Quot.sound, propext]"
+Pairings.lean,82,public,R2D.Addendum232.Pairings.paired_capacity,"[Quot.sound, propext, Classical.choice]"
+Pairings.lean,86,public,R2D.Addendum232.Pairings.selected_mark,"[Classical.choice, propext, Quot.sound]"
+Pairings.lean,100,public,R2D.Addendum232.Pairings.binary_pattern,"[propext, Classical.choice, Quot.sound]"
+Pairings.lean,120,public,R2D.Addendum232.Pairings.word_suffices,[propext]
+Profiles.lean,8,public,R2D.Addendum232.Profiles.code_list_bound,"[propext, Quot.sound, Classical.choice]"
+Profiles.lean,32,public,R2D.Addendum232.Profiles.alphabet_iff,"[propext, Quot.sound, Classical.choice]"
+Profiles.lean,75,public,R2D.Addendum232.Profiles.redundant_readout,[propext]
+Profiles.lean,90,public,R2D.Addendum232.Profiles.five_returns,[]
+Profiles.lean,101,public,R2D.Addendum232.Profiles.full_test,[propext]
+Profiles.lean,111,public,R2D.Addendum232.Profiles.capacity,"[Quot.sound, propext, Classical.choice]"
+Profiles.lean,118,public,R2D.Addendum232.Profiles.eventually_impossible,"[Quot.sound, propext, Classical.choice]"
+Profiles.lean,123,public,R2D.Addendum232.Profiles.address_iff,"[propext, Quot.sound, Classical.choice]"
+Profiles.lean,129,public,R2D.Addendum232.Profiles.configuration_iff,"[propext, Quot.sound, Classical.choice]"
+Profiles.lean,133,public,R2D.Addendum232.Profiles.one_mark_auxiliary,"[Quot.sound, propext, Classical.choice]"
+Profiles.lean,140,public,R2D.Addendum232.Profiles.decoder_iff,[Classical.choice]
+Profiles.lean,156,public,R2D.Addendum232.Profiles.profile_bound,"[Classical.choice, propext, Quot.sound]"
+Renewals.lean,30,public,R2D.Addendum232.Renewals.undo_step,[propext]
+Renewals.lean,34,public,R2D.Addendum232.Renewals.step_undo,[propext]
+Renewals.lean,57,public,R2D.Addendum232.Renewals.expose_step,[]
+Renewals.lean,61,public,R2D.Addendum232.Renewals.expose_run,[]
+Renewals.lean,67,public,R2D.Addendum232.Renewals.trace_eq,[]
+Renewals.lean,74,public,R2D.Addendum232.Renewals.report_eq,[]
+Renewals.lean,80,public,R2D.Addendum232.Renewals.test_count_eq,"[Quot.sound, propext]"
+Renewals.lean,90,public,R2D.Addendum232.Renewals.run_last,[propext]
+Renewals.lean,106,public,R2D.Addendum232.Renewals.input_length,[propext]
+Renewals.lean,109,public,R2D.Addendum232.Renewals.parity_append,[propext]
+Renewals.lean,115,public,R2D.Addendum232.Renewals.endpoint_formula,[propext]
+Renewals.lean,121,public,R2D.Addendum232.Renewals.endpoint_exposed,[propext]
+Renewals.lean,125,public,R2D.Addendum232.Renewals.recover_word,[propext]
+Renewals.lean,129,public,R2D.Addendum232.Renewals.endpoint_injective,[propext]
+Renewals.lean,135,public,R2D.Addendum232.Renewals.common_future,[propext]
+Renewals.lean,144,public,R2D.Addendum232.Renewals.words_length,[propext]
+Renewals.lean,149,public,R2D.Addendum232.Renewals.member_length,"[propext, Quot.sound]"
+Renewals.lean,160,public,R2D.Addendum232.Renewals.words_distinct,"[propext, Quot.sound]"
+Renewals.lean,176,public,R2D.Addendum232.Renewals.endpoint_family,"[propext, Quot.sound]"
+Renewals.lean,192,public,R2D.Addendum232.Renewals.strictly_distinct,"[propext, Classical.choice, Quot.sound]"
+Renewals.lean,195,public,R2D.Addendum232.Renewals.background_after_block,[propext]
+Renewals.lean,201,public,R2D.Addendum232.Renewals.word_membership,"[propext, Quot.sound, Classical.choice]"
+Renewals.lean,218,public,R2D.Addendum232.Renewals.triples_exhaustive,[propext]
+Renewals.lean,229,public,R2D.Addendum232.Renewals.pair_identifies,[]
+Renewals.lean,234,public,R2D.Addendum232.Renewals.readsD_cases,[]
+Renewals.lean,244,public,R2D.Addendum232.Renewals.group_sizes,"[propext, Classical.choice, Quot.sound]"
+Renewals.lean,252,public,R2D.Addendum232.Renewals.renewal_count,"[propext, Classical.choice, Quot.sound]"
+Renewals.lean,258,public,R2D.Addendum232.Renewals.count_example,[]

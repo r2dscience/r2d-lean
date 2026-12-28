@@ -1,0 +1,18 @@
+name = "r2d232"
+version = "0.1.0"
+defaultTargets = ["Area", "Catalogue", "Pairings", "Profiles", "Renewals"]
+
+[[lean_lib]]
+name = "Area"
+
+[[lean_lib]]
+name = "Catalogue"
+
+[[lean_lib]]
+name = "Pairings"
+
+[[lean_lib]]
+name = "Profiles"
+
+[[lean_lib]]
+name = "Renewals"

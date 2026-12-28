@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/11] Built Profiles
+✔ [4/11] Built Catalogue
+✔ [6/11] Built Renewals
+✔ [8/11] Built Pairings
+✔ [10/11] Built Area
+Build completed successfully.
+PASS. 5 modules and 127 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+68 named theorems matched the index.
+PASS. Two passages end at 80 and the same continuation gives four or five returns.
+PASS. Every realized case, group size and fixed pair count through cut 12.
+PASS. Distinct common endpoints at widths 0 through 12, including the empty word.
+PASS. 32193 future traces, widths 0 through 8, all input lengths through 5.
+PASS. 349525 completion tests, widths 0 through 9, one distinct profile per opening.
+PASS. At four positions the first failing widths are 3 and 5.

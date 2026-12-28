@@ -1,0 +1,6 @@
+PASS. Two passages end at 80 and the same continuation gives four or five returns.
+PASS. Every realized case, group size and fixed pair count through cut 12.
+PASS. Distinct common endpoints at widths 0 through 12, including the empty word.
+PASS. 32193 future traces, widths 0 through 8, all input lengths through 5.
+PASS. 349525 completion tests, widths 0 through 9, one distinct profile per opening.
+PASS. At four positions the first failing widths are 3 and 5.

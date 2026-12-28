@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 232 · What Must a Fixed Area Distinguish?
+
+[Open the Lean project](Addendum232/README.md) · [Proof guide](Addendum232/PROOFS.md) · [Theorem index](Addendum232/verification/theorems.csv) · [Verification record](Addendum232/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-232-what-must-a-fixed-area-distinguish.md)
+
+In the restricted renewal of Addendum 231, four fixed marks and the current label suffice for every subsequent report even as the background doubles. Requiring complementary completion of an opening of length $m$ distinguishes $2^m$ beginnings with the same background history.
+
+The five modules contain 68 named theorems. Independent checks cover 32,193 future reports and 349,525 completion tests.
+
 ## Addendum 231 · When Must the Background Increase?
 
 [Open the Lean project](Addendum231/README.md) · [Proof guide](Addendum231/PROOFS.md) · [Theorem index](Addendum231/verification/theorems.csv) · [Verification record](Addendum231/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-231-when-must-the-background-increase.md)
