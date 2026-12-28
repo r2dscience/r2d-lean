@@ -1,0 +1,30 @@
+name = "returns"
+version = "0.1.0"
+defaultTargets = ["Compact", "Enclosing", "Finish", "Mirror", "Passage", "Ratio", "Resolution", "ReturnPeriod", "TwoCuts"]
+
+[[lean_lib]]
+name = "Compact"
+
+[[lean_lib]]
+name = "Enclosing"
+
+[[lean_lib]]
+name = "Finish"
+
+[[lean_lib]]
+name = "Mirror"
+
+[[lean_lib]]
+name = "Passage"
+
+[[lean_lib]]
+name = "Ratio"
+
+[[lean_lib]]
+name = "Resolution"
+
+[[lean_lib]]
+name = "ReturnPeriod"
+
+[[lean_lib]]
+name = "TwoCuts"

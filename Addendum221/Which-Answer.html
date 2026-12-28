@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which answer went with which? · R²D research companion</title>
+<style>
+:root{--ink:#142f3f;--dim:#46616c;--sea:#006358;--rust:#aa4420;--line:#bed0ca;--paper:#fbfaf4;--wash:#e6f0eb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.43 Lato,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,94%);margin:auto;padding:21px 0 28px}
+h1,h2,p,figure{margin:0}
+h1,h2,.serif,var,.metric strong{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(34px,4.25vw,57px);line-height:1.04;letter-spacing:-.038em;margin:18px 0 9px}
+h2{font-size:clamp(23px,2.3vw,30px);letter-spacing:-.02em;line-height:1.15}
+var{font-size:1.08em}
+.mast,.row,header,.legend,.control,.group,.stats{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mast,.eyebrow,.control legend,.metric span{color:var(--sea);font-weight:800;text-transform:uppercase;letter-spacing:.13em;font-size:11px}
+.mast{border-bottom:1px solid var(--sea);padding-bottom:10px}
+.mast b{font-size:17px;line-height:1;letter-spacing:.02em}
+.mast em{font-style:normal;color:var(--dim);margin-left:10px;font-weight:500}
+header{align-items:flex-end;gap:24px}
+header p{max-width:630px;font-size:17px;color:var(--dim)}
+.control{align-items:flex-end;flex-shrink:0;gap:9px;flex-direction:column}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.control fieldset{display:flex;align-items:center;gap:10px}
+.control legend{float:left;line-height:34px;letter-spacing:.09em}
+.group{gap:0}
+button,.group span{font:inherit;font-weight:650;font-size:14px;cursor:pointer;background:transparent;color:var(--sea);border:1px solid #a8c0b8;min-width:37px;padding:6px 9px;border-radius:4px;text-align:center}
+.group span{display:block;border-radius:0;margin-left:-1px}
+.group label:first-child span{border-radius:5px 0 0 5px}
+.group label:last-child span{border-radius:0 5px 5px 0}
+button:hover,.group span:hover{background:#e1eee8}
+.group input:checked+span{background:var(--sea);color:white;border-color:var(--sea)}
+.group input,.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+:focus-visible,.group input:focus-visible+span{outline:3px solid var(--rust);outline-offset:3px;position:relative;z-index:2}
+.stage{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:24px 0 0}
+figure,.record{padding:20px 0 18px;min-width:0}
+figure{padding-right:clamp(16px,3vw,42px);border-right:1px solid var(--line)}
+.record{padding-left:clamp(16px,3vw,42px)}
+#plot{margin:5px auto 0;display:block;width:100%;max-width:415px;user-select:none;overflow:visible;touch-action:manipulation;cursor:crosshair}
+#plot text{font:15px Lato,system-ui,sans-serif;fill:var(--dim)}
+#plot .axis{font:italic 22px Georgia,serif;fill:var(--ink)}
+#plot .guide{stroke:var(--rust);stroke-width:1.25;stroke-dasharray:3 3;pointer-events:none}
+.legend{font-size:13px;color:var(--dim);justify-content:center;gap:8px}
+.legend i{height:10px;display:inline-block;width:74px;border-radius:2px;background:linear-gradient(90deg,#9bcfc0,#006358)}
+figcaption{font-size:14px;color:var(--dim);margin-top:7px;text-align:center}
+#hold{font-size:13px;padding:5px 10px}
+#hold[aria-pressed=true],.choices button[aria-pressed=true]{background:var(--rust);border-color:var(--rust);color:#fff}
+#point{color:var(--rust);font-size:25px;letter-spacing:-.01em;white-space:nowrap}
+.record .row{flex-wrap:wrap}
+.record p{color:var(--dim);font-size:15px}
+.record h2{margin:12px 0 5px}
+.choices{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}
+.choices button{padding:5px 6px;min-width:36px;font-size:14px;min-height:32px}
+.record section{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:4%;margin:13px 0}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+caption{text-align:left;font-weight:750;color:var(--ink);margin-bottom:5px;font-size:14px}
+caption span{float:right;font-size:16px;font-style:italic;color:var(--sea)}
+th,td{text-align:center;font-size:15px;padding:4px 2px}
+th{font-weight:500;color:var(--dim);font-size:13px}
+thead th:first-child{width:25%}
+td{border:2px solid var(--paper);background:var(--wash);font-weight:700;vertical-align:middle;font-size:19px}
+td small{display:block;color:var(--sea);font-weight:500;font-size:12px;line-height:1.2}
+td.diag{background:#f7e8d9}
+td.diag small{color:#8a411d}
+.read{display:flex;flex-direction:column;gap:3px}
+.eq{display:grid;grid-template-columns:1.08fr 1.1fr 1.2fr;align-items:baseline;font-size:17px;gap:6px}
+.eq span:first-child{font-size:14px;color:var(--dim)}
+.eq:last-child,.eq:last-child span:first-child{color:var(--rust)}
+sub,sup{font-size:.72em;line-height:0}
+.stats{padding:18px 0;gap:0;align-items:stretch;display:grid;grid-template-columns:.87fr .87fr 1.2fr 1.38fr}
+.metric{padding:0 20px;border-left:1px solid var(--line)}
+.metric:first-child{padding-left:0;border:0}
+.metric:last-child{padding-right:0}
+.metric span{display:block;letter-spacing:.09em}
+.metric strong{font-size:clamp(23px,2.65vw,32px);line-height:1.3;display:block;color:var(--ink)}
+.metric p{font-size:14px;color:var(--dim)}
+details{border-block:1px solid var(--line);color:var(--dim);font-size:15px}
+summary{font-weight:700;color:var(--sea);cursor:pointer;padding:12px 0}
+details p{max-width:850px;margin:0 0 12px}
+footer{color:var(--dim);margin-top:15px;font-size:14px}
+@media(max-width:920px){
+header{display:block}
+header p{max-width:none}
+.control{flex-direction:row;justify-content:flex-start;align-items:flex-start;flex-wrap:wrap;gap:10px 25px;margin-top:15px}
+.metric{padding:0 10px}
+.eq{font-size:16px}
+}
+@media(max-width:740px){
+main{width:92%}
+.mast em{letter-spacing:.06em;font-size:10px}
+.mast>span:last-child{letter-spacing:.065em}
+.stage{display:block;margin-top:16px}
+figure{border:0;border-bottom:1px solid var(--line);padding-right:0}
+.record{padding-left:0}
+#plot{max-width:370px}
+.stats{grid-template-columns:1fr 1fr;row-gap:18px}
+.metric:nth-child(odd){padding-left:0;border:0}
+.metric span{font-size:10px;letter-spacing:.05em}
+.metric strong{font-size:clamp(18px,5.5vw,27px)}
+.control legend{font-size:10px}
+}
+@media(max-width:410px){
+.mast>span:last-child{display:none}
+.control fieldset{gap:7px}
+.group span{font-size:13px;min-width:33px;padding:7px 8px}
+.record h2{font-size:23px}
+#point{font-size:21px}
+caption{font-size:13px}caption span{display:block;float:none;text-align:left;font-size:14px}
+.eq{grid-template-columns:.9fr 1fr 1.1fr;font-size:15px;gap:3px}
+.eq span:first-child{font-size:13px}
+}
+@media print{
+main{width:100%;padding:0}
+*{print-color-adjust:exact}
+#hold,figcaption,details{display:none}
+.stage{display:grid}
+#plot{max-width:340px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="mast"><span><b>R²D</b><em>Research companion</em></span><span>Count geometry</span></div>
+<header>
+<div>
+<h1>Which answer went with which?</h1>
+<p>Two counts tell us how often each question received a zero. A third tells us how often the answers agreed. Select a dot to hold the first two fixed, then vary the third.</p>
+</div>
+<div class="control">
+<fieldset><legend>Baseline <var>m</var></legend><div class="group" id="sizes"></div></fieldset>
+<fieldset><legend>At least</legend><div class="group" id="thresholds"></div><span style="font-size:14px;color:var(--dim)">of peak</span></fieldset>
+</div>
+</header>
+<div class="stage">
+<figure>
+<div class="row"><h2>One dot per pair</h2><button type="button" id="hold" aria-pressed="false">Pin pair</button></div>
+<svg xmlns="http://www.w3.org/2000/svg" id="plot" viewBox="0 0 420 405" tabindex="0" role="application" aria-label="Projected pairs. Move with arrow keys. Press Enter to pin or release the selected pair." aria-describedby="instructions"></svg>
+<div class="legend"><span id="min">1</span><i></i><span id="max"></span><span>admitted values of <var>z</var> per pair</span></div>
+<figcaption id="instructions">Hover to explore. Click or tap to pin a pair. Arrow keys move it.</figcaption>
+</figure>
+<article class="record">
+<div class="row"><span class="eyebrow">Selected pair</span><span id="point" class="serif"></span></div>
+<h2 id="ztitle">Choose a continuation</h2>
+<div id="choices" class="choices" role="group" aria-label="Admitted values of z"></div>
+<p id="share"></p>
+<section>
+<div class="row"><span class="eyebrow">One enclosing record</span><span id="total" style="font-size:14px"></span></div>
+<div class="tables" id="tables"></div>
+<p>Each cell pairs an answer to <var>P</var> with an answer to <var>Q</var>. Corresponding cells across the two halves total <b id="twom"></b>. Small numbers give changes from <var>m</var>.</p>
+</section>
+<section class="read">
+<p style="margin-bottom:5px">Read the first half relative to the baseline.</p>
+<div class="serif eq"><span>P equals 0</span><span><var>x</var> = h<sub>00</sub> + h<sub>01</sub></span><span id="rx"></span></div>
+<div class="serif eq"><span>Q equals 0</span><span><var>y</var> = h<sub>00</sub> + h<sub>10</sub></span><span id="ry"></span></div>
+<div class="serif eq"><span>P agrees with Q</span><span><var>z</var> = h<sub>00</sub> + h<sub>11</sub></span><span id="rz"></span></div>
+</section>
+<div class="sr" id="announce" role="status"></div>
+</article>
+</div>
+<div class="stats">
+<div class="metric"><span>Projected pairs · Pₘ</span><strong id="area"></strong><p>Any continuation</p></div>
+<div class="metric"><span>Full triples · Tₘ</span><strong id="full"></strong><p>All continuations</p></div>
+<div class="metric"><span>Scaled area</span><strong><var>P</var><sub>m</sub>/<var>m</var> ≈ <output id="scaleA"></output></strong><p>Limit &nbsp; π ln <var>K</var> ≈ <output id="limA"></output></p></div>
+<div class="metric"><span>Scaled volume</span><strong>2<var>T</var><sub>m</sub>/<var>m</var><sup>3/2</sup> ≈ <output id="scaleF"></output></strong><p>Limit &nbsp; (4π/3)(ln <var>K</var>)<sup>3/2</sup> ≈ <output id="limF"></output></p></div>
+</div>
+<details><summary>How the counts are calculated</summary>
+<p>Each of four answer pairs occurs 2<var>m</var> times in the enclosing record. Assigning half the record to the first table leaves the remaining entries for the second. The most numerous allocation has <var>m</var> entries in each cell of each table.</p>
+<p>For integers <var>x</var>, <var>y</var>, <var>z</var> whose sum is even, set <var>a</var> = (<var>x</var> + <var>y</var> + <var>z</var>)/2. The first table’s changes in row order are <var>h</var> = (<var>a</var>, <var>x</var> − <var>a</var>, <var>y</var> − <var>a</var>, <var>z</var> − <var>a</var>). Each absolute change must be at most <var>m</var>.</p>
+<p>The number of arrangements at each division is proportional to the product of the four binomial coefficients C(2<var>m</var>, <var>m</var> + <var>h</var><sub>i</sub>). Retain a triple when <var>K</var> times this product is at least C(2<var>m</var>, <var>m</var>)<sup>4</sup>. The comparison uses exact integers. Displayed percentages and normalized counts are rounded.</p>
+<p>The <b>any continuation</b> rule keeps a pair (<var>x</var>, <var>y</var>) once if at least one <var>z</var> passes. The factor of two in the scaled volume accounts for the even-sum condition. The limits describe increasing <var>m</var> at fixed <var>K</var>, the denominator of the selected fraction.</p>
+</details>
+<footer>These coordinates describe the geometry of counts. Their physical interpretation remains open.</footer>
+<noscript>This interactive illustration needs JavaScript enabled in your browser.</noscript>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const show = n => String(n).replace('-', '−');
+const signed = n => n>0 ? '+'+n : show(n);
+const fmt = n => n.toLocaleString('en-US');
+function displacements(x,y,z){
+  const a=(x+y+z)/2;
+  return [a,x-a,y-a,z-a];
+}
+function enumerate(m,K){
+  const L=Math.ceil(Math.sqrt(2*m*Math.log(K)));
+  const B=Math.min(m,L+1);
+  // All w_j are the central-binomial ratios times a common denominator.
+  const w=[1n];
+  for(let i=1;i<=B;i++) w[0]*=BigInt(m+i);
+  for(let j=1;j<=B;j++) w.push(w[j-1]*BigInt(m+1-j)/BigInt(m+j));
+  const peak=w[0]**4n, k=BigInt(K), pairs=new Map();
+  let F=0, radius=0, lo=Infinity, hi=0;
+  for(let x=-L;x<=L;x++) for(let y=-L;y<=L;y++){
+    const zs=[];
+    for(let z=-L+Math.abs((x+y-L)%2);z<=L;z+=2){
+      const a=(x+y+z)/2, b=x-a, c=y-a, d=z-a;
+      if(Math.max(Math.abs(a),Math.abs(b),Math.abs(c),Math.abs(d))>B) continue;
+      const score=w[Math.abs(a)]*w[Math.abs(b)]*w[Math.abs(c)]*w[Math.abs(d)];
+      if(k*score>=peak) zs.push({z,score});
+    }
+    if(!zs.length) continue;
+    pairs.set(x+','+y,{x,y,zs});
+    F+=zs.length;
+    radius=Math.max(radius,Math.abs(x),Math.abs(y));
+    lo=Math.min(lo,zs.length);
+    hi=Math.max(hi,zs.length);
+  }
+  return {m,K,pairs,F,radius,peak,lo,hi};
+}
+let state,current,choice,step,pinned=false;
+const cx=218,cy=191;
+function radios(parent,name,values,initial,format){
+  $(parent).innerHTML=values.map(n=>'<label><input type="radio" name="'+name+'" value="'+n+'" '+(n===initial?'checked':'')+'><span>'+format(n)+'</span></label>').join('');
+  $(parent).addEventListener('change',refresh);
+}
+function draw(){
+  const {pairs,radius:r,lo,hi}=state;
+  step=348/(2*r+1);
+  const size=Math.min(20,step*.385), extent=(r+.5)*step;
+  let svg='';
+  const tick=r<=4?1:r<9?2:r<16?4:5;
+  for(let i=-r;i<=r;i++){
+    if(i%tick) continue;
+    const xx=cx+i*step,yy=cy-i*step;
+    svg+='<path stroke="'+(i?'#dbe4df':'#9bb9b1')+'" d="M'+xx+' '+(cy-extent)+'v'+(extent*2)+' M'+(cx-extent)+' '+yy+'h'+(extent*2)+'"/>';
+    svg+='<text x="'+xx+'" y="388" text-anchor="middle">'+show(i)+'</text><text x="31" y="'+(yy+5)+'" text-anchor="end">'+show(i)+'</text>';
+  }
+  svg+='<text x="404" y="390" class="axis">x</text><text x="20" y="17" class="axis">y</text>';
+  for(const p of pairs.values()){
+    const t=(p.zs.length-lo)/(hi-lo||1);
+    const col=[155,207,192].map((v,i)=>Math.round(v*(1-t)+[0,99,88][i]*t));
+    svg+='<circle cx="'+(cx+p.x*step)+'" cy="'+(cy-p.y*step)+'" r="'+size+'" fill="rgb('+col.join(',')+')"/>';
+  }
+  svg+='<path id="guides" class="guide" fill="none"/><g id="spot"><circle r="'+(size+2)+'" fill="#fbfaf4" stroke="#aa4420" stroke-width="1.5"/><circle r="'+size+'" fill="#aa4420"/></g>';
+  $('plot').innerHTML=svg;
+  $('min').textContent=lo;
+  $('max').textContent=hi;
+}
+function choosePoint(p,z){
+  current=p;
+  const X=cx+p.x*step,Y=cy-p.y*step;
+  $('spot').setAttribute('transform','translate('+X+' '+Y+')');
+  $('guides').setAttribute('d','M44 '+Y+' H'+X+' V365');
+  $('point').innerHTML='<var>x</var> = '+show(p.x)+' &nbsp; <var>y</var> = '+show(p.y);
+  $('ztitle').innerHTML=p.zs.length===1?'One possible value of <var>z</var>':'Choose <var>z</var> from '+p.zs.length+' continuations';
+  $('choices').innerHTML=p.zs.map((item,i)=>'<button type="button" data-i="'+i+'" aria-label="z equals '+item.z+'">'+show(item.z)+'</button>').join('');
+  const idx=p.zs.findIndex(item=>item.z===z);
+  setZ(idx>=0?idx:Math.floor(p.zs.length/2));
+}
+function setZ(idx){
+  const {m,peak}=state,{x,y,zs}=current;
+  const {z,score}=zs[idx];
+  choice=z;
+  const h=displacements(x,y,z);
+  Array.from($('choices').children).forEach((button,i)=>button.setAttribute('aria-pressed',String(i===idx)));
+  const percent=Number((score*10000n+peak/2n)/peak)/100;
+  $('share').innerHTML='At <var>z</var> = <b>'+show(z)+'</b>, the multiplicity is <b>'+percent.toFixed(2)+'%</b> of peak.';
+  const cell=(i,s)=>'<td'+(i===0||i===3?' class="diag"':'')+'>'+(m+s*h[i])+'<small>'+signed(s*h[i])+'</small></td>';
+  $('tables').innerHTML=[1,-1].map(s=>'<table><caption>'+(s===1?'First half U':'Second half V')+'<span class="serif">m '+(s===1?'+':'−')+' h</span></caption><thead><tr><th></th><th scope="col">Q = 0</th><th scope="col">Q = 1</th></tr></thead><tbody><tr><th scope="row">P = 0</th>'+cell(0,s)+cell(1,s)+'</tr><tr><th scope="row">P = 1</th>'+cell(2,s)+cell(3,s)+'</tr></tbody></table>').join('');
+  for(const [i,key] of ['rx','ry','rz'].entries()){
+    const a=h[0], b=h[i+1];
+    $(key).textContent='= '+show(a)+(b<0?' − ':' + ')+Math.abs(b)+' = '+show(a+b);
+  }
+  $('announce').textContent='Pair '+x+', '+y+'. '+zs.length+' continuations. Selected z equals '+z+'.';
+}
+function pin(v){
+  pinned=v;
+  $('hold').textContent=v?'Release pair':'Pin pair';
+  $('hold').setAttribute('aria-pressed',String(v));
+}
+function refresh(){
+  const value=name=>Number(document.querySelector('input[name="'+name+'"]:checked').value);
+  const m=value('m'),K=value('K'),l=Math.log(K);
+  state=enumerate(m,K);
+  const {pairs,F}=state;
+  $('area').textContent=fmt(pairs.size);
+  $('full').textContent=fmt(F);
+  $('scaleA').textContent=(pairs.size/m).toFixed(3);
+  $('scaleF').textContent=(2*F/m**1.5).toFixed(3);
+  $('limA').textContent=(Math.PI*l).toFixed(3);
+  $('limF').textContent=(4*Math.PI/3*l**1.5).toFixed(3);
+  $('total').textContent=fmt(8*m)+' answer pairs';
+  $('twom').textContent=2*m;
+  draw();
+  const prior=current&&pairs.get(current.x+','+current.y);
+  if(!prior) pin(false);
+  choosePoint(prior||pairs.get('0,0'),current?choice:4);
+}
+function hit(e){
+  const rect=$('plot').getBoundingClientRect();
+  const x=Math.round(((e.clientX-rect.left)*420/rect.width-cx)/step);
+  const y=Math.round((cy-(e.clientY-rect.top)*405/rect.height)/step);
+  return state.pairs.get(x+','+y);
+}
+$('plot').addEventListener('pointermove',e=>{
+  if(pinned||e.pointerType!=='mouse')return;
+  const p=hit(e);
+  if(p&&p!==current) choosePoint(p,choice);
+});
+$('plot').addEventListener('click',e=>{
+  const p=hit(e);
+  if(!p)return;
+  if(p!==current) choosePoint(p,choice);
+  pin(true);
+});
+$('hold').addEventListener('click',()=>pin(!pinned));
+$('plot').addEventListener('keydown',e=>{
+  const d={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();pin(!pinned)}
+  if(!d)return;
+  e.preventDefault();
+  const p=state.pairs.get((current.x+d[0])+','+(current.y+d[1]));
+  if(p){choosePoint(p,choice);pin(true)}
+});
+$('choices').addEventListener('click',e=>{
+  const btn=e.target.closest('button');
+  if(btn){setZ(Number(btn.dataset.i));pin(true)}
+});
+radios('sizes','m',[3,8,16,64,256],64,String);
+radios('thresholds','K',[2,3,4,8],2,n=>'1/'+n);
+refresh();
+</script>
+</body>
+</html>

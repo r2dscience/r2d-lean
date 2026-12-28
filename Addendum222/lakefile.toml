@@ -1,0 +1,27 @@
+name = "depth"
+version = "0.1.0"
+defaultTargets = ["Adaptive", "Fiber", "Matching", "Parallax", "Recovery", "Replacement", "Stereo", "Views"]
+
+[[lean_lib]]
+name = "Adaptive"
+
+[[lean_lib]]
+name = "Fiber"
+
+[[lean_lib]]
+name = "Matching"
+
+[[lean_lib]]
+name = "Parallax"
+
+[[lean_lib]]
+name = "Recovery"
+
+[[lean_lib]]
+name = "Replacement"
+
+[[lean_lib]]
+name = "Stereo"
+
+[[lean_lib]]
+name = "Views"

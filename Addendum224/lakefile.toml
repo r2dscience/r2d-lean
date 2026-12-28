@@ -1,0 +1,21 @@
+name = "readings"
+version = "0.1.0"
+defaultTargets = ["Bracket", "Correspondence", "Joint", "Mirror", "Primitive", "Rates"]
+
+[[lean_lib]]
+name = "Bracket"
+
+[[lean_lib]]
+name = "Correspondence"
+
+[[lean_lib]]
+name = "Joint"
+
+[[lean_lib]]
+name = "Mirror"
+
+[[lean_lib]]
+name = "Primitive"
+
+[[lean_lib]]
+name = "Rates"

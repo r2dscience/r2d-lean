@@ -1,0 +1,1 @@
+PASS. 37 slider settings, 74 signed readings, 111 shortcut transitions, both tables and endpoint agreement counts. Mock document only.

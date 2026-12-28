@@ -1,0 +1,10 @@
+check,cases,range
+four-place assignments,16,Q or its complement at each place
+threshold families,126,all subsets through six
+common continuations,11480,every pair through B for B=1..40
+same-rule group tests,5808,1..32 states and widths 2..12
+stable records for first-finish reports,774,"widths 2..5, depths 1..2, three reporting schedules"
+nested constructions,20,widths 2..6 and depths 1..4
+ratio comparisons,20736,positive counts through 12
+truncated exchange cases,5151,"first count divisible by 3 through 150, second through 100"
+balanced reference exchanges,10000,four positive factors through 10

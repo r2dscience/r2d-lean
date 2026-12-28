@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/13] Built Window
+✔ [4/13] Built Calibration
+✔ [6/13] Built Overlap
+✔ [8/13] Built Paired
+✔ [10/13] Built TemporalArea
+✔ [12/13] Built Carry
+Build completed successfully.
+PASS. 6 modules and 247 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+98 public theorems matched the index.
+4096 three matched pairs, four choices per entry
+1000 of these, exact on the fixed sample grid
+0 of these, upper bound attained
+66 gaps with indistinguishable outer readings and sharp ratio
+960 laboratory parameter and rational reference pairs
+PASS. Checksums, clean build, audit, source index and enumeration verified.

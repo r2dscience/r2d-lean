@@ -1,0 +1,6 @@
+check,count
+"three matched pairs, four choices per entry",4096
+"of these, exact on the fixed sample grid",1000
+"of these, upper bound attained",0
+gaps with indistinguishable outer readings and sharp ratio,66
+laboratory parameter and rational reference pairs,960

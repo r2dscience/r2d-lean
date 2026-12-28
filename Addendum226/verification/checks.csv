@@ -1,0 +1,10 @@
+test,cases,range
+four-cell profiles,6561,entries 0..8 inclusive
+ordered profile pairs,6561,entries 0..2 inclusive
+integer change of reference and inverse,28561,four coordinates from -6 to 6
+strictly forward shell decompositions,1752,four coordinates from -6 to 6
+shell differences and exact order reversals,24840,four coordinates from -6 to 6
+forward boundary including empty,109,four coordinates from -6 to 6
+ordered Hopf pairs,6561,every planar entry from -1 to 1
+fixed-margin comparisons,111,all three records at each setting
+candidate families,512,all subsets of the nine specified reports

@@ -1,0 +1,60 @@
+file,line,visibility,theorem,dependencies
+Balance.lean,21,public,R2D.Balance.size_cons,[propext]
+Balance.lean,28,public,R2D.Balance.sum_step,"[propext, Quot.sound]"
+Balance.lean,47,public,R2D.Balance.disjoint_size,"[propext, Quot.sound]"
+Balance.lean,62,public,R2D.Balance.square_bound,"[propext, Quot.sound]"
+Balance.lean,94,public,R2D.Balance.size_pos,[propext]
+Balance.lean,102,public,R2D.Balance.local_gap,"[propext, Quot.sound, Classical.choice]"
+Balance.lean,116,public,R2D.Balance.aggregate_iff,"[propext, Quot.sound, Classical.choice]"
+Exchange.lean,33,public,R2D.Exchange.splits_everywhere,[]
+Exchange.lean,40,public,R2D.Exchange.two_labels,"[Classical.choice, propext, Quot.sound]"
+Exchange.lean,53,public,R2D.Exchange.left_cell,"[Classical.choice, propext, Quot.sound]"
+Exchange.lean,62,public,R2D.Exchange.joint_injective,"[Classical.choice, propext, Quot.sound]"
+Exchange.lean,71,public,R2D.Exchange.fixed_witnesses,[]
+Exchange.lean,85,public,R2D.Exchange.exactly_four,"[propext, Classical.choice, Quot.sound]"
+Limits.lean,11,public,R2D.Limits.one_loss,[propext]
+Limits.lean,28,public,R2D.Limits.larger_trade,[propext]
+Limits.lean,34,public,R2D.Limits.common_changes,[propext]
+Limits.lean,39,public,R2D.Limits.transitive_hexagon,[propext]
+Limits.lean,45,public,R2D.Limits.three_remaining_per_point,[propext]
+Limits.lean,51,public,R2D.Limits.different_completions,[propext]
+Limits.lean,60,public,R2D.Limits.pair_classification,[propext]
+Limits.lean,72,public,R2D.Limits.unequal_totals,[propext]
+Limits.lean,81,public,R2D.Limits.projected_power,"[propext, Classical.choice, Quot.sound]"
+Pairs.lean,28,public,R2D.Pairs.catalogue,[propext]
+Pairs.lean,52,public,R2D.Pairs.balanced,[]
+Pairs.lean,56,public,R2D.Pairs.three_balanced_questions,[]
+Pairs.lean,66,public,R2D.Pairs.exactly_one_preserved,[]
+Pairs.lean,70,public,R2D.Pairs.four_changes_per_reading,[]
+Pairs.lean,84,public,R2D.Pairs.six_unordered_labels,[]
+Pairs.lean,98,public,R2D.Pairs.profiles,[]
+Pairs.lean,105,public,R2D.Pairs.recover_whole,[]
+Pairs.lean,113,public,R2D.Pairs.disjoint_pairs,[]
+Pairs.lean,121,public,R2D.Pairs.counts,[]
+Pairs.lean,125,public,R2D.Pairs.magic_equality,[]
+Pairs.lean,139,public,R2D.Pairs.exchange_218,"[propext, Classical.choice, Quot.sound]"
+Pairs.lean,145,public,R2D.Pairs.recover_cells,"[Classical.choice, propext, Quot.sound]"
+Pairs.lean,160,public,R2D.Pairs.origin_counts,[]
+Sharp.lean,11,public,R2D.Sharp.class_bound,"[propext, Quot.sound]"
+Sharp.lean,27,public,R2D.Sharp.quarter,"[propext, Quot.sound]"
+Sharp.lean,51,public,R2D.Sharp.only_three_or_four,"[propext, Quot.sound]"
+Sharp.lean,68,public,R2D.Sharp.four_pattern,"[Classical.choice, propext, Quot.sound]"
+Sharp.lean,71,public,R2D.Sharp.three_pattern,"[Classical.choice, propext, Quot.sound]"
+Trade.lean,27,private,R2D.Trade.two,[propext]
+Trade.lean,39,private,R2D.Trade.three,[propext]
+Trade.lean,51,public,R2D.Trade.pairing_cases,[propext]
+Trade.lean,77,private,R2D.Trade.edge_flip,[]
+Trade.lean,82,private,R2D.Trade.edge_symm,[]
+Trade.lean,87,private,R2D.Trade.matching_of_joined,[]
+Trade.lean,108,public,R2D.Trade.two_losses,[propext]
+Trade.lean,143,public,R2D.Trade.two_losses_of_counts,"[propext, Quot.sound, Classical.choice]"
+Triad.lean,45,public,R2D.Triad.realizes_bit,[]
+Triad.lean,54,public,R2D.Triad.reflects,[]
+Triad.lean,72,public,R2D.Triad.full_square,[]
+Triad.lean,87,public,R2D.Triad.cell_bijection,[]
+Triad.lean,104,public,R2D.Triad.change_independent,[]
+Triad.lean,116,public,R2D.Triad.every_change,[propext]
+Triad.lean,128,public,R2D.Triad.exactly_one_preserved,[]
+Triad.lean,143,public,R2D.Triad.agreement_completes,[]
+Triad.lean,152,public,R2D.Triad.third_unique,"[propext, Quot.sound]"
+Triad.lean,179,public,R2D.Triad.agreement_sufficient,[]

@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/13] Built Basis
+✔ [4/13] Built Reference
+✔ [6/13] Built Selection
+✔ [8/13] Built Square
+✔ [10/13] Built ContrastSpace
+✔ [12/13] Built Closure
+Build completed successfully.
+PASS. 6 modules and 229 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+79 public theorems and one private helper matched the index.
+65808 nonempty binary catalogues checked. 113 have rank-two margins and changeable correspondence.
+Ratio for two equal-norm differences at m=3 20/27
+Threshold at half the peak verified for 10 sizes.
+PASS. Checksums, clean build, audit, source index and enumeration verified.

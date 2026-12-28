@@ -1,0 +1,21 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/13] Built Rates
+✔ [4/13] Built Mirror
+✔ [5/13] Built Primitive
+✔ [8/13] Built Correspondence
+✔ [10/13] Built Joint
+✔ [12/13] Built Bracket
+Build completed successfully.
+PASS. 6 modules and 134 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+101 named theorems matched the index.
+10000 two-row comparisons
+278 comparisons admitting a common calibration
+12167 rational clock triangles with reversed edges
+253 triangles admitting one common calibration
+10000 whole-count exchange tests
+278 tests preserving the original balanced count
+20736 lower and upper duration comparisons
+69 exact matches
+700 finite reference sets on integer count pairs
+PASS. Checksums, clean build, audit, source index and enumeration verified.

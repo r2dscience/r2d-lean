@@ -1,0 +1,30 @@
+name = "spaceTime"
+version = "0.1.0"
+defaultTargets = ["Comparison", "Difference", "Directional", "Enclosure", "FourCell", "Frame", "Order", "Recount", "Shell"]
+
+[[lean_lib]]
+name = "Comparison"
+
+[[lean_lib]]
+name = "Difference"
+
+[[lean_lib]]
+name = "Directional"
+
+[[lean_lib]]
+name = "Enclosure"
+
+[[lean_lib]]
+name = "FourCell"
+
+[[lean_lib]]
+name = "Frame"
+
+[[lean_lib]]
+name = "Order"
+
+[[lean_lib]]
+name = "Recount"
+
+[[lean_lib]]
+name = "Shell"

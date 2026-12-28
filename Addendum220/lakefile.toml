@@ -1,0 +1,24 @@
+name = "three"
+version = "0.1.0"
+defaultTargets = ["Triad", "Pairs", "Exchange", "Trade", "Limits", "Balance", "Sharp"]
+
+[[lean_lib]]
+name = "Triad"
+
+[[lean_lib]]
+name = "Pairs"
+
+[[lean_lib]]
+name = "Exchange"
+
+[[lean_lib]]
+name = "Trade"
+
+[[lean_lib]]
+name = "Limits"
+
+[[lean_lib]]
+name = "Balance"
+
+[[lean_lib]]
+name = "Sharp"

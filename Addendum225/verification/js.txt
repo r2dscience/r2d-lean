@@ -1,0 +1,2 @@
+PASS. 27 reporting schedules, saturating counters and all shorter transient and period pairs.
+PASS. 2851 starting pairs across both modes (147 in restricted mode), 52763 continuations, 179 cases starting at the endpoint and 358 selector choices. Mock document only.

@@ -1,0 +1,81 @@
+file,line,visibility,theorem,dependencies
+Basis.lean,28,public,R2D.Basis.bit_injective,[propext]
+Basis.lean,31,public,R2D.Basis.cancel_denominator,[propext]
+Basis.lean,36,public,R2D.Basis.affine_factor,[propext]
+Basis.lean,47,public,R2D.Basis.joint_injective,[propext]
+Basis.lean,55,public,R2D.Basis.missing_column,"[Classical.choice, propext, Quot.sound]"
+Basis.lean,66,public,R2D.Basis.checkerboard,"[propext, Quot.sound]"
+Basis.lean,80,public,R2D.Basis.full_square_iff,"[propext, Quot.sound]"
+Closure.lean,38,public,R2D.Closure.test_iff,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,45,public,R2D.Closure.completes,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,49,public,R2D.Closure.unique,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,54,public,R2D.Closure.combined,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,60,public,R2D.Closure.totals,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,66,public,R2D.Closure.nonnegative_iff,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,72,public,R2D.Closure.feasible_iff,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,84,public,R2D.Closure.common_addition,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,89,public,R2D.Closure.reversal,[]
+Closure.lean,94,public,R2D.Closure.compose,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,111,public,R2D.Closure.twice,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,116,public,R2D.Closure.parity,"[propext, Quot.sound]"
+Closure.lean,121,public,R2D.Closure.inverse,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,127,public,R2D.Closure.recover_iff,"[propext, Classical.choice, Quot.sound]"
+Closure.lean,133,public,R2D.Closure.unique_record_iff,"[propext, Quot.sound, Classical.choice]"
+Closure.lean,154,public,R2D.Closure.octahedron,"[Classical.choice, propext, Quot.sound]"
+Closure.lean,159,public,R2D.Closure.total_difference,"[propext, Quot.sound]"
+Closure.lean,165,public,R2D.Closure.budget_iff,"[propext, Quot.sound, Classical.choice]"
+Closure.lean,173,public,R2D.Closure.full_domain,"[propext, Quot.sound, Classical.choice]"
+ContrastSpace.lean,40,public,R2D.ContrastSpace.recover,"[Classical.choice, propext, Quot.sound]"
+ContrastSpace.lean,48,public,R2D.ContrastSpace.same_total_read,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,61,public,R2D.ContrastSpace.gram,"[propext, Quot.sound]"
+ContrastSpace.lean,66,private,R2D.ContrastSpace.sq,[]
+ContrastSpace.lean,69,public,R2D.ContrastSpace.square_identity,"[propext, Quot.sound]"
+ContrastSpace.lean,75,public,R2D.ContrastSpace.difference_read,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,82,public,R2D.ContrastSpace.fixed_total_distance,"[propext, Quot.sound, Classical.choice]"
+ContrastSpace.lean,98,public,R2D.ContrastSpace.trade_total_read,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,103,public,R2D.ContrastSpace.trade_action,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,109,public,R2D.ContrastSpace.independent_trades,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,123,public,R2D.ContrastSpace.span_after_scaling,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,129,public,R2D.ContrastSpace.trade_gram,"[propext, Quot.sound]"
+ContrastSpace.lean,135,public,R2D.ContrastSpace.fixed_margins,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,143,public,R2D.ContrastSpace.only_correspondence,"[propext, Classical.choice, Quot.sound]"
+ContrastSpace.lean,159,public,R2D.ContrastSpace.available,"[Classical.choice, propext, Quot.sound]"
+ContrastSpace.lean,175,public,R2D.ContrastSpace.vertex_gram,[propext]
+ContrastSpace.lean,178,public,R2D.ContrastSpace.orthogonal,[propext]
+ContrastSpace.lean,185,public,R2D.ContrastSpace.midpoints,[propext]
+ContrastSpace.lean,196,public,R2D.ContrastSpace.vertex_axis_projection,[propext]
+ContrastSpace.lean,204,public,R2D.ContrastSpace.edge_projections,[propext]
+ContrastSpace.lean,228,public,R2D.ContrastSpace.isolate,"[propext, Classical.choice, Quot.sound]"
+Reference.lean,47,public,R2D.Reference.symmetric_tests,[]
+Reference.lean,50,public,R2D.Reference.tests_scalar,"[Classical.choice, propext, Quot.sound]"
+Reference.lean,56,public,R2D.Reference.scalar_form,[propext]
+Reference.lean,61,public,R2D.Reference.scalar_symmetric,"[propext, Quot.sound]"
+Reference.lean,68,public,R2D.Reference.tests_iff_scalar,"[Classical.choice, propext, Quot.sound]"
+Reference.lean,72,public,R2D.Reference.tests_iff_symmetric,"[propext, Quot.sound, Classical.choice]"
+Reference.lean,76,public,R2D.Reference.quadratic_form,"[propext, Classical.choice, Quot.sound]"
+Reference.lean,81,public,R2D.Reference.quadratic_exchange_345,"[propext, Classical.choice, Quot.sound]"
+Reference.lean,89,public,R2D.Reference.quartic_symmetric,[propext]
+Reference.lean,93,public,R2D.Reference.quartic_fails_exchange,[]
+Reference.lean,97,public,R2D.Reference.quartic_not_quadratic,"[propext, Classical.choice, Quot.sound]"
+Selection.lean,40,public,R2D.Selection.isolate,"[propext, Quot.sound]"
+Selection.lean,47,public,R2D.Selection.axis,"[propext, Quot.sound]"
+Selection.lean,63,public,R2D.Selection.multiples,[propext]
+Selection.lean,79,public,R2D.Selection.grid_of_axis,[propext]
+Selection.lean,87,public,R2D.Selection.full_grid,"[propext, Quot.sound]"
+Selection.lean,92,public,R2D.Selection.dichotomy,"[Classical.choice, propext, Quot.sound]"
+Selection.lean,127,public,R2D.Selection.residue,"[propext, Quot.sound]"
+Selection.lean,134,public,R2D.Selection.representative,"[propext, Quot.sound]"
+Selection.lean,142,public,R2D.Selection.collision,"[propext, Quot.sound]"
+Selection.lean,152,public,R2D.Selection.finite_image,"[propext, Quot.sound]"
+Selection.lean,163,public,R2D.Selection.separated_or_bounded,"[propext, Quot.sound, Classical.choice]"
+Square.lean,39,public,R2D.Square.form,"[Classical.choice, propext, Quot.sound]"
+Square.lean,54,public,R2D.Square.opposite_supports,"[Classical.choice, propext, Quot.sound]"
+Square.lean,61,public,R2D.Square.full_union,"[Classical.choice, propext, Quot.sound]"
+Square.lean,67,public,R2D.Square.minimum_record,"[Classical.choice, propext, Quot.sound]"
+Square.lean,74,public,R2D.Square.minimal_example,[]
+Square.lean,103,public,R2D.Square.separate_totals,[propext]
+Square.lean,107,public,R2D.Square.change_of_count,"[Classical.choice, propext, Quot.sound]"
+Square.lean,116,public,R2D.Square.unchanged_iff,"[Classical.choice, propext, Quot.sound]"
+Square.lean,123,public,R2D.Square.binary_classification,[]
+Square.lean,135,public,R2D.Square.binary_unchanged_iff,"[propext, Classical.choice, Quot.sound]"
+Square.lean,139,public,R2D.Square.agreement_changes,"[Classical.choice, propext, Quot.sound]"

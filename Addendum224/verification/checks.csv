@@ -1,0 +1,10 @@
+test,count
+two-row comparisons,10000
+comparisons admitting a common calibration,278
+rational clock triangles with reversed edges,12167
+triangles admitting one common calibration,253
+whole-count exchange tests,10000
+tests preserving the original balanced count,278
+lower and upper duration comparisons,20736
+exact matches,69
+finite reference sets on integer count pairs,700

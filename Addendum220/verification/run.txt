@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/15] Built Exchange
+✔ [4/15] Built Trade
+✔ [6/15] Built Triad
+✔ [8/15] Built Balance
+✔ [10/15] Built Sharp
+✔ [12/15] Built Limits
+✔ [14/15] Built Pairs
+Build completed successfully.
+PASS. 7 modules and 121 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+54 public theorems and five private helpers matched the index.
+Ordered pairs of partitions on 2 through 8 alternatives checked by class-size groups.
+Six balanced extremal pairs on four alternatives. Removing local balance adds six on three.
+Odd cycles with 1 through 40 classes verified using exact agreement counts.
+PASS. Checksums, clean build, audit, source index and enumeration verified.

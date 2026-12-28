@@ -1,0 +1,24 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/19] Built Passage
+✔ [4/19] Built Mirror
+✔ [6/19] Built ReturnPeriod
+✔ [8/19] Built Enclosing
+✔ [10/19] Built Ratio
+✔ [12/19] Built Compact
+✔ [14/19] Built TwoCuts
+✔ [16/19] Built Resolution
+✔ [18/19] Built Finish
+Build completed successfully.
+PASS. 9 modules and 276 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+133 named theorems matched the index.
+PASS. 16 four-place assignments
+PASS. 126 threshold families
+PASS. 11480 common continuations
+PASS. 5808 same-rule group tests
+PASS. 774 stable records for first-finish reports
+PASS. 20 nested constructions
+PASS. 20736 ratio comparisons
+PASS. 5151 truncated exchange cases
+PASS. 10000 balanced reference exchanges
+PASS. Checksums, clean build, audit, source index and enumeration verified.

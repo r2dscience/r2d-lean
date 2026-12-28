@@ -1,0 +1,102 @@
+file,line,visibility,theorem,dependencies
+Bracket.lean,21,public,R2D.Bracket.scaled_product,"[propext, Quot.sound]"
+Bracket.lean,29,public,R2D.Bracket.lower_bound,"[propext, Quot.sound]"
+Bracket.lean,35,public,R2D.Bracket.upper_bound,"[propext, Quot.sound]"
+Bracket.lean,43,public,R2D.Bracket.witness,"[propext, Quot.sound]"
+Bracket.lean,47,public,R2D.Bracket.lower_iff,"[propext, Quot.sound]"
+Bracket.lean,53,public,R2D.Bracket.upper_iff,"[propext, Quot.sound]"
+Bracket.lean,59,public,R2D.Bracket.total,"[propext, Quot.sound]"
+Bracket.lean,64,public,R2D.Bracket.meet,"[propext, Quot.sound]"
+Bracket.lean,69,public,R2D.Bracket.balanced_match,"[propext, Quot.sound]"
+Bracket.lean,73,public,R2D.Bracket.strict_bracket,"[propext, Quot.sound]"
+Bracket.lean,79,public,R2D.Bracket.finer_bracket,"[propext, Quot.sound]"
+Correspondence.lean,13,public,R2D.Correspondence.same_equation,[]
+Correspondence.lean,16,public,R2D.Correspondence.same_primitive,"[propext, Quot.sound]"
+Correspondence.lean,22,public,R2D.Correspondence.weights_iff_label,"[propext, Quot.sound]"
+Correspondence.lean,29,public,R2D.Correspondence.all_joins_iff_product,"[propext, Classical.choice, Quot.sound]"
+Correspondence.lean,35,public,R2D.Correspondence.finite_join_iff_product,"[propext, Classical.choice, Quot.sound]"
+Correspondence.lean,41,public,R2D.Correspondence.exchanged_row,[]
+Joint.lean,17,public,R2D.Joint.raw_test,"[propext, Quot.sound]"
+Joint.lean,24,public,R2D.Joint.square_injective,"[propext, Quot.sound]"
+Joint.lean,49,public,R2D.Joint.unique_ratio,"[propext, Quot.sound]"
+Joint.lean,54,public,R2D.Joint.adjusted_units,"[propext, Quot.sound]"
+Joint.lean,71,public,R2D.Joint.local_pair,"[propext, Quot.sound]"
+Joint.lean,84,public,R2D.Joint.joint_iff,"[propext, Quot.sound]"
+Joint.lean,95,public,R2D.Joint.factorization,"[propext, Quot.sound]"
+Joint.lean,103,public,R2D.Joint.calibrated_example,[]
+Joint.lean,109,public,R2D.Joint.raw_example,[]
+Joint.lean,113,public,R2D.Joint.one_changed,[]
+Mirror.lean,38,public,R2D.Mirror.reverse,[]
+Mirror.lean,43,public,R2D.Mirror.joined,[propext]
+Mirror.lean,49,public,R2D.Mirror.composed,"[propext, Quot.sound]"
+Mirror.lean,62,public,R2D.Mirror.first_change,"[propext, Quot.sound]"
+Mirror.lean,66,public,R2D.Mirror.second_change,"[propext, Quot.sound]"
+Mirror.lean,71,public,R2D.Mirror.finite_test,[]
+Mirror.lean,79,public,R2D.Mirror.reciprocal_of_test,"[propext, Quot.sound]"
+Mirror.lean,86,public,R2D.Mirror.mirror_inverse,"[propext, Quot.sound]"
+Mirror.lean,101,public,R2D.Mirror.product_cleared,"[propext, Quot.sound]"
+Mirror.lean,107,public,R2D.Mirror.pair_count_kept,"[propext, Quot.sound]"
+Mirror.lean,115,public,R2D.Mirror.pair_count_symmetric,[]
+Mirror.lean,117,public,R2D.Mirror.pair_count_faithful,[propext]
+Mirror.lean,122,public,R2D.Mirror.reciprocal_iff_pair_count,"[propext, Quot.sound]"
+Mirror.lean,127,public,R2D.Mirror.reciprocal_iff_reading,"[propext, Quot.sound]"
+Mirror.lean,135,public,R2D.Mirror.all_changes_iff_product,"[propext, Quot.sound]"
+Mirror.lean,148,public,R2D.Mirror.phase_symmetric,[]
+Mirror.lean,153,public,R2D.Mirror.phase_kept,"[propext, Quot.sound]"
+Mirror.lean,162,public,R2D.Mirror.phase_aliases,"[propext, Quot.sound]"
+Mirror.lean,167,public,R2D.Mirror.nonreciprocal_phase,[propext]
+Mirror.lean,175,public,R2D.Mirror.biased_faithful,[propext]
+Mirror.lean,180,public,R2D.Mirror.biased_kept,"[propext, Quot.sound]"
+Mirror.lean,188,public,R2D.Mirror.biased_asymmetric,[]
+Mirror.lean,192,public,R2D.Mirror.nonreciprocal_bias,[propext]
+Primitive.lean,32,public,R2D.Primitive.blocks_pos,[propext]
+Primitive.lean,35,public,R2D.Primitive.recover_first,[propext]
+Primitive.lean,38,public,R2D.Primitive.recover_second,[propext]
+Primitive.lean,41,public,R2D.Primitive.first_pos,[propext]
+Primitive.lean,44,public,R2D.Primitive.second_pos,[propext]
+Primitive.lean,47,public,R2D.Primitive.scale,[propext]
+Primitive.lean,50,public,R2D.Primitive.primitive,[propext]
+Primitive.lean,55,public,R2D.Primitive.unique,[propext]
+Primitive.lean,64,public,R2D.Primitive.common_left,[propext]
+Primitive.lean,69,public,R2D.Primitive.common_right,[propext]
+Primitive.lean,74,public,R2D.Primitive.extend_profile,[propext]
+Primitive.lean,84,public,R2D.Primitive.common_profile,"[propext, Quot.sound]"
+Primitive.lean,90,public,R2D.Primitive.same_primitive_iff,"[propext, Quot.sound]"
+Primitive.lean,103,public,R2D.Primitive.common_weights_iff,"[propext, Quot.sound]"
+Primitive.lean,121,public,R2D.Primitive.coherent_additive,[propext]
+Primitive.lean,131,public,R2D.Primitive.defect_zero,"[Classical.choice, propext, Quot.sound]"
+Primitive.lean,135,public,R2D.Primitive.defect_unchanged,"[propext, Quot.sound]"
+Primitive.lean,141,public,R2D.Primitive.divides_defect,[propext]
+Primitive.lean,146,public,R2D.Primitive.serial_divides_defect,"[propext, Quot.sound]"
+Primitive.lean,151,public,R2D.Primitive.bounded_if_incoherent,"[propext, Classical.choice, Quot.sound]"
+Primitive.lean,155,public,R2D.Primitive.one_test,"[propext, Classical.choice, Quot.sound]"
+Primitive.lean,167,public,R2D.Primitive.serial_iff,"[propext, Classical.choice, Quot.sound]"
+Primitive.lean,179,public,R2D.Primitive.period_factorization,[propext]
+Primitive.lean,186,public,R2D.Primitive.family_iff,"[propext, Quot.sound]"
+Primitive.lean,200,public,R2D.Primitive.duration_units,[propext]
+Primitive.lean,207,public,R2D.Primitive.coherent_example,[propext]
+Primitive.lean,213,public,R2D.Primitive.false_positive,[propext]
+Primitive.lean,218,public,R2D.Primitive.swapped_example,[propext]
+Rates.lean,36,public,R2D.Rates.refl,[]
+Rates.lean,37,public,R2D.Rates.symm,[]
+Rates.lean,39,public,R2D.Rates.trans,"[propext, Quot.sound]"
+Rates.lean,49,public,R2D.Rates.mul_right,"[propext, Quot.sound]"
+Rates.lean,60,public,R2D.Rates.comm,[propext]
+Rates.lean,63,public,R2D.Rates.assoc,[propext]
+Rates.lean,66,public,R2D.Rates.mul_left,"[propext, Quot.sound]"
+Rates.lean,71,public,R2D.Rates.right_unit,[propext]
+Rates.lean,74,public,R2D.Rates.inverse,[propext]
+Rates.lean,87,public,R2D.Rates.coincidence_iff,"[propext, Quot.sound]"
+Rates.lean,101,public,R2D.Rates.necessary,"[propext, Quot.sound]"
+Rates.lean,108,public,R2D.Rates.anchored,[]
+Rates.lean,111,public,R2D.Rates.coherent_iff,"[propext, Quot.sound]"
+Rates.lean,115,public,R2D.Rates.diagonal,"[propext, Quot.sound]"
+Rates.lean,120,public,R2D.Rates.reversed,"[propext, Quot.sound]"
+Rates.lean,125,public,R2D.Rates.rescale,"[propext, Quot.sound]"
+Rates.lean,131,public,R2D.Rates.relative_unique,"[propext, Quot.sound]"
+Rates.lean,137,public,R2D.Rates.common_factor,"[propext, Quot.sound]"
+Rates.lean,146,public,R2D.Rates.two_ne_one,[]
+Rates.lean,150,public,R2D.Rates.no_absolute_unit,"[propext, Quot.sound]"
+Rates.lean,162,public,R2D.Rates.bad_pairwise,[propext]
+Rates.lean,167,public,R2D.Rates.bad_triangle,[propext]
+Rates.lean,172,public,R2D.Rates.bad_no_calibration,"[propext, Quot.sound]"

@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>Which return completes the passage? · R²D</title>
+<style>
+:root{--navy:#143043;--green:#006052;--rust:#a44223;--dim:#465e69;--line:#c7d3cf;--paper:#faf8f2;--white:#fffef9;--shade:#e7efeb;--alert:#f7e9df}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--navy);margin:0;font:16px/1.45 Lato,system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1050px,94%);margin:auto;padding:14px 0}
+header,footer,.setup,.group,.reading,.actions,.section,.key,.start,.labels{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:10px;border-bottom:1px solid var(--green);color:var(--green)}
+.tag,header{font-size:11px;text-transform:uppercase;font-weight:750;letter-spacing:.11em}
+header b{font:bold 24px/1 Georgia,serif;text-transform:none;letter-spacing:0}
+h1,h2,p{margin:0}
+h1,h2,.math,.formula,select{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(32px,4.3vw,47px);letter-spacing:-.035em;margin:15px 0 6px}
+h2{font-size:clamp(22px,2.4vw,26px);letter-spacing:-.025em}
+p,footer,.tag,.key,.labels{color:var(--dim)}
+i{font-family:Georgia,"Times New Roman",serif}
+sub,sup{font-size:.7em;line-height:0}
+button,select{color:var(--green);background:var(--white);border:1px solid #95aca6;border-radius:5px;cursor:pointer}
+button{font:650 14px/1.3 Lato,system-ui,sans-serif;padding:10px 14px;min-height:40px}
+button:hover,select:hover{background:var(--shade)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+button:disabled{opacity:.57;cursor:default}
+.primary{background:var(--green);color:white;border-color:var(--green)}
+.primary:hover{background:#004d43}
+.primary:disabled{opacity:.85}
+select{font-size:19px;min-width:63px;padding:5px 6px;min-height:36px}
+.setup,.group,.actions,.section,.key{flex-wrap:wrap}
+.setup{margin-top:17px;gap:14px;padding:13px 18px;background:var(--navy);color:white;border-radius:6px}
+.setup .tag{color:#c6e5de}
+.setup .math{font-size:22px;white-space:nowrap}
+.group{justify-content:flex-start;gap:10px 17px}
+.group label{display:flex;align-items:center;gap:6px}
+.group i{font-size:19px}
+.section{margin:17px 0 9px;gap:7px}
+.key{font-size:13px;justify-content:flex-start}
+.key span{display:inline-flex;gap:6px;align-items:center}
+.key span:before{content:"";display:block;width:19px;height:7px;background:var(--dim);border-radius:1px}
+.key span+span:before{background:repeating-linear-gradient(120deg,var(--dim) 0 2px,transparent 2px 4px)}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.panel{--accent:var(--green);background:var(--white);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:6px;padding:13px 18px;min-width:0}
+.panel+.panel{--accent:var(--rust)}
+.start b{font-weight:650;color:var(--accent)}
+.start i{font-size:20px;color:var(--navy)}
+.start label{font-size:14px;color:var(--dim);display:flex;align-items:center;gap:7px}
+.formula{font-size:clamp(21px,2.7vw,29px);margin:10px 0 9px;color:var(--accent)}
+.track{background:#e2e9e6;display:flex;height:12px;border-right:2px solid var(--navy)}
+.track span:first-child{background:var(--accent)}
+.track span+span{background:repeating-linear-gradient(120deg,var(--accent) 0 2px,transparent 2px 4px)}
+.labels{font-size:12px;margin:2px 0 10px}
+.reading{border-top:1px solid var(--line);padding-top:10px;gap:8px}
+.reading .tag{display:block;font-size:10px;letter-spacing:.085em;margin-bottom:3px}
+.reading>div+div{text-align:right}
+.mark{display:inline-flex;gap:7px;align-items:center}
+.mark:before{content:"";width:14px;height:14px;border:2px solid var(--dim);border-radius:50%;background:radial-gradient(circle at 50% 12%,var(--navy) 2px,transparent 3px)}
+.flag{font-weight:700;color:var(--dim)}
+.flag.done{color:var(--green)}
+.actions{gap:10px 14px;margin:14px 0}
+.slide{flex:1;min-width:200px;display:flex;align-items:center;gap:13px}
+.slide label{white-space:nowrap;font-size:14px}
+.slide b{font-size:19px;font-weight:600;color:var(--green)}
+input{accent-color:var(--green);cursor:pointer}
+input[type=range]{min-width:95px;flex:1;margin:0;min-height:32px}
+.outcome{border-left:4px solid var(--green);background:var(--shade);padding:13px 17px;border-radius:0 6px 6px 0}
+.outcome h2{color:var(--green)}
+.outcome p{color:var(--navy);font-size:15px;margin-top:3px}
+.note{font-size:14px;margin:10px 0}
+.cuts{border-top:1px solid var(--line);margin-top:16px}
+.switch{font-size:14px;display:flex;align-items:center;gap:6px}
+.switch input{width:17px;height:17px;margin:0}
+.cutline{display:flex;gap:3px;margin:12px 0 7px}
+.cutline span{flex:1;height:11px;border-radius:2px;background:#d1d9d6;min-width:0}
+.cutline .chosen{background:var(--green)}
+.cutline .last{background:var(--rust)}
+.cutSummary{font-size:14px}
+.cutSummary b{color:var(--green)}
+.records{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
+.records th,.records td{padding:7px 10px;border-bottom:1px solid var(--line)}
+.records thead th{font-size:12px;color:var(--dim);font-weight:650;background:var(--shade)}
+.records tbody th{font-weight:500}
+.records tr>:last-child{text-align:right}
+.records td{font-variant-numeric:tabular-nums;color:var(--green);font-weight:700}
+.records tr>:nth-child(2){text-align:center}
+footer{border-top:1px solid var(--line);margin-top:16px;padding-top:9px;font-size:12px;flex-wrap:wrap;gap:4px}
+@media(max-width:800px){
+ .setup{padding:12px 13px;gap:8px 12px}
+ .group{gap:8px 12px}.panel{padding:11px 13px}.reading{font-size:14px}
+ .slide{flex-basis:100%}.actions{justify-content:flex-start;gap:6px 10px}
+ .start b{font-size:15px}.start label{font-size:13px}
+}
+@media(max-width:660px){
+ main{width:92%;padding-top:11px}header{font-size:10px}
+ body{font-size:15px}.setup{margin-top:12px}.setup .math{font-size:20px}
+ .panels{grid-template-columns:1fr;gap:9px}.panel{padding:9px 13px}
+ .formula{margin:3px 0 6px;font-size:23px}
+ .labels{margin-bottom:4px}.track{height:9px}
+ .reading{padding-top:6px}
+ .section{margin:13px 0 7px}
+ .actions{margin:10px 0}
+ .outcome{padding:11px 12px}.outcome p{font-size:14px}
+ .cutline{gap:2px}.cuts{margin-top:12px}
+ .group .tag{width:100%}
+ .setup{align-items:flex-end}
+ .slide label{font-size:13px}
+ .slide b{font-size:16px}
+}
+@media(max-width:415px){
+ .setup{padding:9px 12px}.group{gap:5px 9px}.setup .math{font-size:18px}
+ select{min-width:52px;padding:4px;font-size:18px}
+ .group .tag{width:auto}.group{width:100%;justify-content:space-between}
+ .cutline{gap:1px}.reading .tag{font-size:9.5px}.actions button{padding:8px 11px;font-size:13px}
+ .slide{gap:7px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>R²D</b><span>Recurrence and replacement</span></header>
+<h1>Which return completes the passage?</h1>
+<p>A local cycle ends at the same mark each time. The enclosing comparison asks whether a specified number of returns has been reached.</p>
+<div class="setup">
+  <div class="group">
+    <span class="tag">Enclosing count</span>
+    <label>Group size <i>b</i><select id="b" aria-label="Group size b"><option>2</option><option selected>3</option><option>4</option></select></label>
+    <label>Levels <i>k</i><select id="k" aria-label="Levels k"><option>1</option><option selected>2</option><option>3</option></select></label>
+  </div>
+  <span class="math"><i>B</i> = <i>b</i><sup>k</sup> = <span id="power"></span></span>
+  <button id="defaults" type="button">Reset example</button>
+</div>
+<div class="section">
+  <h2>Two histories, one continuation</h2>
+  <div class="key" aria-hidden="true"><span>Starting count</span><span>Added to both</span></div>
+</div>
+<div class="panels">
+  <section class="panel" aria-label="First history">
+    <div class="start"><b>First history</b><label>Start <i>i</i><select id="i" aria-label="First starting count i"></select></label></div>
+    <div class="formula" id="first"></div>
+    <div class="track" aria-hidden="true"><span id="base1"></span><span id="added1"></span></div>
+    <div class="labels"><span>0</span><span id="end1"></span></div>
+    <div class="reading">
+      <div><span class="tag">Local mark</span><span class="mark">Home</span></div>
+      <div><span class="tag">Enclosing completion</span><span class="flag" id="top1"></span></div>
+    </div>
+  </section>
+  <section class="panel" aria-label="Second history">
+    <div class="start"><b>Second history</b><label>Start <i>j</i><select id="j" aria-label="Second starting count j"></select></label></div>
+    <div class="formula" id="second"></div>
+    <div class="track" aria-hidden="true"><span id="base2"></span><span id="added2"></span></div>
+    <div class="labels"><span>0</span><span id="end2"></span></div>
+    <div class="reading">
+      <div><span class="tag">Local mark</span><span class="mark">Home</span></div>
+      <div><span class="tag">Enclosing completion</span><span class="flag" id="top2"></span></div>
+    </div>
+  </section>
+</div>
+<div class="actions">
+  <div class="slide">
+    <label for="extra">Added returns <b id="number"></b></label>
+    <input id="extra" type="range" min="0" step="1" max="4" value="0">
+  </div>
+  <button class="primary" type="button" id="finish">Add 4 to both</button>
+  <button type="button" id="back">Back to starts</button>
+</div>
+<div class="outcome" role="status" aria-atomic="true">
+  <h2 id="title"></h2>
+  <p id="answer"></p>
+</div>
+<p class="note">The arithmetic above shows the tally used in this demonstration. The local mark alone always says “Home.” Even the enclosing yes or no can agree at two starting points whose later answers differ.</p>
+<section class="cuts">
+  <div class="section">
+    <h2>Which starting points are allowed?</h2>
+    <label class="switch"><input id="restrict" type="checkbox">Use only the highlighted starts</label>
+  </div>
+  <p class="cutSummary">A cut is a place where the comparison can begin. With two permitted cuts per level, each of the <i>k</i> base-<i>b</i> digits can be 0 or 1. Include the endpoint <i>B</i> as well.</p>
+  <div class="cutline" id="cuts" aria-hidden="true"></div>
+  <p class="cutSummary" id="list"></p>
+  <p class="note" id="count"></p>
+  <p class="note">This restriction changes the possible starts. Every shared continuation up to the first completion remains available. For any <i>i</i> &lt; <i>j</i>, adding <i>B</i> − <i>j</i> to both gives different enclosing answers.</p>
+</section>
+<section class="cuts" aria-labelledby="recordHeading">
+  <div class="section"><h2 id="recordHeading">How many states must a counter retain?</h2></div>
+  <p class="note">Now restrict when the question is asked. The counter updates after every return. At the same allowed positions in every group of <i>B</i>, it must answer “Has any group finished yet?” The reader receives only the current state, with no position supplied.</p>
+  <table class="records">
+    <thead><tr><th scope="col">When asked</th><th scope="col">Last “no”</th><th scope="col">Minimum states</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Whole group boundaries</th><td>0</td><td>2</td></tr>
+      <tr><th scope="row">Two offsets per level</th><td id="lastNo"></td><td id="fewStates"></td></tr>
+      <tr><th scope="row">Every cut</th><td id="finalOffset"></td><td id="allStates"></td></tr>
+    </tbody>
+  </table>
+  <p class="note" id="stable" aria-live="polite"></p>
+  <p class="note">Why this many? If a state repeats by the last “no,” the counter cycles forever and eventually gives that “no” at the same offset in a later group. One extra state lets it answer “yes” permanently.</p>
+</section>
+<noscript>This demonstration requires JavaScript. At nine returns, starting from two and five and adding four to each gives six and nine. Only the second history has completed.</noscript>
+<footer><span>R²D · A finite comparison of returns</span><span>Copyright © 2026 Josh E. Baker. All rights reserved.</span></footer>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const slider=get('extra');
+const rise=(b,k)=>b**k;
+function starts(b,k){
+  let cuts=[0];
+  for(let r=0;r<k;r++)cuts=cuts.concat(cuts.map(x=>x+b**r));
+  return cuts.concat(rise(b,k));
+}
+function inspect(B,i,j,t){
+  const left=i+t,right=j+t;
+  return {left,right,leftDone:left>=B,rightDone:right>=B,remaining:B-right};
+}
+function values(){return ['b','k','i','j','extra'].map(id=>Number(get(id).value))}
+function render(){
+  const [b,k,i,j,t]=values(),B=rise(b,k);
+  const {left,right,leftDone,rightDone,remaining}=inspect(B,i,j,t);
+  const set=(id,v)=>{get(id).textContent=String(v)};
+  set('first',i+' + '+t+' = '+left);
+  set('second',j+' + '+t+' = '+right);
+  for(const [h,start,done] of [[1,i,leftDone],[2,j,rightDone]]){
+    get('base'+h).style.width=100*start/B+'%';
+    get('added'+h).style.width=100*t/B+'%';
+    set('end'+h,'Finish at '+B);
+    set('top'+h,done?'Yes · 1':'No · 0');
+    get('top'+h).className='flag'+(done?' done':'');
+  }
+  set('number',t+' / '+(B-j));
+  slider.setAttribute('aria-valuetext',t+' of '+(B-j)+' additional returns');
+  get('finish').disabled=rightDone;
+  get('back').disabled=t===0;
+  set('finish',rightDone?'Second at finish':'Add '+remaining+' to both');
+  set('title',rightDone?'Same local mark, different enclosing answers':'The two enclosing answers still agree');
+  const totals='The histories now have '+left+' and '+right+' returns. ';
+  set('answer',totals+(rightDone?
+    (j===B?'The second history started at the first completion. No extra return was needed.':
+      'Adding '+B+' − '+j+' = '+t+' to both brings only the second to '+B+'.'):
+    'Add '+remaining+' more to both. The second will reach '+B+' while the first will reach '+(i+B-j)+'.'));
+}
+function options(id,items,value){
+  const field=get(id);
+  field.innerHTML=items.map(n=>'<option value="'+n+'">'+n+'</option>').join('');
+  field.value=String(value);
+}
+function update(choice){
+  const [b,k,oldI,oldJ]=values(),B=rise(b,k),subset=starts(b,k);
+  const restricted=get('restrict').checked;
+  const permitted=restricted?subset:Array.from({length:B+1},(_,i)=>i);
+  let i=oldI,j=oldJ;
+  if(choice==='j'){
+    if(i>=j)i=permitted[permitted.indexOf(j)-1];
+  }else if(choice==='i'){
+    if(j<=i)j=permitted[permitted.indexOf(i)+1];
+  }else if(choice==='defaults'||!permitted.includes(i)||!permitted.includes(j)||i>=j){
+    i=permitted[Math.floor((permitted.length-1)/4)];
+    j=permitted[Math.floor((permitted.length-1)*.6)];
+    if(j<=i)j=permitted[permitted.indexOf(i)+1];
+  }
+  options('i',permitted.slice(0,-1),i);
+  options('j',permitted.slice(1),j);
+  slider.max=String(B-j);
+  slider.disabled=j===B;
+  slider.value='0';
+  get('power').innerHTML=b+'<sup>'+k+'</sup> = '+B;
+  get('cuts').innerHTML=Array.from({length:B+1},(_,n)=>'<span class="'+(n===B?'last':subset.includes(n)?'chosen':'')+'"></span>').join('');
+  get('list').innerHTML='<b>Highlighted starts</b> &nbsp;'+subset.join(', ')+'.';
+  get('count').textContent='All cuts give B + 1 = '+(B+1)+' starting points. Two permitted cuts per level give 2ᵏ + 1 = '+subset.length+'. '+(restricted?'The selectors use the highlighted starts.':'The selectors use every cut.');
+  const M=(B-1)/(b-1);
+  get('lastNo').textContent=String(M);
+  get('fewStates').textContent='M + 2 = '+(M+2);
+  get('finalOffset').textContent=String(B-1);
+  get('allStates').textContent='B + 1 = '+(B+1);
+  get('stable').textContent='With two offsets per level, the last “no” is at M = (B − 1) / (b − 1) = '+M+'. The counter can stop advancing at M + 1 = '+(M+1)+'. '+
+    (M+1===B?'Here that coincides with the first finish.':'The first group still finishes at '+B+'. The next question comes only at that finish.');
+  render();
+}
+function restore(){
+  get('b').value='3';
+  get('k').value='2';
+  get('restrict').checked=false;
+  update('defaults');
+}
+for(const id of ['i','j','b','k','restrict'])get(id).addEventListener('change',()=>update(id));
+slider.addEventListener('input',render);
+get('finish').addEventListener('click',()=>{slider.value=slider.max;render()});
+get('back').addEventListener('click',()=>{slider.value='0';render()});
+get('defaults').addEventListener('click',restore);
+restore();
+</script>
+</body>
+</html>

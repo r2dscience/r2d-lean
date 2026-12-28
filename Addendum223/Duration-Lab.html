@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>Which counts went together? · R²D</title>
+<style>
+:root{--navy:#143043;--green:#006052;--rust:#a44223;--dim:#465e69;--line:#ccd4d1;--paper:#faf8f2;--white:#fffef9;--shade:#eaf0ec;--gap:#ead9b2}
+*{box-sizing:border-box}
+body{margin:0;color:var(--navy);background:var(--paper);font:16px/1.5 Lato,system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1290px,95%);margin:0 auto;padding:13px 1.5% 19px}
+header,footer,.hero,.line,.legend,.controls,.ref,.cardhead,.knots,.keys{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{padding:0 0 10px;border-bottom:1px solid var(--green);color:var(--green)}
+.tag,header,.kicker,.label{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.13em}
+header b{font: bold 24px/1 Georgia,serif;letter-spacing:0}header span:first-child{display:flex;align-items:center;gap:14px}
+header span:last-child{color:var(--dim)}
+h1,h2,h3,h4,p,figure,fieldset{margin:0}
+h1,h2,h3,.formula,.readout,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.025em;line-height:1.15}
+h1{font-size:clamp(33px,4.35vw,54px);margin-bottom:5px}
+h2{font-size:clamp(23px,2.3vw,30px)}h3{font-size:23px}
+.hero{padding:16px 0 20px;align-items:flex-end}
+.hero p,p.note,footer{color:var(--dim)}
+.hero p{font-size:17px;max-width:770px;line-height:1.45}
+fieldset{padding:0;border:0;flex:none}
+legend{padding:0;margin:0 0 6px;color:var(--green)}
+i,var{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+sup,sub{font-size:.7em;line-height:0}
+.levels{display:flex;border:1px solid #8daaa2;overflow:hidden;border-radius:6px}
+.levels label{position:relative;cursor:pointer}
+.levels label+label{border-left:1px solid #8daaa2}
+.levels input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+.levels span{display:block;padding:6px 16px;min-width:43px;color:var(--green);background:var(--white);font-size:17px;font-weight:650;text-align:center}
+.levels label:hover span,button:hover{background:#dfece8}
+.levels input:checked+span,button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.levels input:focus-visible+span{outline:3px solid #d88b28;outline-offset:-3px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.summary{display:grid;grid-template-columns:1.14fr 1fr 1fr;gap:0;background:var(--navy);color:white;padding:13px 0;border-radius:6px}
+.summary>div{padding:0 20px}
+.summary>div+div{border-left:1px solid #617886}
+.summary .label{color:#c2e3d8;letter-spacing:.09em}
+.readout{display:block;font-size:clamp(23px,2.3vw,29px);margin-top:2px}
+.split{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(420px,1fr);gap:clamp(16px,2.3vw,34px);margin-top:23px}
+.chart{min-width:0}
+.legend{justify-content:flex-start;gap:12px 17px;margin:9px 0 0;font-size:13px;flex-wrap:wrap}
+.legend span,.keys span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.swatch{width:24px;display:inline-block;border-top:3px solid var(--green)}
+.swatch.b{border-top:3px dashed var(--rust)}
+.swatch.fill{height:11px;width:17px;background:var(--gap);border:1px solid #bba87d}
+#g{display:block;width:100%;height:auto;cursor:crosshair;touch-action:pan-y;overflow:visible;user-select:none;-webkit-user-select:none}
+#g text{font:13px Lato,system-ui,sans-serif;fill:var(--dim);font-variant-numeric:tabular-nums}
+#g .axis{font:italic 16px Georgia,serif;fill:var(--navy)}
+.refs{padding:10px 14px 11px;background:var(--shade);border-radius:6px}
+.ref{align-items:baseline;flex-wrap:wrap;gap:3px 12px}
+.ref label{color:var(--navy);font-size:14px;font-weight:650}
+.ref .formula{font-size:18px}
+.ref #r{font-size:20px;color:var(--green);font-weight:bold}
+.knots{gap:7px;align-items:center;justify-content:flex-start}
+.controls{gap:10px;flex-wrap:wrap}
+.knots span{font-size:13px;color:var(--dim)}
+input[type=range]{display:block;width:100%;margin:4px 0 7px;accent-color:var(--green);min-height:25px;cursor:ew-resize}
+button{background:var(--white);color:var(--green);min-width:48px;min-height:33px;font:600 14px Lato,system-ui,sans-serif;border:1px solid #8daaa2;border-radius:5px;padding:4px 9px;cursor:pointer}
+#gap{font-weight:750;white-space:nowrap;font-size:14px}
+.note{font-size:14px;line-height:1.45}
+.chart p.note{margin-top:9px;min-height:2.9em}
+.history{min-width:0}
+.history>h2{margin-bottom:8px}
+.card{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:5px;margin-top:12px;padding:11px 13px 7px}
+.card.a{--accent:var(--green)}.card.b{--accent:var(--rust)}
+.cardhead{color:var(--accent);flex-wrap:wrap;gap:6px 8px}
+.cardhead h3{font-size:22px}
+.cardhead .big{font-size:25px}
+.keys{font-size:13px;color:var(--dim);gap:4px 8px;margin:4px 0}
+.keys .formula{font-size:16px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px}
+th,td{padding:5px 0 5px 3px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{padding-left:0;text-align:left;width:19%}
+th{font-weight:500;color:var(--dim)}thead th{font-size:16px}
+thead th:first-child{font-size:14px}tbody{border-top:1px solid var(--line)}
+tfoot{border-top:1px solid var(--line);font-weight:700}tfoot th{color:var(--navy);font-weight:700}
+td:last-child,th:last-child{color:var(--accent)}
+#explain{display:grid;grid-template-columns:1fr 1.1fr;gap:12px 32px;border-top:1px solid #a3b7b2;margin-top:19px;padding-top:18px}
+#explain h2{margin:0 0 8px}
+#explain p{color:var(--dim);font-size:15px;max-width:65ch}
+#explain .formula{font-size:clamp(20px,2.1vw,26px);margin:12px 0;line-height:1.32;letter-spacing:0}
+#answer{color:var(--green);font-weight:700;white-space:nowrap}
+details{margin:15px 0 6px;border-top:1px solid var(--line);font-size:15px}
+summary{padding:12px 0;color:var(--green);font-weight:700;cursor:pointer}
+details p{max-width:94ch;margin:0 0 10px;color:var(--dim)}
+details .formula{font-size:21px;color:var(--navy);display:block;margin-bottom:10px;line-height:1.35}
+footer{padding:10px 0 0;border-top:1px solid var(--line);font-size:12px;flex-wrap:wrap}
+@media(max-width:1030px){
+  .split{grid-template-columns:minmax(0,1.1fr) minmax(384px,1fr)}
+  .hero p{font-size:16px}.summary>div{padding:0 13px}.summary .label{font-size:10px}
+  .card{padding:10px 10px 6px}table{font-size:13px}.legend{font-size:12px;gap:8px}
+  .knots span{display:none}.refs{padding:9px 11px}.ref .formula{font-size:17px}
+}
+@media(max-width:860px){
+  main{width:min(94%,740px);padding:13px 0}
+  .split{display:block}.history{margin-top:15px}.hero{align-items:flex-start;flex-direction:column;gap:12px}
+  .hero fieldset{width:100%;min-width:0}.hero .levels{display:inline-flex}.hero legend{float:left;line-height:38px;margin:0 12px 0 0}
+  .hero p{font-size:16px}.card{padding:11px 13px 7px}.knots span{display:inline}
+  .legend{font-size:13px;gap:9px 14px}.chart p.note{min-height:0}.summary{padding:11px 0}
+  .summary>div{padding:0 11px}.summary .label{font-size:10px;letter-spacing:.05em}
+  table{font-size:15px}.readout{font-size:23px}.split{margin-top:17px}
+  #explain{grid-template-columns:1fr;gap:16px}
+}
+@media(max-width:570px){
+  header{font-size:10px;letter-spacing:.08em}.tag{font-size:10px}.hero{padding:14px 0}
+  header span:first-child{gap:9px}header b{font-size:21px}
+  .levels span{padding:5px 13px}.controls{gap:8px}.knots span{display:none}
+  .summary{grid-template-columns:1fr 1fr;gap:9px 0;padding:10px 0}
+  .summary>div:first-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #5a7580;padding-bottom:8px}
+  .summary>div:nth-child(2){border-left:0}
+  .summary .label{font-size:10px}.summary>div:first-child .readout{font-size:20px}
+  .hero p{font-size:15px}
+  .legend{gap:7px 11px;font-size:12px}.swatch{width:19px}
+  .ref .formula{font-size:16px}.ref #r{font-size:18px}.ref label{font-size:13px}
+  .card{padding:10px 10px 6px}.cardhead h3{font-size:20px}.cardhead .big{font-size:22px}
+  table{font-size:13px}.keys{font-size:12px}.keys .formula{font-size:15px}
+  .note{font-size:13px}#gap{font-size:13px}
+  .knots{gap:4px}button{min-width:42px}
+  footer{gap:5px}
+}
+@media(max-width:380px){
+  header span:last-child{display:none}.levels span{min-width:37px;padding:5px 9px}
+  .hero legend{margin-right:8px}.label{letter-spacing:0}
+  .card{padding:8px 6px 5px}table{font-size:11.5px}
+  .summary>div{padding:0 8px}.summary .label{font-size:9px}
+  .legend{font-size:11px;gap:6px 9px}.readout{font-size:20px}
+  .knots button{min-width:39px;font-size:13px;padding:4px 7px}
+}
+@media print{
+ main{width:100%;padding:0}body{background:white;print-color-adjust:exact}
+ .split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ .refs input,.controls .knots,.hero fieldset{display:none}.card,figure,#explain{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span><b>R²D</b> Duration</span><span>Changes of temporal reference</span></header>
+<div class="hero">
+  <div><h1>Which counts went together?</h1>
+  <p>Two histories have the same endpoint totals. Change the reference and watch what survives when each pair is counted separately.</p></div>
+  <fieldset><legend class="tag">Choose <i>k</i></legend><div class="levels">
+    <label><input type="radio" name="k" value="2" checked><span>2</span></label>
+    <label><input type="radio" name="k" value="3"><span>3</span></label>
+    <label><input type="radio" name="k" value="4"><span>4</span></label>
+    <label><input type="radio" name="k" value="5"><span>5</span></label>
+  </div></fieldset>
+</div>
+<section class="summary" aria-label="Endpoint readings shared by both histories">
+  <div><div class="label">Shared totals</div><div class="readout"><i>P</i> = <i>Q</i> = <span id="pq">5</span></div></div>
+  <div><div class="label">Endpoint time</div><div class="readout"><i>T</i> = <span id="time">5</span></div></div>
+  <div><div class="label">Displacement</div><div class="readout"><i>X</i> = <span id="space">0</span></div></div>
+</section>
+<div class="split">
+  <section class="chart" aria-labelledby="charttitle">
+    <h2 id="charttitle">What one reference resolves</h2>
+    <div class="legend"><span><i class="swatch"></i>History A</span><span><i class="swatch b"></i>History B</span><span><i class="swatch fill"></i>Difference</span></div>
+    <figure>
+      <svg id="g" viewBox="0 0 560 296" role="img" aria-labelledby="charttitle plotdesc"></svg>
+      <figcaption id="plotdesc" class="note">The height <i>K</i> is the sum of the smaller count in each pair. The horizontal axis uses equal steps in ln <i>r</i>.</figcaption>
+    </figure>
+    <div class="refs">
+      <div class="ref">
+        <label for="reference">Reference <span class="formula"><i>r</i> = <i>k</i><sup><i>t</i></sup> = <output id="r" for="reference">1</output></span></label>
+        <span class="formula"><i>t</i> = <span id="exponent">0</span></span>
+      </div>
+      <input type="range" id="reference" min="-150" max="150" step="1" value="0" aria-label="Reference exponent t, with r equal to k to the power t">
+      <div class="controls">
+        <div class="knots"><span>Jump to</span>
+          <button type="button" data-t="-100" aria-pressed="false">1/<i>k</i></button>
+          <button type="button" data-t="0" aria-pressed="true">1</button>
+          <button type="button" data-t="100" aria-pressed="false"><i>k</i></button>
+        </div>
+        <div id="gap" aria-live="polite"></div>
+      </div>
+    </div>
+    <p id="state" class="note"></p>
+  </section>
+  <section class="history" aria-labelledby="recordtitle">
+    <h2 id="recordtitle">What the two histories carry</h2>
+    <p class="note">Each row is one segment. The last line adds their readings.</p>
+    <div class="card a">
+      <div class="cardhead"><h3>A · Like with like</h3><span class="big" id="da"></span></div>
+      <div class="keys"><span>Duration by segment</span><span class="formula" id="sa"></span></div>
+      <table id="ta" aria-label="History A, counts and readings"></table>
+    </div>
+    <div class="card b">
+      <div class="cardhead"><h3>B · Partners exchanged</h3><span class="big" id="db"></span></div>
+      <div class="keys"><span>Duration by segment</span><span class="formula" id="sb"></span></div>
+      <table id="tb" aria-label="History B, counts and readings"></table>
+    </div>
+    <p class="note" style="margin-top:10px">Each duration is √(<i>pq</i>). Changing the reference divides one count by <i>r</i> and multiplies its partner by <i>r</i>, preserving their product. Totals use unrounded entries.</p>
+  </section>
+</div>
+<section id="explain">
+  <div>
+    <h2>Why the endpoint agrees</h2>
+    <div class="formula"><i>T</i> = (<i>P</i>/<i>r</i> + <i>Qr</i>)/2 &nbsp; <i>X</i> = (<i>Qr</i> − <i>P</i>/<i>r</i>)/2</div>
+    <p>Both histories give the same time and displacement at every common reference. Their internal pairings differ. Adding √(<i>pq</i>) at each segment preserves the consequence of that difference.</p>
+  </div>
+  <div>
+    <h2>Why the shaded area matters</h2>
+    <div class="formula">½ ∫ (<i>K</i><sub>A</sub> − <i>K</i><sub>B</sub>) d ln <i>r</i> <span id="answer"></span></div>
+    <p id="areaText"></p>
+  </div>
+</section>
+<details>
+  <summary>How to read the curves and calculate their area</summary>
+  <p>Choose the same <i>r</i> for both histories. Inside each segment the resolved opposing counts are <i>p</i>/<i>r</i> and <i>qr</i>. Their half sum is <i>T</i><sub>i</sub>. Their signed half difference is <i>X</i><sub>i</sub>, with the second count taken first. The smaller count is <i>K</i><sub>i</sub>.</p>
+  <span class="formula"><i>K</i>(<i>r</i>) = ∑ min(<i>p</i><sub>i</sub>/<i>r</i>, <i>q</i><sub>i</sub><i>r</i>) = <i>T</i> − ∑ |<i>X</i><sub>i</sub>|</span>
+  <p>Taking the absolute value before adding retains opposed displacements that would cancel at the endpoints. The curves agree whenever <i>r</i> ≤ 1/<i>k</i> or <i>r</i> ≥ <i>k</i>. Only between those limits do the two segments of history B have opposite signs of displacement.</p>
+  <p>For any positive pair, the smaller count is <i>qr</i> up to <i>r</i> = √(<i>p</i>/<i>q</i>), then <i>p</i>/<i>r</i> thereafter. Integrating each branch with respect to ln <i>r</i> gives √(<i>pq</i>) on that branch. Consequently, integrating the whole profile over every positive reference gives twice the sum of the segment durations.</p>
+  <p>The graph shows a finite range containing the entire difference. The two omitted tails cancel in the subtraction. The displayed area uses the exact formula. The axis is marked in <i>r</i> on a natural logarithmic scale. Its width in log units changes with <i>k</i>.</p>
+</details>
+<noscript>This comparison needs JavaScript. For k = 2 the common endpoint totals are both five. The two durations are five and four.</noscript>
+<footer><span>R²D · A comparison of complementary counts</span><span>Copyright © 2026 Josh E. Baker. All rights reserved.</span></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const slider=el('reference'), graph=el('g');
+const snaps=Array.from(document.querySelectorAll('button[data-t]'));
+const levels=Array.from(document.querySelectorAll('input[name=k]'));
+const teal='#006052', rust='#a44223', navy='#143043';
+const fmt=(x,digits=2)=>Number(x.toFixed(digits)).toString().replace('-','−');
+function resolve(p,q,r){
+  const u=p/r,v=q*r;
+  return {p,q,u,v,T:(u+v)/2,X:(v-u)/2,K:Math.min(u,v),D:Math.sqrt(p*q)};
+}
+function historyFor(k,r,b){
+  const a=k*k;
+  const parts=b?[resolve(a,1,r),resolve(1,a,r)]:[resolve(a,a,r),resolve(1,1,r)];
+  const totals={};
+  for(const key of Object.keys(parts[0]))totals[key]=parts[0][key]+parts[1][key];
+  return {parts,totals};
+}
+function profile(k,t) {
+  const r=k**t;
+  return {k,t,r,A:historyFor(k,r,false),B:historyFor(k,r,true)};
+}
+function ordinate(k,t,b){
+  const r=k**t;
+  return b?Math.min(k*k/r,r)+Math.min(1/r,k*k*r):(k*k+1)*Math.min(1/r,r);
+}
+function table(h){
+  const header='<thead><tr><th scope="col">(<i>p</i>, <i>q</i>)</th><th scope="col"><i>p</i>/<i>r</i></th><th scope="col"><i>qr</i></th><th scope="col"><i>T</i><sub>i</sub></th><th scope="col"><i>X</i><sub>i</sub></th><th scope="col"><i>K</i><sub>i</sub></th></tr></thead>';
+  const row=(a,l)=>'<tr><th scope="row">'+l+'</th>'+['u','v','T','X','K'].map(key=>'<td>'+fmt(a[key])+'</td>').join('')+'</tr>';
+  return header+'<tbody>'+h.parts.map(z=>row(z,'('+z.p+', '+z.q+')')).join('')+'</tbody><tfoot>'+row(h.totals,'Sum')+'</tfoot>';
+}
+function draw(h){
+  const k=h.k, peak=k*k+1;
+  const w=Math.max(285,Math.min(760,Math.round(graph.getBoundingClientRect().width||560)));
+  const ht=Math.round(Math.max(232,Math.min(309,w*.48)));
+  const left=36,right=w-20,top=27,base=ht-34;
+  const x=t=>left+(t+1.5)*(right-left)/3;
+  const y=v=>base-v*(base-top)/peak;
+  graph.setAttribute('viewBox','0 0 '+w+' '+ht);
+  const line=(a,b,c,d,s,dash='')=>'<path d="M'+a+' '+b+'L'+c+' '+d+'" fill="none" stroke="'+s+'" stroke-width="1" stroke-dasharray="'+dash+'"/>';
+  const label=(a,b,l,anchor='middle',cl='')=>'<text x="'+a+'" y="'+b+'" text-anchor="'+anchor+'" class="'+cl+'">'+l+'</text>';
+  let out='';
+  const inc=({2:1,3:2,4:4,5:5})[k];
+  let ticks=[];
+  for(let i=0;i<peak;i+=inc)if(i===0||peak-i>=inc*.7)ticks.push(i);
+  ticks.push(peak);
+  for(const v of ticks){
+    out+=line(left,y(v),right,y(v),v===0?'#94a9ad':'#d6ded9');
+    out+=label(left-7,y(v)+4,v,'end');
+  }
+  out+=label(left-7,14,'K','end','axis')+label(right,ht-9,'r','middle','axis');
+  for(const t of [-1,0,1]){
+    out+=line(x(t),top,x(t),base,'#9caeaa','3 4');
+    out+=label(x(t),ht-9,t===0?'1':t===1?String(k):'1/'+k);
+  }
+  const coord=(t,b)=>x(t).toFixed(2)+','+y(ordinate(k,t,b)).toFixed(2);
+  const path=(lo,hi,b)=>Array.from({length:Math.abs(hi-lo)+1},(_,i)=>coord((lo+Math.sign(hi-lo)*i)/100,b)).join(' ');
+  out+='<polygon points="'+path(-100,100,false)+' '+path(100,-100,true)+'" fill="#ead9b2" opacity=".78"/>';
+  out+='<polyline points="'+path(-150,150,false)+'" fill="none" stroke="'+teal+'" stroke-width="3.2" stroke-linejoin="round"/>';
+  out+='<polyline points="'+path(-150,150,true)+'" fill="none" stroke="'+rust+'" stroke-width="3.2" stroke-dasharray="7 5" stroke-linejoin="round"/>';
+  const xx=x(h.t), yA=y(h.A.totals.K), yB=y(h.B.totals.K);
+  out+=line(xx,top-9,xx,base+5,navy,'3 3');
+  if(yB-yA>12)out+='<path d="M'+xx+' '+yA+'V'+yB+'" stroke="'+navy+'" stroke-width="2"/>';
+  const dot=(y0,color,rr)=>'<circle cx="'+xx+'" cy="'+y0+'" r="'+rr+'" stroke="white" stroke-width="1.7" fill="'+color+'"/>';
+  out+=dot(yA,teal,6.4)+dot(yB,rust,yB-yA<10?3.6:5.8);
+  graph.innerHTML=out;
+  graph.setAttribute('aria-label','At reference '+fmt(h.r,3)+', K for A is '+fmt(h.A.totals.K)+' and K for B is '+fmt(h.B.totals.K)+'.');
+}
+function refresh(){
+  const k=Number(levels.find(n=>n.checked).value), t=Number(slider.value)/100;
+  const h=profile(k,t), a=h.A.totals,b=h.B.totals;
+  const set=(i,v)=>{el(i).textContent=v};
+  set('pq',a.p);set('time',fmt(a.T));set('space',fmt(a.X));
+  set('r',fmt(h.r,3));set('exponent',fmt(t));
+  slider.setAttribute('aria-valuetext','t equals '+fmt(t)+', r equals '+fmt(h.r,3));
+  for(const s of snaps)s.setAttribute('aria-pressed',String(Number(s.dataset.t)===Number(slider.value)));
+  for(const [id,g] of [['a',h.A],['b',h.B]]){
+    el('d'+id).innerHTML='<i>D</i><sub>'+id.toUpperCase()+'</sub> = '+g.totals.D;
+    set('s'+id,g.parts[0].D+' + '+g.parts[1].D+' = '+g.totals.D);
+    el('t'+id).innerHTML=table(g);
+  }
+  set('gap','Gap   '+fmt(a.K-b.K,3));
+  const msg=Math.abs(t)>=1?'The curves coincide here. Both displacements in history B have the same sign or one is zero. Try r = 1.':
+    t===0?'The endpoints give zero displacement. The two segments in B have equal and opposite displacements. The gap is greatest here.':
+    'The curves differ here. The two segments in B have opposite displacements that partially cancel at the endpoint.';
+  set('state',msg);
+  set('answer','= '+fmt((k-1)**2));
+  el('areaText').innerHTML='Half the shaded area gives the duration difference. Here <i>D</i><sub>A</sub> − <i>D</i><sub>B</sub> = '+a.D+' − '+b.D+' = '+(a.D-b.D)+'. For each choice of <i>k</i> the difference is (<i>k</i> − 1)².';
+  draw(h);
+}
+for(const s of snaps)s.addEventListener('click',()=>{slider.value=s.dataset.t;refresh()});
+for(const n of levels)n.addEventListener('change',refresh);
+slider.addEventListener('input',refresh);
+function selectPoint(e){
+  const box=graph.getBoundingClientRect();
+  const w=graph.viewBox.baseVal.width;
+  const t=((e.clientX-box.left)*w/box.width-36)/(w-56)*300-150;
+  slider.value=String(Math.max(-150,Math.min(150,Math.round(t))));
+  refresh();
+}
+graph.addEventListener('pointerdown',e=>{graph.setPointerCapture(e.pointerId);selectPoint(e)});
+graph.addEventListener('pointermove',e=>{if(graph.hasPointerCapture(e.pointerId))selectPoint(e)});
+window.addEventListener('resize',refresh);
+refresh();
+</script>
+</body>
+</html>

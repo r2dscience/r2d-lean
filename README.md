@@ -6,6 +6,62 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 226 · What Makes a Correspondence Spatial or Temporal?
+
+[Open the Lean project](Addendum226/README.md) · [Proof guide](Addendum226/PROOFS.md) · [Theorem index](Addendum226/verification/theorems.csv) · [Verification record](Addendum226/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-226-what-makes-a-correspondence-spatial-or-temporal.md)
+
+The enclosing multiplicity determines which changes can serve as references for one another. In the complete integer comparison, two shell readings of distinct directions give a positive squared interval when counted jointly and a negative squared interval when compared by difference.
+
+The 9 modules contain 167 named theorems. The manuscript identifies the additional calibration required to interpret the count as a spatial separation or an elapsed reading. The seven projects together contain 732 distinct named declarations, including six private helpers, after counting the shared Mirror module once.
+
+## Addendum 225 · What Counts the Returns?
+
+[Open the Lean project](Addendum225/README.md) · [Proof guide](Addendum225/PROOFS.md) · [Theorem index](Addendum225/verification/theorems.csv) · [Verification record](Addendum225/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-225-what-counts-the-returns.md)
+
+A boundary can recognize a completed return after losing its tally. Exact counting requires every history with the same retained answer to contain the same number of returns. For an indefinitely repeatable unit, a stable record is exact or eventually periodic.
+
+The 9 modules contain 133 named theorems. The project shares the 23 exchange results in the Mirror module with Addendum 224. The manuscript distinguishes a relative calibration from an additive tally of returns.
+
+## Addendum 224 · What Makes a Return a Clock?
+
+[Open the Lean project](Addendum224/README.md) · [Proof guide](Addendum224/PROOFS.md) · [Theorem index](Addendum224/verification/theorems.csv) · [Verification record](Addendum224/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-224-what-makes-a-return-a-clock.md)
+
+Two recurrence classes admit a common calibration when all matched counts are positive multiples of a single coprime pair. Exchanging directed readings forces reciprocal factors when the comparison distinguishes the balanced counts used in the exchange.
+
+The 6 modules contain 101 named theorems. The manuscript treats the approach to balance when the available reference changes are dense, and gives a counterexample for a restricted set of changes.
+
+## Addendum 223 · What Is Duration?
+
+[Open the Lean project](Addendum223/README.md) · [Proof guide](Addendum223/PROOFS.md) · [Theorem index](Addendum223/verification/theorems.csv) · [Verification record](Addendum223/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-223-what-is-duration.md)
+
+Two passages can share the same endpoint counts and differ in elapsed duration. Pairing the opposed increments within each uniform segment determines which contributions accumulate along the passage.
+
+The 6 modules contain 98 named theorems. The manuscript treats the integral for accumulated duration and the real sampling bounds. The verification retains the finite arithmetic assumptions at each comparison.
+
+## Addendum 222 · What Is Depth?
+
+[Open the Lean project](Addendum222/README.md) · [Proof guide](Addendum222/PROOFS.md) · [Theorem index](Addendum222/verification/theorems.csv) · [Verification record](Addendum222/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-222-what-is-depth.md)
+
+A projection can retain the separate counts of an occupied form while losing their correspondence. In the balanced catalogue the number of compatible divisions determines the magnitude of the missing coordinate. An oriented comparison determines its sign.
+
+The 8 modules contain 117 named theorems. The finite checks include 714 scenes on a nine-pair grid. The area limit and the calibration of a physical viewpoint are developed in the manuscript.
+
+## Addendum 221 · Why Three Dimensions?
+
+[Open the Lean project](Addendum221/README.md) · [Proof guide](Addendum221/PROOFS.md) · [Theorem index](Addendum221/verification/theorems.csv) · [Verification record](Addendum221/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-221-why-three-dimensions.md)
+
+A change of correspondence can preserve every separately reported total. In the minimum binary comparison, two independent margins and one change at fixed margins give three independent distinctions. The enclosing count of compatible divisions supplies their geometry.
+
+The 6 modules contain 79 public theorems and one private helper. Finite enumeration covers all 65,808 nonempty binary catalogues on one through four questions. The rank argument and limiting geometry are developed in the manuscript.
+
+## Addendum 220 · Why Three?
+
+[Open the Lean project](Addendum220/README.md) · [Proof guide](Addendum220/PROOFS.md) · [Theorem index](Addendum220/verification/theorems.csv) · [Verification record](Addendum220/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-220-why-three.md)
+
+Two classifications allow at most three kinds of change between distinct joint answers. The smallest exchange preserving each alternative’s number of partners acts on four alternatives. When both endpoints remain readable without order, the three contributions attain the magic angle together.
+
+The 7 modules contain 54 public theorems and five private helpers. The independent enumeration covers pairs of partitions on two through eight alternatives. The text develops the geometric interpretation and the orbital application.
+
 ## Addendum 219 · What Does the Magic Angle Count?
 
 [Open the Lean project](Addendum219/README.md) · [Proof guide](Addendum219/PROOFS.md) · [Theorem index](Addendum219/verification/theorems.csv) · [Verification record](Addendum219/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-219-what-does-the-magic-angle-count.md)

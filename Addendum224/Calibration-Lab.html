@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>When does the exchange close? · R²D</title>
+<style>
+:root{--navy:#143043;--green:#006052;--rust:#a44223;--dim:#465e69;--line:#c7d3cf;--paper:#faf8f2;--white:#fffef9;--shade:#e7efeb;--alert:#f7e9df}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--navy);margin:0;font:16px/1.43 Lato,system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1110px,94%);margin:0 auto;padding:14px 0}
+header,footer,.sectionhead,.examples,.row,.pair,.outcome{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:10px;border-bottom:1px solid var(--green);color:var(--green)}
+.tag,header{font-size:11px;text-transform:uppercase;font-weight:750;letter-spacing:.12em}
+header b{font:bold 24px/1 Georgia,serif;text-transform:none;letter-spacing:0}
+h1,h2,p,ol{margin:0}
+h1,h2,.math,.values,select{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(32px,4.5vw,48px);letter-spacing:-.035em;margin:16px 0 5px}
+h2{font-size:clamp(22px,2.5vw,27px);letter-spacing:-.025em}
+p,footer{color:var(--dim)}
+i{font-family:Georgia,"Times New Roman",serif}
+sub,sup{font-size:.7em;line-height:0}
+button,select{color:var(--green);background:var(--white);border:1px solid #95aca6;border-radius:5px;cursor:pointer}
+button{font:650 14px/1.3 Lato,system-ui,sans-serif;padding:9px 14px}
+button:hover,select:hover{background:var(--shade)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.examples{justify-content:flex-start;gap:8px;flex-wrap:wrap;margin:16px 0}
+.examples .tag{color:var(--dim);margin-right:6px}
+.examples [aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.entries{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--green);border-radius:5px;padding:14px 18px}
+.panel+ .panel{border-top-color:var(--rust)}
+.panel p{font-size:14px;margin:5px 0 11px}
+.row{justify-content:flex-start;align-items:baseline;gap:13px;flex-wrap:wrap}
+.row label{display:flex;align-items:baseline;gap:6px;font-size:14px;color:var(--dim);white-space:nowrap}
+.row label i{font-size:19px;color:var(--navy)}
+select{font-size:20px;min-width:69px;padding:4px 5px}
+.row .math{font-size:21px;margin-left:auto;white-space:nowrap}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);background:var(--navy);color:white;margin-top:12px;padding:12px 0;border-radius:5px}
+.summary>div{padding:0 20px}
+.summary>div+div{border-left:1px solid #5f7886}
+.summary .tag{color:#c6e5de;font-size:10.5px;display:block;margin-bottom:4px}
+.summary .math{font-size:clamp(19px,2.3vw,25px);white-space:nowrap}
+.sectionhead{margin:19px 0 5px;flex-wrap:wrap;gap:6px}
+.key{display:flex;align-items:center;gap:13px;font-size:13px;color:var(--dim)}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key span:before{content:"";display:block;width:16px;height:6px;border-radius:2px;background:var(--green)}
+.key span+span:before{background:var(--rust)}
+.tip{font-size:14px}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin:11px 0 8px}
+li{position:relative;min-width:0}
+li+li:before{content:"→";position:absolute;left:-26px;top:calc(50% - 13px);width:26px;text-align:center;color:var(--dim);font-size:19px}
+.step{display:block;width:100%;padding:11px 13px 12px;text-align:left;color:var(--navy);border-color:var(--line)}
+.step[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--green);background:var(--shade);border-color:var(--green)}
+.step .top{font-size:13px;color:var(--dim);white-space:nowrap}
+.pair{margin:7px 0 10px;align-items:baseline;gap:6px}
+.values{font-size:clamp(23px,2.5vw,28px);white-space:nowrap}
+.pair .math{font-size:17px;color:var(--dim);font-style:italic}
+.track{display:block;border-radius:2px;background:#e1e7e4;height:6px;margin-top:5px}
+.track span{display:block;border-radius:2px;height:100%;background:var(--green)}
+.track+.track span{background:var(--rust)}
+#why{font-size:14px;color:var(--navy);min-height:2.8em;padding:0 2px}
+.outcome{margin:4px 0 9px;align-items:center;gap:16px;padding:15px 18px;border-left:4px solid var(--green);background:var(--shade);color:var(--green)}
+.outcome.fail{border-left-color:var(--rust);background:var(--alert);color:var(--rust)}
+.outcome p{margin-top:4px;font-size:14px;color:var(--navy)}
+.outcome .math{font-size:clamp(24px,2.8vw,32px);white-space:nowrap}
+.scope{font-size:14px;max-width:1030px}
+footer{border-top:1px solid var(--line);margin-top:17px;padding-top:9px;font-size:12px;flex-wrap:wrap;gap:4px}
+@media(max-width:990px){
+ .row{gap:9px}.row .math{width:100%;margin-top:3px;font-size:20px}
+ .panel{padding:13px 14px}.entries{gap:12px}.panel p{min-height:2.8em}
+ .summary>div{padding:0 14px}.pair .math{font-size:15px}
+ .step{padding:9px}.step .top{font-size:12px}.values{font-size:21px}
+}
+@media(max-width:780px){
+ .entries{grid-template-columns:1fr;gap:10px}
+ .row .math{width:auto}.panel p{min-height:0}
+ .summary{grid-template-columns:1fr 1fr}.summary>div:last-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid #5f7886;border-left:0;margin-top:10px;padding-top:10px}
+ .summary>div:last-child .tag{margin-bottom:0}
+ ol{grid-template-columns:1fr;gap:6px}
+ .step{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;gap:14px;padding:8px 12px}
+ .step .top{font-size:13px}.pair{margin:0;justify-content:flex-start;gap:14px}.pair .math{font-size:17px}
+ .track:first-child{margin:0}li+li:before{display:none}
+ .outcome{align-items:flex-start;flex-direction:column;gap:8px}
+ .examples .tag{display:none}.examples button{padding:9px 10px}
+}
+@media(max-width:510px){
+ main{width:92%}header{font-size:10px}h1{font-size:31px}
+ body{font-size:15px}.entries{gap:8px}.panel{padding:10px 12px}
+ .panel p,.scope,.tip{font-size:13px}
+ .examples{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
+ .examples button{font-size:12px;min-height:48px;padding:5px 3px}
+ .row{gap:6px 9px}.row label{gap:3px}.row .math{font-size:18px}
+ select{min-width:54px;font-size:18px;padding:6px 3px}
+ .summary>div{padding:0 11px}.summary .tag{font-size:9px;letter-spacing:.08em}.summary .math{font-size:18px}
+ .step{grid-template-columns:1fr 1fr .8fr;gap:7px;padding:9px}
+ .step .top{font-size:12px;white-space:normal}.values{font-size:21px}.pair .math{display:none}
+ #why{min-height:4.2em}.outcome{padding:12px}
+}
+@media(max-width:365px){
+ .summary .math{font-size:16px}.row .math{width:100%}.step{grid-template-columns:1fr .9fr .5fr}
+ .step .top{font-size:11px}.values{font-size:19px}.summary .tag{font-size:8.5px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>R²D</b><span>Calibration and reciprocity</span></header>
+<h1>When does the exchange close?</h1>
+<p>Compare two clocks on one shared passage. Then test whether two directed readings can exchange places and return to the original count.</p>
+<div class="examples" role="group" aria-label="Examples">
+  <span class="tag">Try a case</span>
+  <button type="button" id="case0" aria-pressed="true">Matched rates</button>
+  <button type="button" id="case1" aria-pressed="false">Change B to 1</button>
+  <button type="button" id="case2" aria-pressed="false">Raw reciprocals</button>
+</div>
+<div class="entries">
+  <section class="panel">
+    <h2>1. Count the same passage</h2>
+    <p>Clock <i>i</i> and clock <i>j</i> count complete cycles on one shared calibration passage.</p>
+    <div class="row">
+      <label><i>n<sub>i</sub></i><select id="ni" aria-label="Cycles on clock i"></select></label>
+      <label><i>n<sub>j</sub></i><select id="nj" aria-label="Cycles on clock j"></select></label>
+      <div class="math"><i>c</i> = <i>n<sub>j</sub></i> / <i>n<sub>i</sub></i> = <span id="c"></span></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>2. Set the directed factors</h2>
+    <p>Choose the raw factors from <i>i</i> to <i>j</i> independently of the clock comparison.</p>
+    <div class="row">
+      <label><i>A</i><select id="A" aria-label="First raw factor A"></select></label>
+      <label><i>B</i><select id="B" aria-label="Second raw factor B"></select></label>
+      <div class="math"><i>AB</i> = <span id="ab"></span></div>
+    </div>
+  </section>
+</div>
+<section class="summary" aria-label="Factors after dividing out the common clock conversion">
+  <div><span class="tag">First factor</span><span class="math">α = <i>A</i> / <i>c</i> = <span id="alpha"></span></span></div>
+  <div><span class="tag">Second factor</span><span class="math">β = <i>B</i> / <i>c</i> = <span id="beta"></span></span></div>
+  <div><span class="tag">Change in a balanced count</span><span class="math">αβ = <i>AB</i> / <i>c</i>² = <span id="gain"></span></span></div>
+</section>
+<div class="sectionhead">
+  <h2>3. Follow the exchange</h2>
+  <div class="key"><span>First coordinate</span><span>Second coordinate</span></div>
+</div>
+<p class="tip">Write α = <i>a/b</i> and β = <i>d/e</i> in lowest terms. Starting each count at <i>be</i> keeps all four steps integral. Select a step for its calculation.</p>
+<ol aria-label="Four stages of the exchange">
+  <li><button type="button" class="step" id="step0" aria-pressed="true"></button></li>
+  <li><button type="button" class="step" id="step1" aria-pressed="false"></button></li>
+  <li><button type="button" class="step" id="step2" aria-pressed="false"></button></li>
+  <li><button type="button" class="step" id="step3" aria-pressed="false"></button></li>
+</ol>
+<p id="why" aria-live="polite"></p>
+<section class="outcome" id="result" aria-live="polite" aria-atomic="true">
+  <div><h2 id="title"></h2><p id="explain"></p></div>
+  <div class="math" id="identity"></div>
+</section>
+<p class="scope" id="rows"></p><p class="scope">Suppose the same reading survives each change and the exchange of directions, and distinguishes different numbers of balanced returns. The last pair must then equal the first. The test cannot establish whether a physical system admits those changes.</p>
+<noscript><p>Enable JavaScript to try the examples. With two and three cycles and factors 3 and 3/4, the adjusted factors are 2 and 1/2. The count returns to two.</p></noscript>
+<footer><span>R²D · Exact count comparisons</span><span>Copyright © 2026 Josh E. Baker. All rights reserved.</span></footer>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const choices=['ni','nj','A','B'];
+const examples=[['2','3','3','3/4'],['2','3','3','1'],['2','3','2','1/2']];
+const labels=['1 · Balance','2 · Apply α, β','3 · Exchange','4 · Apply α, β'];
+const formulas=['(be, be)','(ae, bd)','(bd, ae)','(ad, ad)'];
+let selected=0;
+function gcd(a,b){while(b){const r=a%b;a=b;b=r}return a}
+function ratio(a,b){const g=gcd(a,b);return [a/g,b/g]}
+function decode(text){const [a,b=1]=text.split('/').map(Number);return ratio(a,b)}
+function fmt([a,b]){return b===1?String(a):a+'/'+b}
+function multiply([a,b],[x,y]){return ratio(a*x,b*y)}
+function compare(i,j,A,B){
+  const c=ratio(j,i),ab=multiply(A,B),c2=multiply(c,c);
+  const back=ratio(i,j);
+  const alpha=multiply(A,back),beta=multiply(B,back);
+  const [a,b]=alpha,[d,e]=beta;
+  const stages=[[b*e,b*e],[a*e,b*d],[b*d,a*e],[a*d,a*d]];
+  return {c,ab,c2,alpha,beta,gain:multiply(alpha,beta),stages,pass:a*d===b*e};
+}
+function show(){
+  const values=choices.map(id=>get(id).value);
+  const [i,j,A,B]=values;
+  const h=compare(Number(i),Number(j),decode(A),decode(B));
+  for(const key of ['c','ab','alpha','beta','gain']) get(key).textContent=fmt(h[key]);
+  for(let n=0;n<examples.length;n++)get('case'+n).setAttribute('aria-pressed',String(examples[n].every((v,m)=>v===values[m])));
+  const max=Math.max(...h.stages.flat());
+  h.stages.forEach(([u,v],idx)=>{
+    const box=get('step'+idx);
+    const bar=n=>'<span class="track"><span style="width:'+100*n/max+'%"></span></span>';
+    box.innerHTML='<span class="top">'+labels[idx]+'</span><span class="pair"><span class="values">('+u+', '+v+')</span><span class="math">'+formulas[idx]+'</span></span><span aria-hidden="true">'+bar(u)+bar(v)+'</span>';
+    box.setAttribute('aria-label',labels[idx]+'. First coordinate '+u+', second coordinate '+v+'.');
+    box.setAttribute('aria-pressed',String(selected===idx));
+  });
+  const [a,b]=h.alpha,[d,e]=h.beta;
+  const [[start],[x,y],,[finish]]=h.stages;
+  const stepText=[
+    'The reduced factors are '+a+'/'+b+' and '+d+'/'+e+'. Multiplying the denominators gives '+b+' × '+e+' = '+start+' for each starting count.',
+    'Apply the two adjusted factors. The first count becomes '+start+' × '+fmt(h.alpha)+' = '+x+' and the second becomes '+start+' × '+fmt(h.beta)+' = '+y+'.',
+    'Exchange the coordinates. The first position now holds '+y+' and the second holds '+x+'. The factors stay in their original positions.',
+    'Apply the same factors again. The counts are '+y+' × '+fmt(h.alpha)+' = '+finish+' and '+x+' × '+fmt(h.beta)+' = '+finish+'. Both now equal ad.'
+  ];
+  get('why').textContent=stepText[selected];
+  get('result').className=h.pass?'outcome':'outcome fail';
+  get('title').textContent=h.pass?'The original count returns.':'The original count changes.';
+  const rawOne=h.ab[0]===h.ab[1];
+  const lead=rawOne&&!h.pass?'The raw factors are reciprocal. ':'';
+  get('explain').textContent=lead+'Each coordinate starts at '+start+' and ends at '+finish+'. '+(h.pass?'The adjusted factors are reciprocal.':'The adjusted factors fail the exchange test.');
+  get('rows').textContent='The same four counts read as clock comparisons give '+a+'/'+b+(h.pass?' = ':' ≠ ')+e+'/'+d+'. Exchange the roles in the second fraction to test reciprocity.';
+  get('identity').textContent='AB '+(h.pass?'=':'≠')+' c²   ('+fmt(h.ab)+' '+(h.pass?'=':'≠')+' '+fmt(h.c2)+')';
+}
+function choose(n){
+  choices.forEach((id,i)=>get(id).value=examples[n][i]);
+  selected=0;
+  show();
+}
+const counts=['1','2','3','4','5','6'];
+const factors=['1/4','1/3','1/2','2/3','3/4','1','4/3','3/2','2','3','4'];
+for(const id of choices){
+  get(id).innerHTML=(id==='ni'||id==='nj'?counts:factors).map(v=>'<option value="'+v+'">'+v+'</option>').join('');
+  get(id).addEventListener('change',show);
+}
+examples.forEach((_,i)=>get('case'+i).addEventListener('click',()=>choose(i)));
+labels.forEach((_,i)=>get('step'+i).addEventListener('click',()=>{selected=i;show()}));
+choose(0);
+</script>
+</body>
+</html>

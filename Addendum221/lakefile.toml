@@ -1,0 +1,21 @@
+name = "correspondence"
+version = "0.1.0"
+defaultTargets = ["Basis", "Closure", "ContrastSpace", "Reference", "Selection", "Square"]
+
+[[lean_lib]]
+name = "Basis"
+
+[[lean_lib]]
+name = "Closure"
+
+[[lean_lib]]
+name = "ContrastSpace"
+
+[[lean_lib]]
+name = "Reference"
+
+[[lean_lib]]
+name = "Selection"
+
+[[lean_lib]]
+name = "Square"

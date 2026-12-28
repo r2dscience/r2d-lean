@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>Which order survives a change of reference? · R²D</title>
+<style>
+:root{--navy:#143043;--green:#006052;--rust:#a44223;--dim:#465e69;--line:#c7d3cf;--paper:#faf8f2;--white:#fffef9;--shade:#e7efeb;--alert:#f7e9df}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--navy);font:16px/1.46 Lato,system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1040px,93%);margin:auto;padding:15px 0}
+header,footer,.begin,.intro,.controls,.shortcuts,.label,.score,.weights{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{color:var(--green);border-bottom:1px solid var(--green);padding-bottom:10px}
+header,.tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:750}
+header b{font:bold 24px/1 Georgia,serif;letter-spacing:0;text-transform:none}
+h1,h2,h3,i,.number,.equation,.value,.weight{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.12}
+h1{font-size:clamp(32px,4.3vw,46px);letter-spacing:-.035em;margin:15px 0 7px}
+h2{font-size:clamp(22px,2.7vw,28px);letter-spacing:-.025em}
+h3{font-size:23px;color:var(--accent)}
+p,footer,.note{color:var(--dim)}
+.overview{max-width:945px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}
+[data-tone=d]{--accent:var(--green);--wash:var(--shade)}
+[data-tone=f]{--accent:var(--rust);--wash:var(--alert)}
+.card{min-width:0;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:6px;padding:12px 17px}
+.intro{gap:6px;flex-wrap:wrap}
+.invariant{color:var(--accent);font-size:15px;font-weight:700}
+.pair{display:grid;grid-template-columns:1.09fr 1fr;gap:18px;align-items:center;margin-top:8px}
+table{border-collapse:collapse;text-align:center;width:100%}
+.matrix{table-layout:fixed;font-size:14px}
+.matrix th{font-size:12px;color:var(--dim);font-weight:500}
+.matrix th:first-child{width:25%}
+.matrix td,.matrix th{padding:3px 4px}
+.matrix td{font-weight:700;background:var(--wash);color:var(--accent);border:2px solid var(--white);font-size:18px}
+.matrix td:last-child,.matrix tfoot td{background:transparent;color:var(--navy);font-weight:500;font-size:14px}
+.matrix tfoot td:last-child{background:var(--navy);color:white}
+dl{margin:0;font-size:14px}
+dl>div{display:flex;justify-content:space-between;gap:4px;border-bottom:1px solid var(--line);padding:5px 0}
+dl>div:last-child{border-bottom:0}
+dd{margin:0;color:var(--accent);font-weight:700}
+dt{color:var(--dim)}
+.controls{background:var(--navy);border-radius:6px;padding:14px 18px;color:white;gap:14px 25px;flex-wrap:wrap}
+.tune{flex:1;min-width:200px}
+.label{gap:8px;flex-wrap:wrap}
+.label label{font-size:14px;font-weight:650}
+.label .number{color:#c5eee7;font-size:20px;font-style:normal}
+input{width:100%;margin:0;accent-color:#9de0cf;cursor:pointer;display:block;min-height:28px}
+.shortcuts{gap:8px}
+button{background:transparent;color:white;border:1px solid #8cacb0;min-height:46px;min-width:85px;border-radius:5px;padding:7px 11px;cursor:pointer;font:650 14px/1.2 Lato,system-ui,sans-serif}
+button small{display:block;margin-top:3px;font-size:12px;font-weight:400}
+button:hover{background:#25495b}
+button[aria-pressed=true]{color:var(--navy);background:#d0eee7;border-color:#d0eee7}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dc9259;outline-offset:3px}
+.chart{margin:14px 0 10px}
+.begin{flex-wrap:wrap;margin-bottom:9px;gap:4px}
+.begin .note{font-size:13px}
+.plot{display:grid;grid-template-columns:74px 1fr 130px;align-items:center;gap:4px 15px}
+.plot .name{font-family:Georgia,serif;font-size:19px;color:var(--accent)}
+.track{background:#e1e8e5;height:18px;border-radius:2px;position:relative;background-image:linear-gradient(to right,transparent calc(20% - .5px),var(--line) calc(20% - .5px),var(--line) calc(20% + .5px),transparent calc(20% + .5px));background-repeat:repeat-x;background-size:100% 100%}
+.track:after{content:"";position:absolute;top:-4px;bottom:-4px;left:20%;width:1.5px;background:var(--navy)}
+.bar{background:var(--accent);position:absolute;top:2px;bottom:2px}
+.bar:after{content:"";position:absolute;top:50%;right:-4px;width:8px;height:8px;background:var(--accent);border-radius:50%;border:2px solid var(--white);transform:translateY(-50%);z-index:1}
+.bar.left:after{left:-5px;right:auto}
+.bar.tie:after{right:-7px}
+.score{justify-content:space-between;color:var(--accent);gap:0}
+.value{font-size:25px;letter-spacing:-.02em}
+.order{font-weight:700;font-size:14px}
+.axis{position:relative;height:18px;color:var(--dim);font-size:12px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.axis span:first-child{left:0;transform:none}
+.axis span:nth-child(2){left:20%}
+.axis span:nth-child(3){left:40%}
+.axis span:nth-child(4){left:60%}
+.axis span:nth-child(5){left:80%}
+.axis span:last-child{right:0;transform:none}
+.result{background:var(--shade);border-left:4px solid var(--green);padding:13px 17px;border-radius:0 6px 6px 0}
+.result.change{background:var(--alert);border-color:var(--rust)}
+.result h2{color:var(--green);font-size:23px}
+.result.change h2{color:var(--rust)}
+.result p{margin-top:4px;color:var(--navy);font-size:15px}
+.note{font-size:14px;margin-top:7px}
+section.more{border-top:1px solid var(--line);margin-top:19px;padding-top:16px}
+.equation{font-size:clamp(18px,2vw,22px);margin:10px 0;color:var(--navy);overflow-wrap:anywhere}
+.term{white-space:nowrap}
+.comparison{margin:12px 0;font-size:14px}
+.comparison th,.comparison td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line)}
+.comparison th:first-child{text-align:left}
+.comparison thead{background:var(--shade);color:var(--dim);font-size:13px}
+.comparison tbody th{color:var(--accent)}
+.comparison td:last-child{color:var(--accent);font-weight:700}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+summary{color:var(--green);font-weight:700;cursor:pointer}
+sub,sup{font-size:.7em;line-height:0}
+footer{border-top:1px solid var(--line);margin-top:16px;padding-top:9px;font-size:12px;flex-wrap:wrap;gap:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:870px){
+ .pair{gap:10px}.card{padding:10px 12px}.cards{gap:10px}
+ .matrix td,.matrix th{padding:3px 2px}
+ dl{font-size:13px}
+ .controls{padding:12px 14px;gap:10px 20px}
+}
+@media(max-width:730px){
+ .pair{grid-template-columns:1fr;gap:4px}
+ dl>div{padding:3px 0}
+ .matrix{max-width:235px;margin:auto}
+ .card{padding:9px 11px}
+ .intro{gap:2px 6px}
+ .invariant{font-size:14px}
+ .plot{grid-template-columns:57px 1fr 114px;gap:5px 10px}
+ .plot .name{font-size:17px}.value{font-size:22px}
+ .controls{gap:7px 15px}
+ button{padding:7px 9px;min-width:75px;font-size:13px}
+}
+@media(max-width:555px){
+ body{font-size:15px}
+ header{font-size:10px}main{padding-top:11px}
+ .cards{margin:12px 0;gap:8px}.card{padding:8px}
+ .matrix th{font-size:11px}.matrix td,.matrix th{padding:2px 0}
+ .matrix td{font-size:17px}.matrix td:last-child,.matrix tfoot td{font-size:13px}
+ .controls{padding:9px 12px;gap:5px}
+ .tune,.shortcuts{flex:1 1 100%}
+ .shortcuts{gap:6px}button{flex:1;min-width:0}
+ .begin .note{font-size:12px}
+ .chart{margin-top:11px}.plot{grid-template-columns:26px minmax(70px,1fr) 105px;gap:5px 8px}
+ .name span{display:none}
+ .track{height:15px}.score{gap:4px}.order{font-size:13px}.value{font-size:21px}
+ .result{padding:10px 12px}.result h2{font-size:21px}.result p{font-size:14px}
+ .comparison th,.comparison td{padding:7px 4px;font-size:13px}
+ .comparison thead th{font-size:12px}
+ .matrix th:first-child{width:25%}
+ .equation{font-size:18px}h3{font-size:20px}
+}
+@media(max-width:390px){
+ .intro{display:block}.card{padding:7px}
+ .matrix th{font-size:10px}
+ dl{font-size:12px}
+ button{padding:6px 5px}
+ .comparison th,.comparison td{padding:6px 2px;font-size:12px}
+ .comparison thead th{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>R²D</b><span>Correspondence and order</span></header>
+<h1>Which order survives a change of reference?</h1>
+<p class="overview">Each table compares two reports. Both changes have the same row totals and the same column totals. Move the reference to test whether the second report always reads later than the first.</p>
+
+<div class="cards">
+  <section class="card" data-tone="d" aria-label="Change d">
+    <div class="intro"><h3>Change <i>d</i></h3><span class="invariant" id="invd">Q = +24</span></div>
+    <div class="pair">
+      <table class="matrix" id="matrixd">
+        <caption class="sr">Four joint counts of change d and their separate totals</caption>
+        <thead><tr><th scope="col">Row</th><th scope="col">0</th><th scope="col">1</th><th scope="col">Sum</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">0</th><td>6</td><td>2</td><td>8</td></tr>
+          <tr><th scope="row">1</th><td>2</td><td>0</td><td>2</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Sum</th><td>8</td><td>2</td><td>10</td></tr></tfoot>
+      </table>
+      <dl>
+        <div><dt>Contrasts</dt><dd id="xyzd">6, 6, 2</dd></div>
+        <div><dt>Like · <i>A</i></dt><dd id="liked">44</dd></div>
+        <div><dt>Unlike · <i>U</i></dt><dd id="unliked">56</dd></div>
+        <div><dt>Fraction · <i>β</i></dt><dd id="betad">0.568</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="card" data-tone="f" aria-label="Change f">
+    <div class="intro"><h3>Change <i>f</i></h3><span class="invariant" id="invf">Q = −8</span></div>
+    <div class="pair">
+      <table class="matrix" id="matrixf">
+        <caption class="sr">Four joint counts of change f and their separate totals</caption>
+        <thead><tr><th scope="col">Row</th><th scope="col">0</th><th scope="col">1</th><th scope="col">Sum</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">0</th><td>7</td><td>1</td><td>8</td></tr>
+          <tr><th scope="row">1</th><td>1</td><td>1</td><td>2</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Sum</th><td>8</td><td>2</td><td>10</td></tr></tfoot>
+      </table>
+      <dl>
+        <div><dt>Contrasts</dt><dd id="xyzf">6, 6, 6</dd></div>
+        <div><dt>Like · <i>A</i></dt><dd id="likef">52</dd></div>
+        <div><dt>Unlike · <i>U</i></dt><dd id="unlikef">48</dd></div>
+        <div><dt>Fraction · <i>β</i></dt><dd id="betaf">0.481</dd></div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<section class="controls" aria-label="Select the reference">
+  <div class="tune">
+    <div class="label">
+      <label for="k">Reference parameter <i>r</i></label>
+      <output class="number" id="ratio" for="k">0 / 63</output>
+    </div>
+    <input type="range" min="0" max="36" value="0" step="1" id="k" aria-describedby="family">
+  </div>
+  <div class="shortcuts">
+    <button id="neutral" type="button" aria-pressed="true">Neutral<small>0 / 63</small></button>
+    <button id="tie" type="button" aria-pressed="false">Tie for <i>f</i><small>35 / 63</small></button>
+    <button id="reverse" type="button" aria-pressed="false">Reversal<small>36 / 63</small></button>
+  </div>
+</section>
+
+<section class="chart" aria-labelledby="plotTitle">
+  <div class="begin">
+    <h2 id="plotTitle">Signed coordinate time difference</h2>
+    <span class="note">Second report minus first · common scale</span>
+  </div>
+  <div class="plot">
+    <div class="name" data-tone="d"><span>Change </span><i>d</i></div>
+    <div class="track" data-tone="d" aria-hidden="true"><div class="bar" id="bard"></div></div>
+    <div class="score" data-tone="d"><output id="valued" for="k" class="value"></output><span class="order" id="orderd"></span></div>
+    <div class="name" data-tone="f"><span>Change </span><i>f</i></div>
+    <div class="track" data-tone="f" aria-hidden="true"><div class="bar" id="barf"></div></div>
+    <div class="score" data-tone="f"><output id="valuef" for="k" class="value"></output><span class="order" id="orderf"></span></div>
+    <div></div>
+    <div class="axis" aria-hidden="true"><span>−4</span><span>0</span><span>4</span><span>8</span><span>12</span><span>16</span></div>
+  </div>
+</section>
+<div class="result" id="summary" role="status" aria-atomic="true">
+  <h2 id="headline"></h2>
+  <p id="why"></p>
+</div>
+<p class="note">A negative value places the second report earlier in this reference. No clock runs backward. The bars show the order assigned to a pair of reports. Elapsed duration along a clock’s path requires its own record.</p>
+
+<section class="more" aria-labelledby="check">
+  <h2 id="check">Can we recover the sign by counting agreements?</h2>
+  <p class="note">Read the four cells in row order. In each example the first report is empty and the second has the entries shown above. The reference is also a difference of two records. Its start and end can both use nonnegative counts.</p>
+  <p class="equation" id="weights"></p>
+  <p class="note">Multiply corresponding entries and add to count agreements. Matching the two ends and the two starts gives the first sum. Exchanging one pair of endpoints gives the crossed sum. Terms involving the empty report vanish.</p>
+  <table class="comparison">
+    <caption class="sr">Agreement sums at the selected reference</caption>
+    <thead><tr><th scope="col">Change</th><th scope="col">Matched</th><th scope="col">Crossed</th><th scope="col">Difference</th><th scope="col">Divisor</th></tr></thead>
+    <tbody>
+      <tr data-tone="d"><th scope="row"><i>d</i></th><td id="sameD"></td><td id="crossD"></td><td id="diffD"></td><td id="divD"></td></tr>
+      <tr data-tone="f"><th scope="row"><i>f</i></th><td id="sameF"></td><td id="crossF"></td><td id="diffF"></td><td id="divF"></td></tr>
+    </tbody>
+  </table>
+  <p class="note" id="work"></p>
+  <p class="note">Divide the difference by the positive divisor to obtain each bar. A common rescaling of both sums and their divisor leaves the reading unchanged.</p>
+</section>
+
+<details open>
+  <summary>How the reference changes the reading</summary>
+  <p class="note" id="family">The slider uses <i>r</i> = <i>k</i>/63 for integers <i>k</i> from 0 to 36. In coordinates (<i>T</i>, <i>X</i>, <i>Y</i>, <i>Z</i>), the test has coefficients (1, −<i>r</i>, −<i>r</i>, −<i>r</i>). Its quadratic value 1 − 3<i>r</i>² stays positive. The normalized coordinate reading is</p>
+  <div class="equation"><span class="term">Δ<i>t</i> = [63<i>T</i> − <i>k</i>(<i>X</i> + <i>Y</i> + <i>Z</i>)]</span> / <span class="term">√(63² − 3<i>k</i>²).</span></div>
+  <p class="note" id="exact"></p>
+  <p class="note">In the four cells, the same test uses weights (63 − 3<i>k</i>, 63 + <i>k</i>, 63 + <i>k</i>, 63 + <i>k</i>). The agreement table cancels a common factor from the weights and the divisor to keep the numbers small. Each sign is decided with whole counts before rounding.</p>
+</details>
+
+<details>
+  <summary>Which distinction did the separate totals lose?</summary>
+  <p class="note">Write the four counts in row order as (<i>u</i>, <i>v</i>, <i>w</i>, <i>z</i>). Their total is <i>T</i> = 10. The first two contrasts are the differences of row and column totals. Both equal 6. The third compares the diagonals.</p>
+  <p class="equation"><i>X</i> = <i>u</i> + <i>v</i> − <i>w</i> − <i>z</i> &nbsp; <i>Y</i> = <i>u</i> − <i>v</i> + <i>w</i> − <i>z</i> &nbsp; <i>Z</i> = <i>u</i> − <i>v</i> − <i>w</i> + <i>z</i></p>
+  <p class="note">Count ordered pairs with replacement among the ten occurrences. There are <i>A</i> = <i>u</i>² + <i>v</i>² + <i>w</i>² + <i>z</i>² pairs with the same label and <i>U</i> = <i>T</i>² − <i>A</i> with different labels. Define the normalized fraction <i>β</i> = <i>T</i>²/(4<i>A</i>).</p>
+  <p class="equation"><i>Q</i> = <i>T</i>² − <i>X</i>² − <i>Y</i>² − <i>Z</i>² = 2(<i>U</i> − <i>A</i>)</p>
+  <p class="note">The sign of <i>Q</i> is the sign of <i>β</i> − ½. For <i>d</i>, the three contrasts have squared length 76, less than 10². By the Cauchy–Schwarz inequality, every reference with positive first coefficient and positive quadratic value gives a positive reading. For <i>f</i>, the squared length is 108. The selected family reaches a tie and then reverses the order. Which references are physically available depends on the enclosing comparison.</p>
+</details>
+
+<noscript>Enable JavaScript to change the reference. At the neutral setting both differences are 10. At 36/63 they are 14 and −2.</noscript>
+<footer><span>R²D · A finite comparison of order</span><span>Copyright © 2026 Josh E. Baker. All rights reserved.</span></footer>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const put=(id,value)=>{get(id).textContent=String(value)};
+const selector=get('k');
+const choices={neutral:0,tie:35,reverse:36};
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const dot=(a,b)=>a.reduce((total,v,i)=>total+v*b[i],0);
+const signed=n=>n===0?'0':(n<0?'−':'+')+Math.abs(n);
+const tuple=values=>'('+values.join(', ').replace(/-/g,'−')+')';
+function readTable(id){
+  const cells=Array.from(get('matrix'+id).tBodies[0].rows,row=>Array.from(row.cells).slice(1,3).map(c=>Number(c.textContent))).flat();
+  const [u,v,w,z]=cells,T=u+v+w+z,X=u+v-w-z,Y=u-v+w-z,Z=u-v-w+z;
+  const A=dot(cells,cells),U=T*T-A,Q=2*(U-A);
+  put('inv'+id,'Q = '+signed(Q));
+  put('xyz'+id,[X,Y,Z].join(', '));
+  put('like'+id,A);put('unlike'+id,U);
+  put('beta'+id,(T*T/(4*A)).toFixed(3));
+  return {cells,T,X,Y,Z};
+}
+const records={d:readTable('d'),f:readTable('f')};
+function reference(k){
+  const factor=k===0?9:gcd(63,k);
+  const p=63/factor,q=k/factor;
+  const weights=[p-3*q,p+q,p+q,p+q];
+  const start=weights.map(n=>Math.max(0,-n)),end=weights.map(n=>Math.max(0,n));
+  const square=p*p-3*q*q;
+  const divisor=Math.sqrt(square);
+  return {k,factor,start,end,square,divisor};
+}
+function compare(record,ref){
+  const matched=dot(record.cells,ref.end),crossed=dot(record.cells,ref.start);
+  const difference=matched-crossed;
+  const numerator=63*record.T-ref.k*(record.X+record.Y+record.Z);
+  return {matched,crossed,difference,numerator,time:difference/ref.divisor};
+}
+function showRecord(id,reading,ref){
+  const suffix=id.toUpperCase(),{matched,crossed,difference,time}=reading;
+  put('same'+suffix,matched);put('cross'+suffix,crossed);put('diff'+suffix,signed(difference));
+  put('div'+suffix,Number.isInteger(ref.divisor)?ref.divisor:'√'+ref.square);
+  put('value'+id,time===0?'0':(time<0?'−':'+')+(Number.isInteger(time)?Math.abs(time):Math.abs(time).toFixed(2)));
+  put('order'+id,difference===0?'Tied':difference>0?'Later':'Earlier');
+  const bar=get('bar'+id);
+  bar.className='bar'+(time<0?' left':time===0?' tie':'');
+  bar.style.left=20+5*Math.min(0,time)+'%';
+  bar.style.width=5*Math.abs(time)+'%';
+}
+function render(){
+  const k=Number(selector.value),ref=reference(k),d=compare(records.d,ref),f=compare(records.f,ref);
+  put('ratio',k+' / 63'+(k===36?' = 4 / 7':k===35?' = 5 / 9':''));
+  selector.setAttribute('aria-valuetext',k+' over 63');
+  for(const [key,t] of Object.entries(choices))get(key).setAttribute('aria-pressed',String(k===t));
+  showRecord('d',d,ref);showRecord('f',f,ref);
+  get('summary').className='result'+(f.difference<0?' change':'');
+  put('weights','End '+tuple(ref.end)+' − start '+tuple(ref.start));
+  put('work','For d, '+d.matched+' − '+d.crossed+' = '+signed(d.difference)+'. For f, '+f.matched+' − '+f.crossed+' = '+signed(f.difference)+'.');
+  put('exact','Before canceling a factor of '+ref.factor+', the two numerators are '+signed(d.numerator)+' and '+signed(f.numerator)+'. The common divisor is √'+(63*63-3*k*k)+'.');
+  if(k===0){
+    put('headline','Both changes read +10');
+    put('why','At the neutral reference every cell counts equally. Try the tie and reversal settings to see what the two separate totals leave open.');
+  }else if(f.difference===0){
+    put('headline','Only f reaches a tie');
+    put('why','At 35/63, the matched and crossed agreements for f are equal. Move one step to the right to test the order again.');
+  }else if(f.difference<0){
+    put('headline','The order reverses for f alone');
+    put('why','The same two row and column totals give different answers. For d the matched count wins by 14. For f the crossed count wins by 2.');
+  }else{
+    put('headline','Both second reports still read later');
+    put('why','The reference now gives weight to the diagonal contrast. It is 2 for d and 6 for f. Their time differences separate even though their row and column totals agree.');
+  }
+}
+for(const [id,k] of Object.entries(choices))get(id).addEventListener('click',()=>{selector.value=String(k);render()});
+selector.addEventListener('input',render);
+selector.value='0';
+render();
+</script>
+</body>
+</html>

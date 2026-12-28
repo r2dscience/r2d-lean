@@ -1,0 +1,21 @@
+name = "duration"
+version = "0.1.0"
+defaultTargets = ["Calibration", "Carry", "Overlap", "Paired", "TemporalArea", "Window"]
+
+[[lean_lib]]
+name = "Calibration"
+
+[[lean_lib]]
+name = "Carry"
+
+[[lean_lib]]
+name = "Overlap"
+
+[[lean_lib]]
+name = "Paired"
+
+[[lean_lib]]
+name = "TemporalArea"
+
+[[lean_lib]]
+name = "Window"
