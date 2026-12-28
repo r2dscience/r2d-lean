@@ -6,6 +6,12 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 238 · Three Modes and the Pauli Principle
+
+[Canon](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-238-three-modes-and-the-pauli-principle.md) · [Lean project](Addendum238/README.md) · [Proof map](Addendum238/PROOFS.md) · [77 named theorems](Addendum238/verification/theorems.csv) · [Axiom audit](Addendum238/verification/axioms.txt) · [Verification record](Addendum238/verification/run.txt) · [Independent checks](Addendum238/verification/checks.txt)
+
+Two orders of transfer give the same three spatial occupations and leave different pairs in a spin singlet. Under separate composition and the common transfer identities, the only finite positive capacity of a complete mode is one. Unlimited repetition also satisfies the identities. A nonzero same-orbital singlet selects the binary law for electrons.
+
 ## Addenda 236–237 · The Form of an Atomic Orbital
 
 **[236 · The Angular Form of an Atomic Orbital](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-236-the-angular-form-of-an-atomic-orbital.md)**

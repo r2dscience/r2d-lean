@@ -1,0 +1,78 @@
+file,line,visibility,theorem,dependencies
+Words.lean,23,public,R2D.Addendum238.Words.add,"[propext, Quot.sound]"
+Words.lean,32,public,R2D.Addendum238.Words.zero,[propext]
+Words.lean,37,public,R2D.Addendum238.Words.split_two,"[Quot.sound, propext]"
+Words.lean,54,public,R2D.Addendum238.Words.disjoint_ends,"[Quot.sound, propext]"
+Words.lean,64,public,R2D.Addendum238.Words.reverse_difference,"[propext, Quot.sound]"
+Words.lean,88,public,R2D.Addendum238.Words.catalogues,[]
+Returns.lean,32,public,R2D.Addendum238.Returns.one_copy,[]
+Returns.lean,34,public,R2D.Addendum238.Returns.add_copies,[]
+Returns.lean,42,public,R2D.Addendum238.Returns.mul_copies,[]
+Returns.lean,52,public,R2D.Addendum238.Returns.Additive.map_copies,[]
+Returns.lean,62,public,R2D.Addendum238.Returns.reverse_forward,[]
+Returns.lean,71,public,R2D.Addendum238.Returns.isolated_injection,[]
+Returns.lean,87,public,R2D.Addendum238.Returns.four_returns,[]
+Returns.lean,120,public,R2D.Addendum238.Returns.return_table,[]
+TransferCount.lean,15,public,R2D.Addendum238.TransferCount.rank_one_cross,"[propext, Quot.sound]"
+TransferCount.lean,24,public,R2D.Addendum238.TransferCount.products,"[propext, Quot.sound]"
+TransferCount.lean,34,public,R2D.Addendum238.TransferCount.determinant,"[propext, Quot.sound]"
+TransferCount.lean,39,public,R2D.Addendum238.TransferCount.cross_iff_one,"[propext, Quot.sound]"
+TransferCount.lean,65,public,R2D.Addendum238.TransferCount.at_most_one,[]
+TransferCount.lean,70,public,R2D.Addendum238.TransferCount.last_is_one,"[propext, Quot.sound]"
+TransferCount.lean,80,public,R2D.Addendum238.TransferCount.stable,"[propext, Quot.sound]"
+TransferCount.lean,91,public,R2D.Addendum238.TransferCount.dichotomy,"[Quot.sound, propext]"
+TransferCount.lean,107,public,R2D.Addendum238.TransferCount.absent_forces_binary,"[Quot.sound, propext]"
+TransferCount.lean,115,public,R2D.Addendum238.TransferCount.binary_admitted,"[propext, Quot.sound]"
+TransferCount.lean,125,public,R2D.Addendum238.TransferCount.repeatable_admitted,[]
+TransferCount.lean,130,public,R2D.Addendum238.TransferCount.classification,"[Quot.sound, propext]"
+Rank.lean,23,public,R2D.Addendum238.Rank.proportional_cross,[]
+Rank.lean,62,public,R2D.Addendum238.Rank.isolated_return,[]
+Rank.lean,66,public,R2D.Addendum238.Rank.copies_zero,[]
+Rank.lean,71,public,R2D.Addendum238.Rank.isolated_nonzero,[]
+Rank.lean,81,public,R2D.Addendum238.Rank.dimension_step,"[propext, Quot.sound]"
+Rank.lean,105,public,R2D.Addendum238.Rank.dimension_bound,"[propext, Quot.sound]"
+Rank.lean,110,public,R2D.Addendum238.Rank.decreasing,"[propext, Quot.sound]"
+Rank.lean,115,public,R2D.Addendum238.Rank.singlet_excludes_two,"[Classical.choice, propext, Quot.sound]"
+Rank.lean,125,public,R2D.Addendum238.Rank.singlet_binary,"[Classical.choice, propext, Quot.sound]"
+Rank.lean,152,public,R2D.Addendum238.Rank.last_cross,"[Classical.choice, propext, Quot.sound]"
+Rank.lean,177,public,R2D.Addendum238.Rank.transfer_laws,"[propext, Quot.sound, Classical.choice]"
+Rank.lean,181,public,R2D.Addendum238.Rank.alternatives,"[Quot.sound, propext, Classical.choice]"
+Rank.lean,184,public,R2D.Addendum238.Rank.finite_capacity,"[Quot.sound, propext, Classical.choice]"
+Rank.lean,194,public,R2D.Addendum238.Rank.singlet_record,"[Classical.choice, propext, Quot.sound]"
+Models.lean,40,public,R2D.Addendum238.Models.unrestricted_balance,"[propext, Quot.sound]"
+Models.lean,45,public,R2D.Addendum238.Models.unrestricted_relations,"[propext, Quot.sound]"
+Models.lean,49,public,R2D.Addendum238.Models.binary_edge,"[propext, Quot.sound, Classical.choice]"
+Models.lean,54,public,R2D.Addendum238.Models.binary_balance,"[propext, Quot.sound]"
+Models.lean,60,public,R2D.Addendum238.Models.binary_relations,"[propext, Quot.sound]"
+Models.lean,71,public,R2D.Addendum238.Models.shifted_min,"[propext, Quot.sound]"
+Models.lean,75,public,R2D.Addendum238.Models.shifted_support,"[propext, Quot.sound, Classical.choice]"
+Models.lean,79,public,R2D.Addendum238.Models.shifted_back,"[propext, Quot.sound]"
+Models.lean,88,public,R2D.Addendum238.Models.shifted_balance,"[propext, Quot.sound]"
+Models.lean,100,public,R2D.Addendum238.Models.shifted_source_witness,"[propext, Quot.sound]"
+Models.lean,110,public,R2D.Addendum238.Models.shifted_three_fails,"[propext, Quot.sound]"
+Models.lean,118,public,R2D.Addendum238.Models.clipped_returns,"[propext, Quot.sound]"
+Models.lean,124,public,R2D.Addendum238.Models.clipped_fails,"[propext, Quot.sound]"
+Exchange.lean,41,public,R2D.Addendum238.Exchange.of_response_map,[]
+Exchange.lean,49,public,R2D.Addendum238.Exchange.drop_prefix,[]
+Exchange.lean,63,public,R2D.Addendum238.Exchange.transfer_zero,[]
+Exchange.lean,77,public,R2D.Addendum238.Exchange.two_positions,[]
+Exchange.lean,89,public,R2D.Addendum238.Exchange.exchange_sum,[]
+Exchange.lean,97,public,R2D.Addendum238.Exchange.exchange_sign,[]
+Spin.lean,29,public,R2D.Addendum238.Spin.first_route,"[propext, Quot.sound]"
+Spin.lean,34,public,R2D.Addendum238.Spin.second_route,"[propext, Quot.sound]"
+Spin.lean,45,public,R2D.Addendum238.Spin.gram,"[propext, Quot.sound]"
+Spin.lean,48,public,R2D.Addendum238.Spin.square_area,"[propext, Quot.sound]"
+Spin.lean,53,public,R2D.Addendum238.Spin.overlap,"[propext, Quot.sound]"
+Atoms.lean,51,public,R2D.Addendum238.Atoms.put_perm,[]
+Atoms.lean,61,public,R2D.Addendum238.Atoms.sort_perm,[]
+Atoms.lean,77,public,R2D.Addendum238.Atoms.by_sort,"[propext, Quot.sound]"
+Atoms.lean,86,public,R2D.Addendum238.Atoms.s_modes,[]
+Atoms.lean,88,public,R2D.Addendum238.Atoms.p_modes,[]
+Atoms.lean,92,public,R2D.Addendum238.Atoms.helium_same,"[propext, Quot.sound]"
+Atoms.lean,96,public,R2D.Addendum238.Atoms.helium_distinct,"[propext, Quot.sound]"
+Atoms.lean,101,public,R2D.Addendum238.Atoms.carbon_same,"[propext, Quot.sound]"
+Atoms.lean,107,public,R2D.Addendum238.Atoms.carbon_distinct,"[propext, Quot.sound]"
+Atoms.lean,114,public,R2D.Addendum238.Atoms.nitrogen_three,"[propext, Quot.sound]"
+Atoms.lean,123,public,R2D.Addendum238.Atoms.nitrogen_high,[]
+Atoms.lean,125,public,R2D.Addendum238.Atoms.nitrogen_half,[]
+Atoms.lean,132,public,R2D.Addendum238.Atoms.shell_capacity,"[propext, Quot.sound]"

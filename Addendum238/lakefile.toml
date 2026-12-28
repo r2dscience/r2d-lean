@@ -1,0 +1,27 @@
+name = "r2d238"
+version = "0.1.0"
+defaultTargets = ["Words", "Returns", "TransferCount", "Rank", "Models", "Exchange", "Spin", "Atoms"]
+
+[[lean_lib]]
+name = "Words"
+
+[[lean_lib]]
+name = "Returns"
+
+[[lean_lib]]
+name = "TransferCount"
+
+[[lean_lib]]
+name = "Rank"
+
+[[lean_lib]]
+name = "Models"
+
+[[lean_lib]]
+name = "Exchange"
+
+[[lean_lib]]
+name = "Spin"
+
+[[lean_lib]]
+name = "Atoms"

@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/17] Built Exchange
+✔ [4/17] Built Returns
+✔ [6/17] Built Words
+✔ [8/17] Built TransferCount
+✔ [10/17] Built Spin
+✔ [12/17] Built Atoms
+✔ [14/17] Built Rank
+✔ [16/17] Built Models
+Build completed successfully.
+PASS. 8 modules and 223 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+77 named theorems matched the index.

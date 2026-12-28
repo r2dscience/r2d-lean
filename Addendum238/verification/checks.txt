@@ -1,0 +1,10 @@
+PASS  Unlimited and binary examples. Two-mode caps 1 to 20.
+PASS  The truncated capacity-two count violates the reverse identity.
+Two hidden labels, vectors in ordered modes A0,A1,B0,B1,C0,C1: {(0, 3, 4): 1, (0, 2, 5): -1} {(1, 2, 4): -1, (0, 3, 4): 1}
+PASS  Both routes and all four returns for hidden dimensions 1 to 16.
+PASS  1s2 ['1S'] magnetic substates 1
+PASS  1s2s ['1S', '3S'] magnetic substates 4
+PASS  2p3p ['1D', '1P', '1S', '3D', '3P', '3S'] magnetic substates 36
+PASS  2p2 ['1D', '1S', '3P'] magnetic substates 15
+PASS  2p3 ['2D', '2P', '4S'] magnetic substates 20
+PASS  Spin-resolved shell capacities through n = 10.
