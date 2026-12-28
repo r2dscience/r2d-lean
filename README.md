@@ -6,6 +6,21 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 233–235 · Mathematics Before Occupancy
+
+[Open the shared Lean project](Addenda233-235/README.md) · [Proof guide](Addenda233-235/PROOFS.md) · [Theorem index](Addenda233-235/THEOREMS.md) · [Axiom audit](Addenda233-235/verification/axioms.txt) · [Verification record](Addenda233-235/verification/clean-run.txt)
+
+**[233 · Mathematics Before Occupancy](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-233-mathematics-before-occupancy.md)**  
+An enclosing comparison determines which alternatives count together before any one of them is occupied. Two enclosures can admit the same occupied history and every adjacent total while assigning opposite signs to a multiplicity difference. A three-place comparison recovers the distinction.
+
+**[234 · Physical Realization Is Constrained by Mathematical Compatibility](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-234-physical-realization-is-constrained-by-mathematical-compatibility.md)**  
+Any sufficient physical state must distinguish two preparations if the same subsequent test requires different responses. In the three-place model the minimum is one, three, four or twelve states, according to which endings the enclosure must recognize.
+
+**[235 · Prime Recurrence and the Elementary Multiplicity of Replacement](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-235-prime-recurrence-and-the-elementary-multiplicity-of-replacement.md)**  
+The displacement of hidden changes identifies the compatible extensions of a joint recurrence. At a prime power the smallest nonconstant classification stable under common addition and rotation has $p$ classes. Requiring completion through $r$ successive differences needs exactly $p^r$ states when every hidden ending is permitted.
+
+The nine modules contain 250 named theorems. The shared module proves that an undersized record must merge two beginnings that a permitted ending distinguishes.
+
 ## Addendum 232 · What Must a Fixed Area Distinguish?
 
 [Open the Lean project](Addendum232/README.md) · [Proof guide](Addendum232/PROOFS.md) · [Theorem index](Addendum232/verification/theorems.csv) · [Verification record](Addendum232/verification/run.txt) · [Canon manuscript](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-232-what-must-a-fixed-area-distinguish.md)

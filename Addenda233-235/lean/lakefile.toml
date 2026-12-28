@@ -1,0 +1,30 @@
+name = "r2d233to235"
+version = "0.1.0"
+defaultTargets = ["AllFolds", "Joining", "Minimum", "PrimeWeight", "Priority", "Realization", "Recurrence", "Replacement", "Synthesis"]
+
+[[lean_lib]]
+name = "AllFolds"
+
+[[lean_lib]]
+name = "Joining"
+
+[[lean_lib]]
+name = "Minimum"
+
+[[lean_lib]]
+name = "PrimeWeight"
+
+[[lean_lib]]
+name = "Priority"
+
+[[lean_lib]]
+name = "Realization"
+
+[[lean_lib]]
+name = "Recurrence"
+
+[[lean_lib]]
+name = "Replacement"
+
+[[lean_lib]]
+name = "Synthesis"

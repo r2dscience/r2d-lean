@@ -1,0 +1,82 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/19] Built Joining
+✔ [4/19] Built Replacement
+✔ [6/19] Built PrimeWeight
+✔ [8/19] Built Priority
+✔ [10/19] Built Realization
+✔ [12/19] Built Recurrence
+✔ [14/19] Built Synthesis
+✔ [16/19] Built AllFolds
+✔ [18/19] Built Minimum
+Build completed successfully.
+PASS. 9 modules and 534 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+250 named theorems match their audited declarations.
+Running numerical/closures.py
+Three positions. All 12 records realized by two passages including blanks.
+Minimum sizes and distinct numbers of matching ending records: [(3, [4]), (4, [3]), (12, [1])]
+Zero classes tried: 2048. Sizes of the admissible quotients: [1, 3, 4, 12]
+Exact integer determinants of successive differences: 126 through depth 7.
+Finite domains: 61
+exceptions 16
+quotients 188
+single cycle 80
+updates 7972
+All mathematical checks passed.
+Running numerical/verify.py
+All proper divisor families with total through length 24 : 161
+Complete proper readings, exact Smith forms, lengths 2 to 64 passed.
+Return to each coarse mark. a = 1 , indices for ratios 2..12: [2, 3, 2, 5, 1, 7, 2, 3, 1, 11, 1]
+Return to each coarse mark. a = 2 , indices for ratios 2..12: [4, 9, 4, 25, 1, 49, 4, 9, 1, 121, 1]
+Return to each coarse mark. a = 3 , indices for ratios 2..12: [8, 27, 8, 125, 1, 343, 8, 27, 1, 1331, 1]
+Return to each coarse mark. a = 4 , indices for ratios 2..12: [16, 81, 16, 625, 1, 2401, 16, 81, 1, 14641, 1]
+Return to each coarse mark. a = 5 , indices for ratios 2..12: [32, 243, 32, 3125, 1, 16807, 32, 243, 1, 161051, 1]
+All hidden ternary differences at lengths 2 to 11: 26598
+n | nonconstant | recover alone | separate positions but fail with all proper counts
+2 | 2 | 2 | 0
+3 | 6 | 6 | 0
+4 | 14 | 8 | 0
+5 | 30 | 30 | 0
+6 | 62 | 36 | 0
+7 | 126 | 126 | 0
+8 | 254 | 160 | 0
+9 | 510 | 450 | 0
+10 | 1022 | 740 | 0
+11 | 2046 | 2046 | 0
+12 | 4094 | 2592 | 24
+13 | 8190 | 8190 | 0
+14 | 16382 | 12824 | 0
+Total nonconstant patterns: 32738
+Mixed-prime witnesses on applicable lengths through 120 passed.
+All exact checks passed.
+Running numerical/spectral_006.py
+Smooth profile of width 0.15, at the trivial Galois level.
+                           Positive ordinates
+  (a,b)          40           80          160          320         target
+  (4, 6)  -0.00021460   0.00000753  -0.00000001   0.00000000   0.00000000
+  (4, 8)   2.77148413   2.77254385   2.77258857   2.77258872   2.77258872
+ (4, 12)   4.39224618   4.39440215   4.39444892   4.39444915   4.39444915
+ (4, 16)   2.77048889   2.77259763   2.77258858   2.77258872   2.77258872
+ (4, 24)  -0.00102394  -0.00003929  -0.00000001  -0.00000000   0.00000000
+Maximum change, 192 vs 256 quadrature nodes: 5.60e-14
+Maximum discrepancy at 320 positive ordinates: 2.42e-10
+Numerical checks only. There is no certified tail bound.
+Running numerical/compare_006.py
+a = 4. Window width 0.078. First 320 positive ordinates from Evaluation 006.
+n   b    index       log index        80 zeros       160 zeros      320 zeros       difference
+ 2   8       16     2.772588722     2.770677843     2.772510969     2.772587912   -8.105e-07
+ 3  12       81     4.394449155     4.391515526     4.394327769     4.394448030   -1.125e-06
+ 4  16       16     2.772588722     2.770784374     2.772512977     2.772588067   -6.553e-07
+ 5  20      625     6.437751650     6.433592778     6.437575227     6.437749775   -1.875e-06
+ 6  24        1     0.000000000    -0.000105222    -0.000000532     0.000000032   +3.179e-08
+ 7  28     2401     7.783640596     7.778416894     7.783427627     7.783638496   -2.101e-06
+ 8  32       16     2.772588722     2.770942664     2.772516400     2.772588003   -7.192e-07
+ 9  36       81     4.394449155     4.391743072     4.394321982     4.394447926   -1.229e-06
+10  40        1     0.000000000    -0.000115805     0.000023124    -0.000000788   -7.881e-07
+11  44    14641     9.591581091     9.585407735     9.591322541     9.591578734   -2.357e-06
+12  48        1     0.000000000     0.000974750    -0.000034836     0.000000680   +6.798e-07
+Max absolute discrepancies from log index at 80, 160, 320:
+6.1734e-03 2.5855e-04 2.3572e-06
+Largest change in partial sums between 192 and 256 nodes: 1.190e-13
+No certified bound on the uncomputed terms. Values near zero are signed residuals.
+PASS

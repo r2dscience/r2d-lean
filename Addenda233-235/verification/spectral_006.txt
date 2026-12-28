@@ -1,0 +1,11 @@
+Smooth profile of width 0.15, at the trivial Galois level.
+                           Positive ordinates
+  (a,b)          40           80          160          320         target
+  (4, 6)  -0.00021460   0.00000753  -0.00000001   0.00000000   0.00000000
+  (4, 8)   2.77148413   2.77254385   2.77258857   2.77258872   2.77258872
+ (4, 12)   4.39224618   4.39440215   4.39444892   4.39444915   4.39444915
+ (4, 16)   2.77048889   2.77259763   2.77258858   2.77258872   2.77258872
+ (4, 24)  -0.00102394  -0.00003929  -0.00000001  -0.00000000   0.00000000
+Maximum change, 192 vs 256 quadrature nodes: 5.60e-14
+Maximum discrepancy at 320 positive ordinates: 2.42e-10
+Numerical checks only. There is no certified tail bound.

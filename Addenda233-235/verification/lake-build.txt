@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/19] Built Joining
+✔ [4/19] Built Replacement
+✔ [6/19] Built PrimeWeight
+✔ [8/19] Built Priority
+✔ [10/19] Built Realization
+✔ [12/19] Built Recurrence
+✔ [14/19] Built Synthesis
+✔ [16/19] Built AllFolds
+✔ [18/19] Built Minimum
+Build completed successfully.

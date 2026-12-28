@@ -1,0 +1,10 @@
+Three positions. All 12 records realized by two passages including blanks.
+Minimum sizes and distinct numbers of matching ending records: [(3, [4]), (4, [3]), (12, [1])]
+Zero classes tried: 2048. Sizes of the admissible quotients: [1, 3, 4, 12]
+Exact integer determinants of successive differences: 126 through depth 7.
+Finite domains: 61
+exceptions 16
+quotients 188
+single cycle 80
+updates 7972
+All mathematical checks passed.
