@@ -1,0 +1,35 @@
+# Proof guide
+
+Josh E. Baker · December 29, 2026 · Addenda 245 and 246
+
+The project uses Lean 4.19.0 and its standard library. There are 62 named theorems for 245 and 63 for 246. [THEOREMS.md](THEOREMS.md) gives exact lines. The audit counts 310 theorem declarations when Lean-generated auxiliary declarations are included. It allows only the standard dependencies `propext`, `Quot.sound` and `Classical.choice`. There are no admitted proofs, added axioms or external theorem imports from the anonymous arithmetic project.
+
+## 245 · From the absolute shtuka to selection arithmetic
+
+Sections 245.1–7 introduce the external release, compare the label and scale conventions in Evaluation 006 and explain the earlier result of Addendum 176. The label calculation is the group identity for the inverse of a product, applied under the stated common choice of finite labels. The following local proofs concern the mathematical models in §§245.8–12.
+
+| Manuscript | Checked result and assumptions |
+|---|---|
+| §245.8 · [Balance](lean/R2D245/Balance.lean) | `compensated_iff` assumes the same total on both sides, with commutative, associative and cancellative addition. The population term agrees precisely when the sum of the other two terms agrees. `exchange` proves compensation under an explicit offset. The near-equilibrium assumption and measured values come from the experiment. |
+| §245.9 · [Selections](lean/R2D245/Selections.lean) | `choose` defines the coefficients by Pascal recursion. `choose_positive` and `occupancy_step` prove the exact positive integer counts and the cross-multiplied binding ratio for every admissible step. The identification of these coefficients with choices of labelled motors uses the model in the paper. Entropy, the logarithm and the large-population approximation are explained in the text. |
+| §245.10 · [Selections](lean/R2D245/Selections.lean) | `frobenius_coeff`, `lucas`, `completed_digit` and `selection_section` give the prime-field equalities coefficient by coefficient. The formal proof uses arithmetic on natural numbers. The rotation argument is an alternative explanation of the prime case. |
+| §245.11 · [Selections](lean/R2D245/Selections.lean) | `last_position` and `position_section` prove the shift by one between selection size and the degree that records the last selected position. `iterated_section`, `selection_digit` and `recover_count` show how to recover all digits at one prime. |
+| §245.11 · [Completion](lean/R2D245/Completion.lean) | `completion_identity`, `substitution_alone`, `complete_record` and `complete_comp` give the endpoint rule for integer series. `complete_unique` proves agreement on finite polynomials for a linear operator satisfying the short-block, full-block and shift laws. The origin and block length are fixed. Nothing forces every model to admit those laws. |
+| §245.12 · [Orbit](lean/R2D245/Orbit.lean) | `invariant_iff` and `exact_iff_injective` distinguish constancy on connected classes from their exact separation. `compatible_but_not_exact` supplies a nonconstant example. `no_positive_return` treats the positive integer scale model. The positive real scale argument is elementary in the text. |
+| §245.12 · [Balance](lean/R2D245/Balance.lean) | `transfer_invariance` requires a map that respects the transitions and readings. `invariant_without_intertwiner` shows why common invariance alone cannot supply that map. |
+
+## 246 · Exactly what remains undecided
+
+| Manuscript | Checked result and assumptions |
+|---|---|
+| §§246.2–3 · [Panels](lean/R2D246/Panels.lean) | `agree_iff_digits` and `agree_iff_remainder` characterize one comparison. `panel_iff_remainder` gives equality modulo the least common multiple for an arbitrary finite list. `bounded_panel` and `larger_indistinguishable` give the two sides of the result. `fresh_prime_separates` produces a single new prime working for every starting count. The list can be empty or contain repeated bases and zero depths. |
+| §246.4 · [Universality](lean/R2D246/Universality.lean) | `renew_changes_label`, `renew_two_steps` and `renew_no_strict_extension` give an indefinitely renewable two-label example. The permitted equal pairs are represented by their common label. `always_iff_infinite_profiles` assumes finitely many answers per test and uses finite lists of jointly readable tests. It concerns the family of records, not the number of possibilities in each individual fibre. |
+| §246.5 · [Clocks](lean/R2D246/Clocks.lean) | `project_lift`, `lift_unique` and `all_lifts` count every lift from period m to mk. `same_trace` proves agreement as functions of elapsed time. `six_iff` and `seven_iff` calculate the periods. `no_period_detector` excludes any decoder using only the six-dial history. `seventh_test` compares current phase after a known reset. |
+| §246.6 · [Universality](lean/R2D246/Universality.lean) | `numbers_refinable` and `each_number_identifiable` separate uniform finite recovery from identification of an individual number. `recovery_iff` and `recovery_unique` apply on attained records. A decoder obtained by choice need not be computable. |
+| §§246.4, 246.6–7 · [Admissibility](lean/R2D246/Admissibility.lean) | `free_strict_iff` constructs extensions of nonempty answer sets. `universal_extension_iff_no_maximal` concerns an explicitly given admissibility relation. `no_terminal_decoder`, `postprocessing_insufficient` and `reference_iff` assume both terminal and extended cases exist with equal internal reports. A universal claim about physical observers would require that premise in every setting. |
+
+## Sources and interpretation
+
+The [1998 measurements](https://doi.org/10.1073/pnas.95.6.2944), [1999 comparison](https://doi.org/10.1016/S0006-3495(99)77100-6), [2000 thermodynamic treatment](https://doi.org/10.1023/A:1005615925390) and [2022 explicit multiplicity](https://doi.org/10.1021/acs.langmuir.2c01622) play distinct roles. The retrospective use of the word *shtuka* identifies the comparison that motivated the question. The numerical correspondence starts with the binomial coefficients in the 2022 paper.
+
+The arithmetic sources are pinned to [constantterm/gln at the revision checked by Andrew Sutherland](https://github.com/constantterm/gln/tree/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474). See [the scaling equation](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Motives/AbelianVarieties/Shtukas/Scaling/Defs.lean#L61-L64), [the representation-specific conditions](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Motives/AbelianVarieties/Shtukas/Statement/RepresentationHasShtuka.lean#L30-L59) and [the independent check](https://math.mit.edu/~drew/gln/). The draft records the status observed at 15:31 UTC on December 29, 2026. These external claims are separate from the 125 local theorems. The proofs here do not construct an arithmetic shtuka from experimental observations, formalize all of R²D, or settle the existence of an ultimate physical enclosure.

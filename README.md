@@ -6,6 +6,18 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 245–246 · The absolute shtuka and the limits of mathematical unification
+
+[Lean project](Addenda245-246/README.md) · [Proof guide](Addenda245-246/PROOFS.md) · [Theorem index](Addenda245-246/THEOREMS.md) · [Axiom audit](Addenda245-246/verification/axioms.txt) · [Verification record](Addenda245-246/verification/clean-run.txt) · [Independent checks](Addenda245-246/verification/examples.txt) · [Checksums](Addenda245-246/SHA256SUMS)
+
+**[245 · The Absolute Shtuka and the Arithmetic of Recursive Replacement](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-245-the-absolute-shtuka-and-the-arithmetic-of-recursive-replacement.md)**
+The binomial coefficients that count motor arrangements also give the prime-field selection identities. A specified completion rule counts each finished block once. The invariance of a reading alone leaves the arithmetic action undetermined.
+
+**[246 · The Universality of Enclosure and the Limits of Mathematical Unification](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-246-the-universality-of-enclosure-and-the-limits-of-mathematical-unification.md)**
+A finite family of prime comparisons determines the count modulo the least common multiple of its cutoffs. A complete record determines whether an enclosure is final exactly when all admissible cases giving that record agree on finality.
+
+The project includes 62 named theorems for 245 and 63 for 246. The guide separates the local proofs from the external arithmetic construction and the interpretation of the muscle measurements.
+
 ## Addenda 243–244 · Enclosing multiplicity
 
 [Lean project](Addenda243-244/README.md) · [Proof guide](Addenda243-244/PROOFS.md) · [Theorem index](Addenda243-244/THEOREMS.md) · [Axiom audit](Addenda243-244/verification/axioms.txt) · [Verification record](Addenda243-244/verification/clean-run.txt) · [Independent checks](Addenda243-244/verification/examples.txt) · [Checksums](Addenda243-244/SHA256SUMS)

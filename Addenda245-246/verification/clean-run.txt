@@ -1,0 +1,23 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/11] Built R2D245.Balance
+✔ [3/11] Built R2D245.Orbit
+✔ [4/11] Built R2D246.Universality
+✔ [5/11] Built R2D246.Admissibility
+✔ [6/11] Built R2D245.Selections
+✔ [7/11] Built R2D245.Completion
+✔ [9/11] Built R2D246.Panels
+✔ [10/11] Built R2D246.Clocks
+Build completed successfully.
+PASS. 8 modules and 310 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+62 named theorems for 245 and 63 for 246.
+245.2 | Curve modulo 5: 7 affine points, 1 at infinity, a_5 = -2.
+245.9 | Five motors: 1, 5, 10, 10, 5, 1. Binding-step identity checked for N <= 13.
+245.10 | Frobenius and Lucas checks at six primes. C(6,2) mod 6 = 3.
+245.11 | Endpoint section, retraction and composition for block lengths 1 to 10.
+246.2 | N = 13 and 38 agree through degree 24 modulo 5 and differ at degree 25.
+246.3 | Verified five lists, including repeats, depth zero and the empty list, on 0..840.
+246.4 | Both renewal labels alternate at every step and return in two.
+246.5 | 420 starting positions x 420 elapsed counts. Seventh dial at returns: 0,4,1,5,2,6,3.
+246.6 | All eight binary reference assignments checked at a fixed report.
+PASS
