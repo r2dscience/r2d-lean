@@ -1,0 +1,6 @@
+242.1–2  1600 calibrated comparisons including 320 matched step counts. Zero case checked.
+242.3    Four shared final marks. Identical tests 0 through 256. One elementary reading separates all four pairs.
+242.4–5  512 occupation restrictions and 5184 bounded overlap comparisons.
+242.6    2304 positive reading pairs. For 4 and 6 the only coprime step counts are 2 and 3.
+242.7    2304 joint readings in units of ln 2 including 1728 with nonzero area change. Common value for A and B is ln 2.
+PASS. All finite checks use exact arithmetic.

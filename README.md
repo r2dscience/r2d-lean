@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 242 · The Incompatibility of Quantum and Gravitational Readability
+
+[Canon](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-242-the-incompatibility-of-quantum-and-gravitational-readability.md) · [Lean project](Addendum242/README.md) · [Proof guide](Addendum242/PROOFS.md) · [Theorem index](Addendum242/THEOREMS.md) · [Axiom audit](Addendum242/verification/axioms.txt) · [Verification record](Addendum242/verification/clean-run.txt) · [Independent checks](Addendum242/verification/examples.txt)
+
+Suppose two quantum energy spacings count enclosing and local cycles under one calibration. If both measurements span the same number of occupation steps, their ratio recovers the directed recurrence even when the observer never sees an enclosing return. A gravitational readability horizon excludes that joint reading for the same observer.
+
+Six modules contain 67 named theorems for Addendum 242. Two unchanged modules supply 34 theorems from Addendum 241.
+
 ## Addenda 239–241 · Gravitational Area and the Unreadability of Its Recurrence
 
 [Open the shared Lean project](Addenda239-241/README.md) · [Proof guide](Addenda239-241/PROOFS.md) · [Theorem index](Addenda239-241/THEOREMS.md) · [Axiom audit](Addenda239-241/verification/axioms.txt) · [Verification record](Addenda239-241/verification/clean-run.txt) · [Independent checks](Addenda239-241/verification/examples.txt)

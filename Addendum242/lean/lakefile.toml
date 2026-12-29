@@ -1,0 +1,27 @@
+name = "r2d242"
+version = "0.1.0"
+defaultTargets = ["QuantumSpacingAndRecurrence","Readability","Calibration","Selection","Comparison","Horizon","Gains","Connection"]
+
+[[lean_lib]]
+name = "QuantumSpacingAndRecurrence"
+
+[[lean_lib]]
+name = "Readability"
+
+[[lean_lib]]
+name = "Calibration"
+
+[[lean_lib]]
+name = "Selection"
+
+[[lean_lib]]
+name = "Comparison"
+
+[[lean_lib]]
+name = "Horizon"
+
+[[lean_lib]]
+name = "Gains"
+
+[[lean_lib]]
+name = "Connection"

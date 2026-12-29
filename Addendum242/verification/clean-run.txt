@@ -1,0 +1,20 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/17] Built Selection
+✔ [4/17] Built Gains
+✔ [6/17] Built QuantumSpacingAndRecurrence
+✔ [8/17] Built Readability
+✔ [10/17] Built Calibration
+✔ [12/17] Built Comparison
+✔ [14/17] Built Horizon
+✔ [16/17] Built Connection
+Build completed successfully.
+PASS. 8 modules and 152 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+101 named theorems match their audited declarations (67 for 242 and 34 from 241).
+242.1–2  1600 calibrated comparisons including 320 matched step counts. Zero case checked.
+242.3    Four shared final marks. Identical tests 0 through 256. One elementary reading separates all four pairs.
+242.4–5  512 occupation restrictions and 5184 bounded overlap comparisons.
+242.6    2304 positive reading pairs. For 4 and 6 the only coprime step counts are 2 and 3.
+242.7    2304 joint readings in units of ln 2 including 1728 with nonzero area change. Common value for A and B is ln 2.
+PASS. All finite checks use exact arithmetic.
+PASS
