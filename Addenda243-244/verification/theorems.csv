@@ -1,0 +1,158 @@
+Module,Line,Theorem,Axioms
+R2D243/Clock.lean,28,R2D243.Clock.change_reference,"[Quot.sound, propext]"
+R2D243/Clock.lean,52,R2D243.Clock.clock_agrees,[propext]
+R2D243/Clock.lean,58,R2D243.Clock.hidden_iff_calibration_hidden,"[Quot.sound, propext]"
+R2D243/Clock.lean,68,R2D243.Clock.readable_iff_calibrated,"[Classical.choice, Quot.sound, propext]"
+R2D243/Clock.lean,75,R2D243.Clock.horizon_excludes_calibration,"[Classical.choice, Quot.sound, propext]"
+R2D243/Clock.lean,82,R2D243.Clock.fixed_calibration_resolves,"[Classical.choice, Quot.sound, propext]"
+R2D243/Clock.lean,89,R2D243.Clock.one_per_period,"[Classical.choice, Quot.sound, propext]"
+R2D243/Clock.lean,99,R2D243.Clock.same_periods_two_rates,[]
+R2D243/Clock.lean,108,R2D243.Clock.additional_reading_suffices,"[Classical.choice, Quot.sound, propext]"
+R2D243/Clock.lean,120,R2D243.Clock.period_record_matters,[]
+R2D243/Comparison.lean,22,R2D243.Comparison.catalogue_table,"[Classical.choice, Quot.sound, propext]"
+R2D243/Comparison.lean,29,R2D243.Comparison.recover_positive,"[Classical.choice, Quot.sound, propext]"
+R2D243/Comparison.lean,36,R2D243.Comparison.same_observation_different_primaries,"[Classical.choice, Quot.sound, propext]"
+R2D243/Comparison.lean,48,R2D243.Comparison.factor_transfer_counts,"[Classical.choice, Quot.sound, propext]"
+R2D243/Comparison.lean,54,R2D243.Comparison.first_transfer,"[Classical.choice, Quot.sound, propext]"
+R2D243/Comparison.lean,65,R2D243.Comparison.length_le_x,"[Quot.sound, propext]"
+R2D243/Comparison.lean,72,R2D243.Comparison.length_at_one,"[Quot.sound, propext]"
+R2D243/Comparison.lean,78,R2D243.Comparison.primitive_two_iff,[propext]
+R2D243/Comparison.lean,83,R2D243.Comparison.two_passage_witness,"[Quot.sound, propext]"
+R2D243/Comparison.lean,95,R2D243.Comparison.length_obstruction,"[Quot.sound, propext]"
+R2D243/Cycles.lean,45,R2D243.Cycles.weight_append,[propext]
+R2D243/Cycles.lean,53,R2D243.Cycles.weight_perm,"[Quot.sound, propext]"
+R2D243/Cycles.lean,74,R2D243.Cycles.copies_length,[propext]
+R2D243/Cycles.lean,80,R2D243.Cycles.copies_injective,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,93,R2D243.Cycles.starts_length,[propext]
+R2D243/Cycles.lean,105,R2D243.Cycles.copies_preserve_nodup,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,117,R2D243.Cycles.repeated_distinct_starts,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,124,R2D243.Cycles.copies_rotate,[propext]
+R2D243/Cycles.lean,130,R2D243.Cycles.copies_add,[propext]
+R2D243/Cycles.lean,137,R2D243.Cycles.starts_chunk,[propext]
+R2D243/Cycles.lean,156,R2D243.Cycles.starts_block,[propext]
+R2D243/Cycles.lean,167,R2D243.Cycles.starts_blocks_mem,"[Quot.sound, propext]"
+R2D243/Cycles.lean,177,R2D243.Cycles.starts_copies_mem,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,184,R2D243.Cycles.proper_power_not_primitive,"[Quot.sound, propext]"
+R2D243/Cycles.lean,211,R2D243.Cycles.primitive_copies_iff,"[Quot.sound, propext]"
+R2D243/Cycles.lean,219,R2D243.Cycles.commuting_blocks,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,239,R2D243.Cycles.rotation_split,"[Quot.sound, propext]"
+R2D243/Cycles.lean,256,R2D243.Cycles.unpowered_starts,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,286,R2D243.Cycles.primitive_iff_no_power,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,295,R2D243.Cycles.marked_starts,[]
+R2D243/Cycles.lean,306,R2D243.Cycles.rooted_weight,"[Quot.sound, propext]"
+R2D243/Cycles.lean,354,R2D243.Cycles.packet_weight,"[Quot.sound, propext]"
+R2D243/Cycles.lean,366,R2D243.Cycles.block_weight,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,379,R2D243.Cycles.weighted_flatMap,[propext]
+R2D243/Cycles.lean,386,R2D243.Cycles.cycle_log_coefficient,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,398,R2D243.Cycles.lower_congr,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,414,R2D243.Cycles.exponents_unique,"[Classical.choice, Quot.sound, propext]"
+R2D243/Cycles.lean,426,R2D243.Cycles.positive_counts,"[Classical.choice, Quot.sound, propext]"
+R2D243/FirstCounts.lean,28,R2D243.FirstCounts.binomial_recurrence,[]
+R2D243/FirstCounts.lean,37,R2D243.FirstCounts.eisenstein_terms,[propext]
+R2D243/FirstCounts.lean,40,R2D243.FirstCounts.first_coefficients,[propext]
+R2D243/FirstCounts.lean,47,R2D243.FirstCounts.first_four,[propext]
+R2D243/FirstCounts.lean,61,R2D243.FirstCounts.rotation_classes,"[Classical.choice, Quot.sound, propext]"
+R2D243/FirstCounts.lean,66,R2D243.FirstCounts.increasing_iff,"[Classical.choice, Quot.sound, propext]"
+R2D243/FirstCounts.lean,75,R2D243.FirstCounts.pairs_spec,"[Quot.sound, propext]"
+R2D243/FirstCounts.lean,86,R2D243.FirstCounts.append_row,[propext]
+R2D243/FirstCounts.lean,90,R2D243.FirstCounts.no_duplicate_pairs,"[Classical.choice, Quot.sound, propext]"
+R2D243/FirstCounts.lean,105,R2D243.FirstCounts.twice_length,"[Quot.sound, propext]"
+R2D243/FirstCounts.lean,113,R2D243.FirstCounts.triangular,"[Quot.sound, propext]"
+R2D243/FirstCounts.lean,123,R2D243.FirstCounts.two_passage_count,"[Quot.sound, propext]"
+R2D243/FirstCounts.lean,141,R2D243.FirstCounts.no_length_preserving_map,"[Quot.sound, propext]"
+R2D243/Interference.lean,76,R2D243.Interference.add_mul,[]
+R2D243/Interference.lean,79,R2D243.Interference.zero_add,[]
+R2D243/Interference.lean,81,R2D243.Interference.one_mul,[]
+R2D243/Interference.lean,83,R2D243.Interference.zero_mul,[]
+R2D243/Interference.lean,85,R2D243.Interference.neg_neg,[]
+R2D243/Interference.lean,91,R2D243.Interference.neg_mul,[]
+R2D243/Interference.lean,94,R2D243.Interference.norm_real,[propext]
+R2D243/Interference.lean,97,R2D243.Interference.norm_scale,"[Quot.sound, propext]"
+R2D243/Interference.lean,102,R2D243.Interference.norm_product,"[Quot.sound, propext]"
+R2D243/Interference.lean,115,R2D243.Interference.trace_at_level,[propext]
+R2D243/Interference.lean,123,R2D243.Interference.phase_power,"[Quot.sound, propext]"
+R2D243/Interference.lean,131,R2D243.Interference.factor_adjacent,"[Quot.sound, propext]"
+R2D243/Interference.lean,139,R2D243.Interference.coherent_cleared,"[Quot.sound, propext]"
+R2D243/Interference.lean,151,R2D243.Interference.adjacent_cleared,"[Quot.sound, propext]"
+R2D243/Interference.lean,156,R2D243.Interference.recorded_cleared,[propext]
+R2D243/Interference.lean,161,R2D243.Interference.common_phase,"[Quot.sound, propext]"
+R2D243/Interference.lean,166,R2D243.Interference.coherent_probability,"[Quot.sound, propext]"
+R2D243/Interference.lean,176,R2D243.Interference.recorded_probability,"[Quot.sound, propext]"
+R2D243/Interference.lean,183,R2D243.Interference.two_level_return,"[Quot.sound, propext]"
+R2D243/Interference.lean,194,R2D243.Interference.adjacent_levels,"[Quot.sound, propext]"
+R2D243/Interference.lean,205,R2D243.Interference.constructive_destructive,"[Quot.sound, propext]"
+R2D243/Interference.lean,216,R2D243.Interference.normalized_integer_return,"[Quot.sound, propext]"
+R2D243/Interference.lean,229,R2D243.Interference.recorded_data_insufficient,[]
+R2D243/Interference.lean,242,R2D243.Interference.three_four_five,[]
+R2D243/Readability.lean,24,R2D.A241.rate_trans,"[Quot.sound, propext]"
+R2D243/Readability.lean,35,R2D.A241.same_local_iff,[propext]
+R2D243/Readability.lean,56,R2D.A241.rate_decoder_iff,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,73,R2D.A241.hidden_iff_no_decoder,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,78,R2D.A241.hidden_iff_unequal,[propext]
+R2D243/Readability.lean,87,R2D.A241.hidden_forces_unequal,[propext]
+R2D243/Readability.lean,93,R2D.A241.injective_counter,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,113,R2D.A241.walk_concat,[]
+R2D243/Readability.lean,122,R2D.A241.repeated_tail,[]
+R2D243/Readability.lean,129,R2D.A241.hidden_forces_repeat,[propext]
+R2D243/Readability.lean,142,R2D.A241.walk_strict,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,154,R2D.A241.strict_counter,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,177,R2D.A241.walk_strict_prefix,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,193,R2D.A241.strict_prefix_counter,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,230,R2D.A241.exact_tick_counter,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,240,R2D.A241.width_bound,[propext]
+R2D243/Readability.lean,249,R2D.A241.ambiguity_bound,[propext]
+R2D243/Readability.lean,257,R2D.A241.hidden_requires_width,"[Quot.sound, propext]"
+R2D243/Readability.lean,267,R2D.A241.resolved_tick_counter,"[Classical.choice, Quot.sound, propext]"
+R2D243/Readability.lean,278,R2D.A241.sharp_width,"[Quot.sound, propext]"
+R2D243/Readability.lean,293,R2D.A241.denominator_needed,[propext]
+R2D243/Readability.lean,308,R2D.A241.origin_needed,[propext]
+R2D243/Spectrum.lean,25,R2D243.Spectrum.prescribed_part,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,38,R2D243.Spectrum.fixed_by_principal_part,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,54,R2D243.Spectrum.extremal_unique,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,59,R2D243.Spectrum.positive_agreement,[propext]
+R2D243/Spectrum.lean,63,R2D243.Spectrum.full_series_eq_iff,[propext]
+R2D243/Spectrum.lean,75,R2D243.Spectrum.split_iff,"[Classical.choice, Quot.sound, propext]"
+R2D243/Spectrum.lean,80,R2D243.Spectrum.recover_constant,"[Classical.choice, Quot.sound, propext]"
+R2D243/Spectrum.lean,85,R2D243.Spectrum.monster_split,[]
+R2D243/Spectrum.lean,86,R2D243.Spectrum.leech_split,[]
+R2D243/Spectrum.lean,88,R2D243.Spectrum.change_by_twenty_four,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,100,R2D243.Spectrum.table_entry,[propext]
+R2D243/Spectrum.lean,107,R2D243.Spectrum.first_row,[propext]
+R2D243/Spectrum.lean,112,R2D243.Spectrum.table_iff_positives,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,124,R2D243.Spectrum.same_table,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,128,R2D243.Spectrum.recover_series_with_zero,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,140,R2D243.Spectrum.no_primary_decoder,"[Quot.sound, propext]"
+R2D243/Spectrum.lean,148,R2D243.Spectrum.no_extremality_test,"[Quot.sound, propext]"
+R2D244/Classification.lean,31,R2D244.Classification.induced_iff_coherent,[Classical.choice]
+R2D244/Classification.lean,45,R2D244.Classification.induced_unique,[Quot.sound]
+R2D244/Classification.lean,57,R2D244.Classification.history_projection,[]
+R2D244/Classification.lean,74,R2D244.Classification.implementations_complete,[propext]
+R2D244/Classification.lean,77,R2D244.Classification.implementations_nodup,[]
+R2D244/Classification.lean,107,R2D244.Classification.A_admissible,[]
+R2D244/Classification.lean,112,R2D244.Classification.B_admissible,[]
+R2D244/Classification.lean,117,R2D244.Classification.A_ne_B,[]
+R2D244/Classification.lean,123,R2D244.Classification.admissible_iff,[Quot.sound]
+R2D244/Classification.lean,148,R2D244.Classification.admissible_coherent,[]
+R2D244/Classification.lean,156,R2D244.Classification.history_alternates,[]
+R2D244/Classification.lean,162,R2D244.Classification.same_history,[Quot.sound]
+R2D244/Classification.lean,166,R2D244.Classification.same_W,[Quot.sound]
+R2D244/Classification.lean,172,R2D244.Classification.no_decoder,[Quot.sound]
+R2D244/Classification.lean,181,R2D244.Classification.substitution_decides,[Quot.sound]
+R2D244/Direction.lean,33,R2D244.Direction.mem_pairs_iff,[propext]
+R2D244/Direction.lean,37,R2D244.Direction.pairs_nodup,[]
+R2D244/Direction.lean,39,R2D244.Direction.total_pairs,[]
+R2D244/Direction.lean,45,R2D244.Direction.counts_A,[]
+R2D244/Direction.lean,47,R2D244.Direction.counts_B,[]
+R2D244/Direction.lean,49,R2D244.Direction.counts_exhaust_pairs,[Quot.sound]
+R2D244/Direction.lean,53,R2D244.Direction.counts_positive,[Quot.sound]
+R2D244/Direction.lean,59,R2D244.Direction.marks_do_not_descend,[Quot.sound]
+R2D244/Direction.lean,69,R2D244.Direction.direction_iff_substitution,[Quot.sound]
+R2D244/Direction.lean,73,R2D244.Direction.reverse_iff_distinction,[Quot.sound]
+R2D244/Direction.lean,79,R2D244.Direction.no_direction_decoder,[Quot.sound]
+R2D244/Direction.lean,106,R2D244.Direction.cross_identity,"[Quot.sound, propext]"
+R2D244/Direction.lean,112,R2D244.Direction.log_identity,"[Quot.sound, propext]"
+R2D244/Direction.lean,126,R2D244.Direction.total_reading,"[Quot.sound, propext]"
+R2D244/Direction.lean,134,R2D244.Direction.deltaS_zero,[]
+R2D244/Direction.lean,142,R2D244.Direction.deltaP_values,[]
+R2D244/Direction.lean,149,R2D244.Direction.opposite_signs,[]
+R2D244/Direction.lean,159,R2D244.Direction.direction_reversal,"[Quot.sound, propext]"

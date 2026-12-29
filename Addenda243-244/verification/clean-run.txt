@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/12] Built R2D244.Classification
+✔ [3/12] Built R2D243.Spectrum
+✔ [4/12] Built R2D243.Readability
+✔ [5/12] Built R2D243.FirstCounts
+✔ [6/12] Built R2D243.Interference
+✔ [7/12] Built R2D243.Cycles
+✔ [8/12] Built R2D243.Clock
+✔ [9/12] Built R2D244.Direction
+✔ [11/12] Built R2D243.Comparison
+Build completed successfully.
+PASS. 9 modules and 304 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+102 named theorems for 243, 33 for 244 and 22 from 241.
+243: level counts, entropy comparison, 64 bidegrees, 65 phase samples and 512 clock ratios passed.
+244: all 16 binary classifications checked. Admissible state-0 classes and counts: {'ab': (5, 3), 'ad': (3, 5)}
+PASS

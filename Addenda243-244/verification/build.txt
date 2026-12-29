@@ -1,0 +1,10 @@
+✔ [2/12] Built R2D244.Classification
+✔ [3/12] Built R2D243.Readability
+✔ [4/12] Built R2D243.Spectrum
+✔ [5/12] Built R2D243.Clock
+✔ [6/12] Built R2D243.FirstCounts
+✔ [7/12] Built R2D243.Interference
+✔ [8/12] Built R2D243.Cycles
+✔ [9/12] Built R2D244.Direction
+✔ [11/12] Built R2D243.Comparison
+Build completed successfully.

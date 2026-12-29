@@ -1,0 +1,11 @@
+name = "r2d243244"
+version = "0.1.0"
+defaultTargets = ["R2D243", "R2D244"]
+
+[[lean_lib]]
+name = "R2D243"
+globs = ["R2D243.+"]
+
+[[lean_lib]]
+name = "R2D244"
+globs = ["R2D244.+"]

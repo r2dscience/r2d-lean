@@ -6,6 +6,18 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 243–244 · Enclosing multiplicity
+
+[Lean project](Addenda243-244/README.md) · [Proof guide](Addenda243-244/PROOFS.md) · [Theorem index](Addenda243-244/THEOREMS.md) · [Axiom audit](Addenda243-244/verification/axioms.txt) · [Verification record](Addenda243-244/verification/clean-run.txt) · [Independent checks](Addenda243-244/verification/examples.txt) · [Checksums](Addenda243-244/SHA256SUMS)
+
+**[243 · Enclosing Multiplicity in Quantum Gravity](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-243-enclosing-multiplicity-in-quantum-gravity.md)**
+A complete table of positive cycle counts can leave the number of primary states unresolved. A clock measuring quantum periods recovers gravitational recurrence precisely when the observer can also establish the occurrences per period against a readable local count.
+
+**[244 · The Ontological Priority of Enclosing Multiplicity](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-244-the-ontological-priority-of-enclosing-multiplicity.md)**
+Two classifications yield the same local counts and the same observed alternation for all time. With the allowed extensions held fixed, the direction of enclosing possibility reverses. One substitution distinguishes the classifications.
+
+The project includes 102 named theorems for 243, 33 for 244 and 22 from 241. The guide identifies the external modular results and the orbit enumeration hypothesis.
+
 ## Addendum 242 · The Incompatibility of Quantum and Gravitational Readability
 
 [Canon](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-242-the-incompatibility-of-quantum-and-gravitational-readability.md) · [Lean project](Addendum242/README.md) · [Proof guide](Addendum242/PROOFS.md) · [Theorem index](Addendum242/THEOREMS.md) · [Axiom audit](Addendum242/verification/axioms.txt) · [Verification record](Addendum242/verification/clean-run.txt) · [Independent checks](Addendum242/verification/examples.txt)

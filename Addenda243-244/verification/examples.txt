@@ -1,0 +1,2 @@
+243: level counts, entropy comparison, 64 bidegrees, 65 phase samples and 512 clock ratios passed.
+244: all 16 binary classifications checked. Admissible state-0 classes and counts: {'ab': (5, 3), 'ad': (3, 5)}
