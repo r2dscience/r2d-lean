@@ -1,0 +1,24 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/15] Built Gains
+✔ [4/15] Built ExactMean
+✔ [6/15] Built Readability
+✔ [8/15] Built Area
+✔ [10/15] Built Renewal
+✔ [12/15] Built Partitions
+✔ [14/15] Built Passages
+Build completed successfully.
+PASS. 7 modules and 312 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+130 named theorems match their audited declarations.
+239. All 527 small threshold counts agree with full enumeration. Resolution 4 gives [5, 13, 29]
+| 256 | 16 | 797 | 104 | 1.499990 |
+| 1,024 | 32 | 3,209 | 200 | 1.215575 |
+| 4,096 | 64 | 12,853 | 420 | 1.107967 |
+| 16,384 | 128 | 51,433 | 824 | 1.051578 |
+| 65,536 | 256 | 205,861 | 1,604 | 1.024777 |
+| 262,144 | 512 | 823,473 | 3,260 | 1.012514 |
+| 1,048,576 | 1,024 | 3,294,097 | 6,428 | 1.006149 |
+240. Word and totals counts, 24 update maps, three partitions and 30 two-step renewals agree.
+241. All 4 terminal readings admit both rates. One intermediate mark resolves all 8 records.
+241. 3,750 whole-count comparisons and 2,304 signed resolution comparisons agree.
+PASS

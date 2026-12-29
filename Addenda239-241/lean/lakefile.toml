@@ -1,0 +1,25 @@
+name = "r2d239to241"
+version = "0.1.0"
+defaultTargets = ["Area", "ExactMean", "Gains", "Partitions", "Passages", "Readability", "Renewal"]
+
+[[lean_lib]]
+name = "Area"
+
+[[lean_lib]]
+name = "Gains"
+
+[[lean_lib]]
+name = "Partitions"
+
+[[lean_lib]]
+name = "Passages"
+
+[[lean_lib]]
+name = "Readability"
+
+[[lean_lib]]
+name = "Renewal"
+
+
+[[lean_lib]]
+name = "ExactMean"

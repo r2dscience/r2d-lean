@@ -1,0 +1,162 @@
+# Gravitational Area and the Unreadability of Its Recurrence · Theorem index
+
+Each link opens the named declaration in the verified source. The audit also checks Lean-generated declarations.
+
+[Guide](PROOFS.md) · [Machine-readable index](verification/theorems.csv) · [Axiom audit](verification/axioms.txt)
+
+## 239 · Continuous Gravitational Geometry from Discrete Multiplicity
+
+### Area · 21
+
+- [R2D.A239.fact_pos](lean/Area.lean#L15)
+- [R2D.A239.peak_ratio](lean/Area.lean#L24)
+- [R2D.A239.common_ratio](lean/Area.lean#L39)
+- [R2D.A239.ratio_strict](lean/Area.lean#L50)
+- [R2D.A239.ratio_reduced](lean/Area.lean#L54)
+- [R2D.A239.numerator_residue](lean/Area.lean#L59)
+- [R2D.A239.no_integer_ratio](lean/Area.lean#L68)
+- [R2D.A239.no_integer_increase](lean/Area.lean#L77)
+- [R2D.A239.room](lean/Area.lean#L117)
+- [R2D.A239.limit_transfer](lean/Area.lean#L127)
+- [R2D.A239.bracket_difference](lean/Area.lean#L177)
+- [R2D.A239.adjacent_vanishes](lean/Area.lean#L199)
+- [R2D.A239.grid_endpoints](lean/Area.lean#L219)
+- [R2D.A239.grid_increment](lean/Area.lean#L225)
+- [R2D.A239.fine_grid](lean/Area.lean#L229)
+- [R2D.A239.binomial_four](lean/Area.lean#L249)
+- [R2D.A239.marks_four](lean/Area.lean#L253)
+- [R2D.A239.count_bonus](lean/Area.lean#L259)
+- [R2D.A239.axial_growth](lean/Area.lean#L291)
+- [R2D.A239.steps_shift](lean/Area.lean#L315)
+- [R2D.A239.equal_subdivision](lean/Area.lean#L323)
+
+## 240 · The Distinction That Gravitational Quantization Must Preserve
+
+### Renewal · 47
+
+- [R2D.A240.tally_const](lean/Renewal.lean#L24)
+- [R2D.A240.tally_add](lean/Renewal.lean#L29)
+- [R2D.A240.transpose](lean/Renewal.lean#L37)
+- [R2D.A240.tally_le](lean/Renewal.lean#L47)
+- [R2D.A240.equal_terms](lean/Renewal.lean#L55)
+- [R2D.A240.single_term](lean/Renewal.lean#L65)
+- [R2D.A240.pair_unit](lean/Renewal.lean#L81)
+- [R2D.A240.pair_le](lean/Renewal.lean#L95)
+- [R2D.A240.pair_equal_terms](lean/Renewal.lean#L99)
+- [R2D.A240.fiber_total](lean/Renewal.lean#L112)
+- [R2D.A240.fiber_lower](lean/Renewal.lean#L125)
+- [R2D.A240.count_bound](lean/Renewal.lean#L136)
+- [R2D.A240.constant_fibers](lean/Renewal.lean#L140)
+- [R2D.A240.same_mean_iff_same_gain](lean/Renewal.lean#L147)
+- [R2D.A240.maximal_iff_separates](lean/Renewal.lean#L155)
+- [R2D.A240.doubling_iff](lean/Renewal.lean#L184)
+- [R2D.A240.ordered_count](lean/Renewal.lean#L198)
+- [R2D.A240.ordered_distinct](lean/Renewal.lean#L205)
+- [R2D.A240.ordered_exact](lean/Renewal.lean#L220)
+- [R2D.A240.retained_total_stable](lean/Renewal.lean#L231)
+- [R2D.A240.total_exact](lean/Renewal.lean#L236)
+- [R2D.A240.distinct_totals](lean/Renewal.lean#L251)
+- [R2D.A240.addBit_covers](lean/Renewal.lean#L261)
+- [R2D.A240.addBit_gain_is_variable](lean/Renewal.lean#L267)
+- [R2D.A240.arbitrarily_small](lean/Renewal.lean#L274)
+- [R2D.A240.denominator_at_depth](lean/Renewal.lean#L285)
+- [R2D.A240.repeated_ratio](lean/Renewal.lean#L294)
+- [R2D.A240.repeatable_integral](lean/Renewal.lean#L303)
+- [R2D.A240.repeated_increase](lean/Renewal.lean#L314)
+- [R2D.A240.finite_capacity](lean/Renewal.lean#L320)
+- [R2D.A240.prime_no_intermediate](lean/Renewal.lean#L333)
+- [R2D.A240.choose_above](lean/Renewal.lean#L353)
+- [R2D.A240.choose_self](lean/Renewal.lean#L365)
+- [R2D.A240.profiles_count](lean/Renewal.lean#L382)
+- [R2D.A240.covers_profiles](lean/Renewal.lean#L392)
+- [R2D.A240.profiles_polynomial](lean/Renewal.lean#L434)
+- [R2D.A240.covered_size](lean/Renewal.lean#L447)
+- [R2D.A240.totals_bound](lean/Renewal.lean#L469)
+- [R2D.A240.power_margin](lean/Renewal.lean#L481)
+- [R2D.A240.power_after_margin](lean/Renewal.lean#L490)
+- [R2D.A240.polynomial_smaller](lean/Renewal.lean#L501)
+- [R2D.A240.totals_subexponential](lean/Renewal.lean#L514)
+- [R2D.A240.profile_correct](lean/Renewal.lean#L521)
+- [R2D.A240.raise_injective](lean/Renewal.lean#L553)
+- [R2D.A240.profiles_distinct](lean/Renewal.lean#L557)
+- [R2D.A240.no_fixed_increase](lean/Renewal.lean#L576)
+- [R2D.A240.many_same_profile](lean/Renewal.lean#L593)
+
+### Partitions · 4
+
+- [R2D.A240.Partitions.sizes](lean/Partitions.lean#L14)
+- [R2D.A240.Partitions.retained](lean/Partitions.lean#L19)
+- [R2D.A240.Partitions.original_lost](lean/Partitions.lean#L25)
+- [R2D.A240.Partitions.original_recovered](lean/Partitions.lean#L31)
+
+## 241 · Gravitational Area and the Unreadability of Its Recurrence
+
+### Readability · 22
+
+- [R2D.A241.rate_trans](lean/Readability.lean#L24)
+- [R2D.A241.same_local_iff](lean/Readability.lean#L35)
+- [R2D.A241.rate_decoder_iff](lean/Readability.lean#L56)
+- [R2D.A241.hidden_iff_no_decoder](lean/Readability.lean#L73)
+- [R2D.A241.hidden_iff_unequal](lean/Readability.lean#L78)
+- [R2D.A241.hidden_forces_unequal](lean/Readability.lean#L87)
+- [R2D.A241.injective_counter](lean/Readability.lean#L93)
+- [R2D.A241.walk_concat](lean/Readability.lean#L113)
+- [R2D.A241.repeated_tail](lean/Readability.lean#L122)
+- [R2D.A241.hidden_forces_repeat](lean/Readability.lean#L129)
+- [R2D.A241.walk_strict](lean/Readability.lean#L142)
+- [R2D.A241.strict_counter](lean/Readability.lean#L154)
+- [R2D.A241.walk_strict_prefix](lean/Readability.lean#L177)
+- [R2D.A241.strict_prefix_counter](lean/Readability.lean#L193)
+- [R2D.A241.exact_tick_counter](lean/Readability.lean#L230)
+- [R2D.A241.width_bound](lean/Readability.lean#L240)
+- [R2D.A241.ambiguity_bound](lean/Readability.lean#L249)
+- [R2D.A241.hidden_requires_width](lean/Readability.lean#L257)
+- [R2D.A241.resolved_tick_counter](lean/Readability.lean#L267)
+- [R2D.A241.sharp_width](lean/Readability.lean#L278)
+- [R2D.A241.denominator_needed](lean/Readability.lean#L293)
+- [R2D.A241.origin_needed](lean/Readability.lean#L308)
+
+### ExactMean · 7
+
+- [R2D.A241.Exact.product_pos](lean/ExactMean.lean#L15)
+- [R2D.A241.Exact.passage_product](lean/ExactMean.lean#L23)
+- [R2D.A241.Exact.equal_powers](lean/ExactMean.lean#L39)
+- [R2D.A241.Exact.same_ends_iff](lean/ExactMean.lean#L59)
+- [R2D.A241.Exact.change_fraction](lean/ExactMean.lean#L67)
+- [R2D.A241.Exact.same_ratio_iff](lean/ExactMean.lean#L84)
+- [R2D.A241.Exact.mean_iff_length](lean/ExactMean.lean#L97)
+
+### Gains · 12
+
+- [R2D.A241.Gain.shuffle](lean/Gains.lean#L37)
+- [R2D.A241.Gain.transpose](lean/Gains.lean#L40)
+- [R2D.A241.Gain.times_zero](lean/Gains.lean#L43)
+- [R2D.A241.Gain.split_times](lean/Gains.lean#L48)
+- [R2D.A241.Gain.times_add](lean/Gains.lean#L56)
+- [R2D.A241.Gain.repeats_injective](lean/Gains.lean#L64)
+- [R2D.A241.Gain.log_of_step](lean/Gains.lean#L81)
+- [R2D.A241.Gain.telescope](lean/Gains.lean#L92)
+- [R2D.A241.Gain.passage](lean/Gains.lean#L103)
+- [R2D.A241.Gain.nonzero_gain](lean/Gains.lean#L113)
+- [R2D.A241.Gain.count_iff_mean](lean/Gains.lean#L121)
+- [R2D.A241.Gain.zero_gain_iff](lean/Gains.lean#L140)
+
+### Passages · 17
+
+- [R2D.A241.one_native_collision](lean/Passages.lean#L19)
+- [R2D.A241.common_lower](lean/Passages.lean#L26)
+- [R2D.A241.binary_no_growth](lean/Passages.lean#L31)
+- [R2D.A241.explicit_mean_one](lean/Passages.lean#L42)
+- [R2D.A241.distinct_geometry](lean/Passages.lean#L44)
+- [R2D.A241.observation_loses_rate](lean/Passages.lean#L47)
+- [R2D.A241.fixed_gain_reads](lean/Passages.lean#L55)
+- [R2D.A241.mean_readable_iff_rate](lean/Passages.lean#L65)
+- [R2D.A241.no_common_mark](lean/Passages.lean#L89)
+- [R2D.A241.whole_mean_readable_iff_rate](lean/Passages.lean#L108)
+- [R2D.A241.once_pairs](lean/Passages.lean#L141)
+- [R2D.A241.left_fours](lean/Passages.lean#L142)
+- [R2D.A241.right_fours](lean/Passages.lean#L143)
+- [R2D.A241.two_step_histories](lean/Passages.lean#L144)
+- [R2D.A241.common_output](lean/Passages.lean#L153)
+- [R2D.A241.witness_hides](lean/Passages.lean#L157)
+- [R2D.A241.extra_mark_recovers](lean/Passages.lean#L159)

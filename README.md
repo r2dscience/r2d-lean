@@ -6,6 +6,23 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 239–241 · Gravitational Area and the Unreadability of Its Recurrence
+
+[Open the shared Lean project](Addenda239-241/README.md) · [Proof guide](Addenda239-241/PROOFS.md) · [Theorem index](Addenda239-241/THEOREMS.md) · [Axiom audit](Addenda239-241/verification/axioms.txt) · [Verification record](Addenda239-241/verification/clean-run.txt) · [Independent checks](Addenda239-241/verification/examples.txt)
+
+**[239 · Continuous Gravitational Geometry from Discrete Multiplicity](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-239-continuous-gravitational-geometry-from-discrete-multiplicity.md)**  
+Admitting all pairs at a new threshold changes a whole count. In the limiting family of Addendum 208, adjacent ratios can approach one from above, and a doubling can be divided into arbitrarily many equal logarithmic increments.
+
+**[240 · The Distinction That Gravitational Quantization Must Preserve](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-240-the-distinction-that-gravitational-quantization-must-preserve.md)**  
+The same local choices can supply either ordered histories or their totals. At fixed branching, the receiving multiplicity repeats a common factor exactly when the mean number of continuation pairs identified as one stays the same.
+
+**[241 · Gravitational Area and the Unreadability of Its Recurrence](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-241-gravitational-area-and-the-unreadability-of-its-recurrence.md)**  
+Four local closures and a fourfold change in multiplicity can accompany one enclosing occurrence or two. Both passages admit every final realization. One observation at the second closure distinguishes them.
+
+Under the stated replacement law, with fixed branching, a readable local tally and a readable nonzero area change, the directed recurrence is recoverable exactly when the geometric mean of the identification multiplicities is recoverable.
+
+The seven modules contain 130 named theorems.
+
 ## Addendum 238 · Three Modes and the Pauli Principle
 
 [Canon](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-238-three-modes-and-the-pauli-principle.md) · [Lean project](Addendum238/README.md) · [Proof map](Addendum238/PROOFS.md) · [77 named theorems](Addendum238/verification/theorems.csv) · [Axiom audit](Addendum238/verification/axioms.txt) · [Verification record](Addendum238/verification/run.txt) · [Independent checks](Addendum238/verification/checks.txt)
