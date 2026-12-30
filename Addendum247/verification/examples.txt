@@ -1,0 +1,14 @@
+Four-cycle, selection formula, sine at 0 through 4096 agree.
+Complete product table and 4 different continuations verified for modulus 4
+Complete product table and 53 different continuations verified for modulus 53
+Prime-flip products verified through 90 by 90. Character 53 agrees at 2,3,5 and differs at 7.
+Bound 1 witness 2
+Bound 2 witness 3
+Bound 3 witness 7
+Bound 4 witness 73
+Bound 5 witness 241
+Bound 6 witness 2161
+Bound 7 witness 15121
+Bound 8 witness 161281
+Bound 9 witness 1088641
+Bound 10 witness 10886401

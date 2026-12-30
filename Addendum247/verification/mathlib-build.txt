@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib v4.19.0
+lean -DwarningAsError=true -o Characters247.olean Characters247.lean  PASS
+lean -DwarningAsError=true -o Primes247.olean Primes247.lean  PASS
+lean -DwarningAsError=true -o Jacobi247.olean Jacobi247.lean  PASS
+lean -DwarningAsError=true -o Cyclotomic247.olean Cyclotomic247.lean  PASS
+lean -DwarningAsError=true -o Synthesis247.olean Synthesis247.lean  PASS

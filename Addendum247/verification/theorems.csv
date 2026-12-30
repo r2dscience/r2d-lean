@@ -1,0 +1,148 @@
+build,module,name,path,line,axiom_dependencies
+Core,R2D247.Consequences,R2D247.state_refines_residue,lean/R2D247/Consequences.lean,12,"propext, Quot.sound"
+Core,R2D247.Consequences,R2D247.finite_states_give_finite_profiles,lean/R2D247/Consequences.lean,28,"propext, Quot.sound"
+Core,R2D247.Consequences,R2D247.profiles_are_states,lean/R2D247/Consequences.lean,50,Quot.sound
+Core,R2D247.Consequences,R2D247.finite_to_power_matching,lean/R2D247/Consequences.lean,61,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Consequences,R2D247.isolated_scalar,lean/R2D247/Consequences.lean,74,"propext, Quot.sound"
+Core,R2D247.Consequences,R2D247.isolated_exception,lean/R2D247/Consequences.lean,88,"propext, Quot.sound"
+Core,R2D247.Consequences,R2D247.PrimeFlip.product_profiles_iff,lean/R2D247/Consequences.lean,110,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Consequences,R2D247.PrimeFlip.additive_profiles_iff,lean/R2D247/Consequences.lean,119,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Consequences,R2D247.PrimeFlip.infinitely_many_additive_profiles,lean/R2D247/Consequences.lean,129,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Consequences,R2D247.PrimeFlip.masked_scalar,lean/R2D247/Consequences.lean,134,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Consequences,R2D247.PrimeFlip.masked_continues,lean/R2D247/Consequences.lean,138,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Consequences,R2D247.PrimeFlip.masked_infinite,lean/R2D247/Consequences.lean,142,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Consequences,R2D247.PrimeFlip.no_global_match,lean/R2D247/Consequences.lean,148,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Inverse,R2D247.Samples.covering_length,lean/R2D247/Inverse.lean,14,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Inverse,R2D247.Samples.covers_residues,lean/R2D247/Inverse.lean,33,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Inverse,R2D247.Samples.dvd_difference,lean/R2D247/Inverse.lean,57,"propext, Quot.sound"
+Core,R2D247.Inverse,R2D247.Samples.progression_hits,lean/R2D247/Inverse.lean,66,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Inverse,R2D247.Samples.inverse_mod,lean/R2D247/Inverse.lean,88,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.peel,lean/R2D247/Multiplicity.lean,18,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.realize_span,lean/R2D247/Multiplicity.lean,31,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.Reads.period,lean/R2D247/Multiplicity.lean,67,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.adequacy_iff,lean/R2D247/Multiplicity.lean,73,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.exact_panel,lean/R2D247/Multiplicity.lean,85,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.reads_iff_period,lean/R2D247/Multiplicity.lean,93,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.reads_iff_character,lean/R2D247/Multiplicity.lean,106,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.finite_profiles_iff_reads,lean/R2D247/Multiplicity.lean,116,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.binary_prime,lean/R2D247/Multiplicity.lean,122,"propext, Quot.sound"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.single_pair,lean/R2D247/Multiplicity.lean,131,"propext, Quot.sound"
+Core,R2D247.Multiplicity,R2D247.Multiplicity.single_pair_full,lean/R2D247/Multiplicity.lean,140,"propext, Quot.sound"
+Core,R2D247.PrimeBase,R2D247.PrimeFlip.prime_dvd_mul,lean/R2D247/PrimeBase.lean,15,propext
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.trial_spec,lean/R2D247/PrimeFlip.lean,23,"propext, Quot.sound"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.trial_prime,lean/R2D247/PrimeFlip.lean,52,"propext, Quot.sound"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.factors_count,lean/R2D247/PrimeFlip.lean,76,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.factors_peel,lean/R2D247/PrimeFlip.lean,92,propext
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.factors_one,lean/R2D247/PrimeFlip.lean,106,propext
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.factors_unique,lean/R2D247/PrimeFlip.lean,115,propext
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.factors_append,lean/R2D247/PrimeFlip.lean,125,propext
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.omegaCount_one,lean/R2D247/PrimeFlip.lean,133,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.omegaCount_prime,lean/R2D247/PrimeFlip.lean,136,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.omegaCount_mul,lean/R2D247/PrimeFlip.lean,140,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.sign_one,lean/R2D247/PrimeFlip.lean,148,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.sign_prime,lean/R2D247/PrimeFlip.lean,151,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.sign_values,lean/R2D247/PrimeFlip.lean,155,"propext, Quot.sound"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.sign_mul,lean/R2D247/PrimeFlip.lean,168,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.sign_flip,lean/R2D247/PrimeFlip.lean,178,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.read_invariant,lean/R2D247/PrimeFlip.lean,186,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_one,lean/R2D247/PrimeFlip.lean,193,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_zero_iff,lean/R2D247/PrimeFlip.lean,196,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_values,lean/R2D247/PrimeFlip.lean,203,"propext, Quot.sound"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_mul,lean/R2D247/PrimeFlip.lean,210,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.sign_no_tail,lean/R2D247/PrimeFlip.lean,228,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_one_no_period,lean/R2D247/PrimeFlip.lean,251,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_witness,lean/R2D247/PrimeFlip.lean,263,"propext, Quot.sound, Classical.choice"
+Core,R2D247.PrimeFlip,R2D247.PrimeFlip.masked_no_period,lean/R2D247/PrimeFlip.lean,273,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Profiles,R2D247.repeat_on_tail,lean/R2D247/Profiles.lean,29,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.from_equal_profiles,lean/R2D247/Profiles.lean,49,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.finite_implies_eventual,lean/R2D247/Profiles.lean,55,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.From.multiples,lean/R2D247/Profiles.lean,61,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.Period.congruent,lean/R2D247/Profiles.lean,68,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.Period.same_profile,lean/R2D247/Profiles.lean,78,"Quot.sound, propext"
+Core,R2D247.Profiles,R2D247.Period.finite,lean/R2D247/Profiles.lean,84,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.exists_least_period,lean/R2D247/Profiles.lean,91,"Quot.sound, propext, Classical.choice"
+Core,R2D247.Profiles,R2D247.LeastPeriod.divides,lean/R2D247/Profiles.lean,99,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.Period.promote,lean/R2D247/Profiles.lean,113,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.LeastPeriod.of_equal_profiles,lean/R2D247/Profiles.lean,123,"propext, Quot.sound"
+Core,R2D247.Profiles,R2D247.LeastPeriod.profile_iff,lean/R2D247/Profiles.lean,131,"propext, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.Scalar.one_ne,lean/R2D247/Reciprocity.lean,41,
+Core,R2D247.Reciprocity,R2D247.Scalar.nonzero_powers,lean/R2D247/Reciprocity.lean,45,
+Core,R2D247.Reciprocity,R2D247.Scalar.large_multiplier,lean/R2D247/Reciprocity.lean,53,"propext, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.Scalar.erase_transient,lean/R2D247/Reciprocity.lean,60,"propext, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.Scalar.least,lean/R2D247/Reciprocity.lean,71,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.Scalar.shorten,lean/R2D247/Reciprocity.lean,77,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Reciprocity,R2D247.Scalar.units,lean/R2D247/Reciprocity.lean,99,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Reciprocity,R2D247.Scalar.to_table,lean/R2D247/Reciprocity.lean,119,"propext, Quot.sound, Classical.choice"
+Core,R2D247.Reciprocity,R2D247.Realized.period,lean/R2D247/Reciprocity.lean,138,"propext, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.finite_profiles_iff_character,lean/R2D247/Reciprocity.lean,147,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.exact_classification,lean/R2D247/Reciprocity.lean,157,"propext, Classical.choice, Quot.sound"
+Core,R2D247.Reciprocity,R2D247.constant_if_never_zero,lean/R2D247/Reciprocity.lean,164,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Samples,R2D247.Samples.fixed_family_iff,lean/R2D247/Samples.lean,24,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Samples,R2D247.Samples.uniform_bound_iff,lean/R2D247/Samples.lean,53,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Samples,R2D247.Samples.last_square,lean/R2D247/Samples.lean,78,"propext, Quot.sound"
+Core,R2D247.Samples,R2D247.Samples.exists_nonsquare,lean/R2D247/Samples.lean,91,"Classical.choice, propext, Quot.sound"
+Core,R2D247.Samples,R2D247.Samples.eight_dvd_step,lean/R2D247/Samples.lean,129,propext
+Core,R2D247.Samples,R2D247.Samples.member_dvd_step,lean/R2D247/Samples.lean,134,propext
+Core,R2D247.Samples,R2D247.Samples.prime_not_dvd_step,lean/R2D247/Samples.lean,142,"propext, Quot.sound"
+Core,R2D247.Samples,R2D247.Samples.preserve_residue,lean/R2D247/Samples.lean,161,propext
+Core,R2D247.Samples,R2D247.Samples.simultaneous_nonsquares,lean/R2D247/Samples.lean,169,"Quot.sound, propext, Classical.choice"
+Core,R2D247.Samples,R2D247.Samples.every_sample_has_negative_signs,lean/R2D247/Samples.lean,205,"Quot.sound, propext, Classical.choice"
+Core,R2D247.Samples,R2D247.Samples.finite_match_of_kronecker_rule,lean/R2D247/Samples.lean,223,"Quot.sound, propext, Classical.choice"
+Core,R2D247.Samples,R2D247.Samples.negative_53,lean/R2D247/Samples.lean,233,
+Core,R2D247.Samples,R2D247.Samples.square_at_seven,lean/R2D247/Samples.lean,239,
+Core,R2D247.Samples,R2D247.Samples.power_mod_base,lean/R2D247/Samples.lean,253,propext
+Core,R2D247.Samples,R2D247.Samples.power26_values,lean/R2D247/Samples.lean,261,propext
+Core,R2D247.Samples,R2D247.Samples.chi53_mul,lean/R2D247/Samples.lean,268,propext
+Core,R2D247.Samples,R2D247.Samples.chi53_congruent,lean/R2D247/Samples.lean,275,propext
+Core,R2D247.Samples,R2D247.Samples.chi53_zero_iff,lean/R2D247/Samples.lean,279,propext
+Core,R2D247.Samples,R2D247.Samples.chi53_values,lean/R2D247/Samples.lean,284,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.report_eq_iff,lean/R2D247/TwoReadings.lean,20,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.report_onto,lean/R2D247/TwoReadings.lean,24,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.sameFibres_symm,lean/R2D247/TwoReadings.lean,31,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.translate_report,lean/R2D247/TwoReadings.lean,40,Classical.choice
+Core,R2D247.TwoReadings,R2D247.TwoReadings.translate_unique,lean/R2D247/TwoReadings.lean,45,"Classical.choice, Quot.sound"
+Core,R2D247.TwoReadings,R2D247.TwoReadings.translate_back,lean/R2D247/TwoReadings.lean,52,Classical.choice
+Core,R2D247.TwoReadings,R2D247.TwoReadings.sameFibres_iff,lean/R2D247/TwoReadings.lean,58,"Classical.choice, propext"
+Core,R2D247.TwoReadings,R2D247.TwoReadings.compatibility_transfer,lean/R2D247/TwoReadings.lean,77,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.descend_report,lean/R2D247/TwoReadings.lean,85,Classical.choice
+Core,R2D247.TwoReadings,R2D247.TwoReadings.intertwine,lean/R2D247/TwoReadings.lean,90,Classical.choice
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Powers.generator,lean/R2D247/TwoReadings.lean,112,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Powers.product,lean/R2D247/TwoReadings.lean,116,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.cyclotomic_match,lean/R2D247/TwoReadings.lean,123,
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.act_generator,lean/R2D247/TwoReadings.lean,148,propext
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.act_power,lean/R2D247/TwoReadings.lean,152,propext
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.act_compose,lean/R2D247/TwoReadings.lean,157,propext
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.chi_mul,lean/R2D247/TwoReadings.lean,161,propext
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.odd_sign,lean/R2D247/TwoReadings.lean,169,"propext, Quot.sound"
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.chi_zero_iff,lean/R2D247/TwoReadings.lean,177,"propext, Quot.sound"
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.odd_sameFibres,lean/R2D247/TwoReadings.lean,186,"propext, Quot.sound"
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.pair_determines_residue,lean/R2D247/TwoReadings.lean,200,propext
+Core,R2D247.TwoReadings,R2D247.TwoReadings.Four.profiles_iff,lean/R2D247/TwoReadings.lean,210,propext
+Mathlib,Characters247,R2D247.CharacterTable.toDirichlet_natCast,mathlib/Characters247.lean,37,"propext, Quot.sound, Classical.choice"
+Mathlib,Characters247,R2D247.period_of_dirichlet,mathlib/Characters247.lean,43,"propext, Quot.sound"
+Mathlib,Characters247,R2D247.finite_profiles_iff_dirichlet,mathlib/Characters247.lean,51,"propext, Quot.sound, Classical.choice"
+Mathlib,Characters247,R2D247.finite_profiles_iff_dirichlet_of_mul,mathlib/Characters247.lean,63,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.all_finite_dirichlet,mathlib/Cyclotomic247.lean,22,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.one_at_good_prime,mathlib/Cyclotomic247.lean,34,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.no_global_dirichlet,mathlib/Cyclotomic247.lean,46,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.masked_profiles_infinite,mathlib/Cyclotomic247.lean,54,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.powerAut_zeta,mathlib/Cyclotomic247.lean,74,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.pullback_powerAut,mathlib/Cyclotomic247.lean,86,"propext, Quot.sound, Classical.choice"
+Mathlib,Cyclotomic247,R2D247.Bridge.finite_to_cyclotomic,mathlib/Cyclotomic247.lean,94,"propext, Quot.sound, Classical.choice"
+Mathlib,Jacobi247,R2D247.Bridge.jacobi_remainder,mathlib/Jacobi247.lean,19,"propext, Classical.choice, Quot.sound"
+Mathlib,Jacobi247,R2D247.Bridge.jacobi_realized,mathlib/Jacobi247.lean,25,"propext, Quot.sound, Classical.choice"
+Mathlib,Jacobi247,R2D247.Bridge.nonsquare_zmod,mathlib/Jacobi247.lean,42,"propext, Quot.sound"
+Mathlib,Jacobi247,R2D247.Bridge.jacobi_negative,mathlib/Jacobi247.lean,52,"propext, Classical.choice, Quot.sound"
+Mathlib,Jacobi247,R2D247.Bridge.all_finite_jacobi,mathlib/Jacobi247.lean,71,"propext, Quot.sound, Classical.choice"
+Mathlib,Jacobi247,R2D247.Bridge.all_finite,mathlib/Jacobi247.lean,78,"propext, Quot.sound, Classical.choice"
+Mathlib,Primes247,R2D247.PrimeFlip.prime_iff_mathlib,mathlib/Primes247.lean,14,propext
+Mathlib,Primes247,R2D247.PrimeFlip.primesOneMod_mathlib,mathlib/Primes247.lean,18,"propext, Classical.choice, Quot.sound"
+Mathlib,Primes247,R2D247.PrimeFlip.masked_no_period_mathlib,mathlib/Primes247.lean,26,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.choose_agrees,mathlib/Synthesis247.lean,19,
+Mathlib,Synthesis247,R2D247.Bridge.fourth_root_imaginary,mathlib/Synthesis247.lean,30,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.four_cycle_sine,mathlib/Synthesis247.lean,42,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.multiplicity_harmonic,mathlib/Synthesis247.lean,48,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.binomial_sine,mathlib/Synthesis247.lean,56,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.panel_iff_dirichlet,mathlib/Synthesis247.lean,62,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.common_enclosure,mathlib/Synthesis247.lean,78,"propext, Quot.sound, Classical.choice"
+Mathlib,Synthesis247,R2D247.Bridge.one_prime_defeats_bound,mathlib/Synthesis247.lean,100,"propext, Quot.sound, Classical.choice"

@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+✔ [2/14] Built R2D247.PrimeBase
+✔ [3/14] Built R2D247.Profiles
+✔ [4/14] Built R2D247.Inverse
+✔ [5/14] Built R2D247.TwoReadings
+✔ [6/14] Built R2D247.PrimeFlip
+✔ [7/14] Built R2D247.Reciprocity
+✔ [8/14] Built R2D247.Samples
+✔ [9/14] Built R2D245.Selections
+✔ [10/14] Built R2D247.Consequences
+✔ [11/14] Built R2D246.Panels
+✔ [12/14] Built R2D247.Multiplicity
+✔ [13/14] Built R2D247
+Build completed successfully.

@@ -6,6 +6,16 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 247 · Arithmetic Reciprocity and the Compatibility of Addition and Multiplication
+
+[Lean project](Addendum247/README.md) · [Proof guide](Addendum247/PROOFS.md) · [Theorem index](Addendum247/THEOREMS.md) · [Core audit](Addendum247/verification/core-axioms.txt) · [Mathlib audit](Addendum247/verification/mathlib-axioms.txt) · [Checksums](Addendum247/SHA256SUMS)
+
+**[Read Addendum 247 in the canon](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-247-arithmetic-reciprocity-and-the-compatibility-of-addition-and-multiplication.md)** · [Eight-page PDF](Addendum247/R2D-Addendum-247-Arithmetic-Reciprocity.pdf) · December 29, 2026
+
+The parities of the counts for selecting one and two motors give the values of a sine wave at every integer. The general result identifies which finite records of selection multiplicities determine a Dirichlet character. The same least period specifies the additive continuations and the corresponding cyclotomic Galois character.
+
+The 147 named theorems include 119 in the standalone Lean project and 28 in the Mathlib supplement. They also verify a prime rule that agrees with some character on every finite sample, although no single character agrees globally.
+
 ## Addenda 245–246 · The absolute shtuka and the limits of mathematical unification
 
 [Lean project](Addenda245-246/README.md) · [Proof guide](Addenda245-246/PROOFS.md) · [Theorem index](Addenda245-246/THEOREMS.md) · [Axiom audit](Addenda245-246/verification/axioms.txt) · [Verification record](Addenda245-246/verification/clean-run.txt) · [Independent checks](Addenda245-246/verification/examples.txt) · [Checksums](Addenda245-246/SHA256SUMS)
