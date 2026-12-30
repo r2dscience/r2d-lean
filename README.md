@@ -6,6 +6,25 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 251–258 · Enclosing multiplicity and the absolute shtuka
+
+[Collected papers](Addenda251-258/R2D-Addenda-251-258.pdf) · [Lean project](Addenda251-258/README.md) · [Proof guide](Addenda251-258/PROOFS.md) · [Theorem index](Addenda251-258/THEOREMS.md) · [Axiom audit](Addenda251-258/verification/axioms.txt) · [Checksums](Addenda251-258/SHA256SUMS)
+
+The eight papers of December 30, 2026 ask what arithmetic preserves about an enclosing classification. At an interior depth, under the stated chart and support hypotheses, exchanging two positions fixes the finite reference flag exactly when the positions belong to the same class.
+
+| Canon paper | Lean source | PDF | Theorems and lemmas |
+|---|---|---|---:|
+| [251 · What Must Langlands Preserve?](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-251-what-must-langlands-preserve.md) | [Lean](Addenda251-258/R2D/Addendum251.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-251.pdf) | 28 |
+| [252 · How Much Arithmetic Does Enclosure Determine?](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-252-how-much-arithmetic-does-enclosure-determine.md) | [Lean](Addenda251-258/R2D/Addendum252.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-252.pdf) | 22 |
+| [253 · The Geometry of Compatible Replacements](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-253-the-geometry-of-compatible-replacements.md) | [Lean](Addenda251-258/R2D/Addendum253.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-253.pdf) | 24 |
+| [254 · The Arithmetic Cost of a Geometric Distinction](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-254-the-arithmetic-cost-of-a-geometric-distinction.md) | [Lean](Addenda251-258/R2D/Addendum254.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-254.pdf) | 22 |
+| [255 · What Does Arithmetic Height Count?](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-255-what-does-arithmetic-height-count.md) | [Lean](Addenda251-258/R2D/Addendum255.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-255.pdf) | 30 |
+| [256 · What Forces Equal Replacement Intervals?](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-256-what-forces-equal-replacement-intervals.md) | [Lean](Addenda251-258/R2D/Addendum256.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-256.pdf) | 28 |
+| [257 · The Enclosing Origin of the Arithmetic Reference](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-257-the-enclosing-origin-of-the-arithmetic-reference.md) | [Lean](Addenda251-258/R2D/Addendum257.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-257.pdf) | 18 |
+| [258 · Enclosing Multiplicity and the Absolute Shtuka](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-258-enclosing-multiplicity-and-the-absolute-shtuka.md) | [Lean](Addenda251-258/R2D/Addendum258.lean) | [PDF](Addenda251-258/pdf/R2D-Addendum-258.pdf) | 34 |
+
+The shared project [checks 206 named theorems and supporting lemmas](Addenda251-258/verification/verification.txt) in Lean 4.19.0. The [finite examples](Addenda251-258/verification/examples.txt) give independent calculations. The guide identifies the analytic and arithmetic arguments supplied in the papers and the assumptions on the proposed absolute shtuka.
+
 ## Addendum 250 · The Enclosing Origin of Higher-Dimensional Arithmetic Representations
 
 [Lean project](Addendum250/README.md) · [Proof guide](Addendum250/PROOFS.md) · [Theorem index](Addendum250/THEOREMS.md) · [Axiom audit](Addendum250/records/axioms.txt) · [Checksums](Addendum250/SHA256SUMS)

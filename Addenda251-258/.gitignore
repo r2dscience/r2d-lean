@@ -1,0 +1,8 @@
+.lake/
+build/
+__pycache__/
+*.pyc
+pdf/*.log
+pdf/*.tex
+pdf/*.out
+pdf/*.aux

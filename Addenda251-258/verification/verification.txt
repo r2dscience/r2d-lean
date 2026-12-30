@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Build and all individual warning-as-error checks passed.
+Addendum 251    28
+Addendum 252    22
+Addendum 253    24
+Addendum 254    22
+Addendum 255    30
+Addendum 256    28
+Addendum 257    18
+Addendum 258    34
+Total   206 named theorems and supporting lemmas.
+Every declaration passed #print axioms review. Only standard Lean logical axioms were allowed.
+Formal hypotheses are part of theorem statements. See PROOFS.md for scope.

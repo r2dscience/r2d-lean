@@ -1,0 +1,18 @@
+251   Signed completion passed for all 120 permutations through 12 powers, 1440 checks.
+252   Both lists contain 64 alternatives and all 16 signs. Fixed roots at 5 are 4 and 0.
+253   All six binary charts and endpoint second moments through length 14 passed.
+254   Direct graph intersections at 1, 3 and 9 positions and rational depth checks passed.
+255   Binary joining and 10,125 delay and window combinations passed.
+256   Joint closure counts at lengths 1 through 6 are [2, 5, 14, 41, 122, 365]
+257   Both directed counts passed at 800 window and resolution choices.
+N=4, W=2: 3 partitions and 18 exchanges passed
+N=4, W=2: all 4 within-class enumerations passed
+N=8, W=2: 105 partitions and 2940 exchanges passed
+N=8, W=2: all 16 within-class enumerations passed
+N=8, W=4: 35 partitions and 980 exchanges passed
+N=8, W=4: all 576 within-class enumerations passed
+n=2: 3 distinct nested binary partitions checked
+n=3: 315 distinct nested binary partitions checked
+base 2: 128 digit splits through length 4 passed
+base 3: 546 digit splits through length 4 passed
+base 5: 3710 digit splits through length 4 passed
