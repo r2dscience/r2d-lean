@@ -1,0 +1,14 @@
+Verified public theorem declarations: 153
+Private auxiliary theorems excluded from that total: 6
+  R2D.Square: 30
+  R2D.Pairs: 23
+  R2D.Dimension: 17
+  R2D.Minimum: 4
+  R2D.Quartic: 38
+  R2D.Global: 18
+  R2D.Bridge: 13
+  R2D.Expansion: 4
+  R2D.Theta: 6
+Public theorems using no axioms: 25
+Union of reported axioms: Classical.choice, Quot.sound, propext
+No unapproved axiom dependencies found.

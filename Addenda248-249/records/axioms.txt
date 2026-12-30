@@ -1,0 +1,151 @@
+'R2D.Passages.join_comm' depends on axioms: [propext]
+'R2D.Passages.subst_unit_left' depends on axioms: [propext]
+'R2D.Passages.subst_unit_right' depends on axioms: [propext]
+'R2D.Passages.subst_join_left' depends on axioms: [propext]
+'R2D.Passages.subst_empty_right' depends on axioms: [propext]
+'R2D.Passages.subst_join_right' depends on axioms: [propext]
+'R2D.Passages.subst_comm' depends on axioms: [propext]
+'R2D.Passages.subst_assoc' depends on axioms: [propext]
+'R2D.Passages.same_refl' does not depend on any axioms
+'R2D.Passages.same_symm' does not depend on any axioms
+'R2D.Passages.same_trans' does not depend on any axioms
+'R2D.Passages.join_congr' depends on axioms: [propext]
+'R2D.Passages.subst_congr_right' depends on axioms: [propext]
+'R2D.Passages.subst_congr' depends on axioms: [propext]
+'R2D.Passages.classes_join_comm' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.classes_join_assoc' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.classes_scale_comm' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.classes_scale_assoc' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.classes_distribute' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.length_join' depends on axioms: [propext]
+'R2D.Passages.length_subst' depends on axioms: [propext]
+'R2D.Passages.passage_add' depends on axioms: [propext]
+'R2D.Passages.word_eq_passage' depends on axioms: [propext]
+'R2D.Passages.passage_mul' depends on axioms: [propext]
+'R2D.Passages.atStep_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.atStep_add' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.atStep_mul' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.shift' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.cancel_block' does not depend on any axioms
+'R2D.Passages.cover_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Passages.leastPeriod_of_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Passages.finite_reversible_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Passages.return_reduces' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.separate_early' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.period_iff_mod' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.inverse_at_last' depends on axioms: [propext, Quot.sound]
+'R2D.Passages.distinct_inverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.inverse_distinction' does not depend on any axioms
+'R2D.Compensation.pair_iff_order_four' does not depend on any axioms
+'R2D.Compensation.Pair.HH' does not depend on any axioms
+'R2D.Compensation.Pair.H_ne_E' does not depend on any axioms
+'R2D.Compensation.Pair.RH' does not depend on any axioms
+'R2D.Compensation.Pair.HR' does not depend on any axioms
+'R2D.Compensation.Pair.LH' does not depend on any axioms
+'R2D.Compensation.Pair.HL' does not depend on any axioms
+'R2D.Compensation.Pair.R_ne_E' does not depend on any axioms
+'R2D.Compensation.Pair.L_ne_E' does not depend on any axioms
+'R2D.Compensation.Pair.R_ne_H' does not depend on any axioms
+'R2D.Compensation.Pair.L_ne_H' does not depend on any axioms
+'R2D.Compensation.Pair.distinguish' depends on axioms: [propext]
+'R2D.Compensation.Pair.table' depends on axioms: [propext]
+'R2D.Compensation.phase_index' does not depend on any axioms
+'R2D.Compensation.index_phase' depends on axioms: [propext]
+'R2D.Compensation.phase_eq' depends on axioms: [propext]
+'R2D.Compensation.phase_add' depends on axioms: [propext]
+'R2D.Compensation.phase_mul' depends on axioms: [propext]
+'R2D.Compensation.scale_join' does not depend on any axioms
+'R2D.Compensation.scale_comp' does not depend on any axioms
+'R2D.Compensation.Pair.power_phase' depends on axioms: [propext]
+'R2D.Compensation.Pair.powers_equal' depends on axioms: [propext]
+'R2D.Compensation.Pair.power_embedded' depends on axioms: [propext]
+'R2D.Compensation.Pair.power_substitution' depends on axioms: [propext]
+'R2D.Compensation.sign_scale' does not depend on any axioms
+'R2D.Compensation.chi4_one' does not depend on any axioms
+'R2D.Compensation.chi4_mul' depends on axioms: [propext]
+'R2D.Compensation.Pair.orientation_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.Pair.orientation_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.Pair.orientation_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.Pair.substitution_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.Pair.generator_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.z_distinguishes' does not depend on any axioms
+'R2D.Compensation.z_join' does not depend on any axioms
+'R2D.Compensation.z_power' depends on axioms: [propext]
+'R2D.Compensation.odd_phase' depends on axioms: [propext, Quot.sound]
+'R2D.Compensation.odd_power_involution' depends on axioms: [propext, Quot.sound]
+'R2D.Compensation.odd_power_i' depends on axioms: [propext, Quot.sound]
+'R2D.Compensation.Pair.odd_power_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Compensation.conjugation_obstruction' does not depend on any axioms
+'R2D.Compensation.Pair.no_commutative_extension' does not depend on any axioms
+'R2D.Selections.twice_pairs' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.pair_formula' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.pair_parity' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.chi_cases' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.minus_one_parity' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.selection_sign' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.selection_binomial' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.selection_equals_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Selections.paired_difference' depends on axioms: [propext, Quot.sound]
+'R2D.Selections.next_two_answers' depends on axioms: [propext]
+'R2D.Selections.paired_advance' depends on axioms: [propext]
+'R2D.Selections.independent_no_pair' does not depend on any axioms
+'R2D.PrimeAction.prime_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.PrimeAction.predecessor_divisor_moves' depends on axioms: [propext, Quot.sound]
+'R2D.PrimeAction.prime_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.PrimeAction.small_period_fixed' depends on axioms: [propext, Quot.sound]
+'R2D.PrimeAction.prime_action_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Direction.passage_monotone' does not depend on any axioms
+'R2D.Direction.strict_no_return' does not depend on any axioms
+'R2D.Direction.return_requires_equal_background' does not depend on any axioms
+'R2D.Direction.closed_passage_constant' does not depend on any axioms
+'R2D.Direction.no_inverse_at_strict_step' does not depend on any axioms
+'R2D.Direction.no_return_without_rise' does not depend on any axioms
+'R2D.Direction.required_iff_no_reciprocal' does not depend on any axioms
+'R2D.Direction.no_return_in_faithful_read' depends on axioms: [propext, Quot.sound]
+'R2D.Direction.reconstruct_renew' does not depend on any axioms
+'R2D.Direction.renew_reconstruct' does not depend on any axioms
+'R2D.Direction.renewal_doubles' does not depend on any axioms
+'R2D.Direction.renewal_strict' depends on axioms: [propext, Quot.sound]
+'R2D.Direction.renewal_no_undo' depends on axioms: [propext, Quot.sound]
+'R2D.Direction.lifted_strict' depends on axioms: [propext, Quot.sound]
+'R2D.Direction.carry_two' does not depend on any axioms
+'R2D.Direction.carry_four' depends on axioms: [propext]
+'R2D.Direction.carry_not_two' depends on axioms: [propext]
+'R2D.Direction.independent_two' depends on axioms: [propext]
+'R2D.Direction.carry_with_constant_background' depends on axioms: [propext]
+'R2D.Renewal.finest_compatible' does not depend on any axioms
+'R2D.Renewal.finest_refines' does not depend on any axioms
+'R2D.Renewal.kernel_compatible' does not depend on any axioms
+'R2D.Renewal.finest_respects_reading' does not depend on any axioms
+'R2D.Renewal.update_unique' depends on axioms: [Quot.sound]
+'R2D.Renewal.inverse_test' does not depend on any axioms
+'R2D.Renewal.distinct_inverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Renewal.renewal_total' does not depend on any axioms
+'R2D.Renewal.mark_preserved' does not depend on any axioms
+'R2D.Renewal.mark_compatible' does not depend on any axioms
+'R2D.Renewal.two_steps_iff' does not depend on any axioms
+'R2D.Renewal.same_mark_forces' does not depend on any axioms
+'R2D.Renewal.finest_renewal' does not depend on any axioms
+'R2D.Renewal.only_two_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Renewal.partitions_distinct' does not depend on any axioms
+'R2D.Renewal.renewal_action_trivial' does not depend on any axioms
+'R2D.Renewal.finestFour_compatible' does not depend on any axioms
+'R2D.Renewal.finestFour_closes' does not depend on any axioms
+'R2D.Renewal.finestFour_refines' does not depend on any axioms
+'R2D.Renewal.kernel_closes' does not depend on any axioms
+'R2D.Renewal.exact_four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Renewal.renewal_no_exact_four' does not depend on any axioms
+'R2D.Bridge.arithmetic_of_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Bridge.report_of_advance' does not depend on any axioms
+'R2D.Bridge.all_branches' does not depend on any axioms
+'R2D.Bridge.doubling_with_fixed_answer' does not depend on any axioms
+'R2D.Bridge.paired_exact' depends on axioms: [propext]
+'R2D.Bridge.paired_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Bridge.prime_moves_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Realizations.shared_successor' does not depend on any axioms
+'R2D.Realizations.same_fibre' does not depend on any axioms
+'R2D.Realizations.descend' depends on axioms: [Classical.choice]
+'R2D.Realizations.unique_reading' depends on axioms: [Quot.sound]
+'R2D.Realizations.inverse_invariant' depends on axioms: [Classical.choice]
+'R2D.Realizations.exact_four_invariant' depends on axioms: [Classical.choice]
+'R2D.Realizations.restrict_edges_changes_answer' depends on axioms: [propext]

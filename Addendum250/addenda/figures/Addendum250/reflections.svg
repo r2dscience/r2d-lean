@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="205" viewBox="0 0 760 205">
+<rect x="0" y="0" width="374" height="205" fill="#F4F7F8"/>
+<text x="187" y="25" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#152E43">Prime 3   ·   The pairs exchange</text>
+<path d="M102.0 81.0 L266.15191833421824 118.6583812649089" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M272.0 120.0 l-10.641215266363638 1.6626898853693186 l1.7888249801214737 -7.7974422210423215 Z" fill="#006D69"/>
+<path d="M272.0 81.0 L107.84808166578173 118.6583812649089" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M102.0 120.0 l8.852390286242166 -6.134752335673003 l1.7888249801214737 7.7974422210423215 Z" fill="#A44125"/>
+<rect x="27" y="37" width="150" height="42" rx="21" fill="#F0F5F5" stroke="#006D69" stroke-width="1"/>
+<text x="102" y="63.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#006D69">A</text>
+<circle cx="49" cy="58" r="15" fill="#006D69"/>
+<text x="49" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">0</text>
+<circle cx="155" cy="58" r="15" fill="#006D69"/>
+<text x="155" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">2</text>
+<rect x="197" y="37" width="150" height="42" rx="21" fill="#FDF0E6" stroke="#A44125" stroke-width="1"/>
+<text x="272" y="63.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#A44125">B</text>
+<circle cx="219" cy="58" r="15" fill="#A44125"/>
+<text x="219" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">1</text>
+<circle cx="325" cy="58" r="15" fill="#A44125"/>
+<text x="325" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">3</text>
+<rect x="27" y="122" width="150" height="42" rx="21" fill="#F0F5F5" stroke="#006D69" stroke-width="1"/>
+<text x="102" y="148.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#006D69">A</text>
+<circle cx="49" cy="143" r="15" fill="#006D69"/>
+<text x="49" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">0</text>
+<circle cx="155" cy="143" r="15" fill="#006D69"/>
+<text x="155" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">2</text>
+<rect x="197" y="122" width="150" height="42" rx="21" fill="#FDF0E6" stroke="#A44125" stroke-width="1"/>
+<text x="272" y="148.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#A44125">B</text>
+<circle cx="219" cy="143" r="15" fill="#A44125"/>
+<text x="219" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">1</text>
+<circle cx="325" cy="143" r="15" fill="#A44125"/>
+<text x="325" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">3</text>
+<text x="187" y="190" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#152E43">Trace  0      ·      Determinant  −1</text>
+<rect x="386" y="0" width="374" height="205" fill="#F4F7F8"/>
+<text x="573" y="25" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#152E43">Prime 7   ·   One pair reverses</text>
+<path d="M435.0 81.0 L435.0 114.0" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M435.0 120.0 l-4.0 -10.0 l8.0 -0.0 Z" fill="#006D69"/>
+<path d="M541.0 81.0 L541.0 114.0" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M541.0 120.0 l-4.0 -10.0 l8.0 -0.0 Z" fill="#006D69"/>
+<path d="M634.15 81.0 L677.204954858057 116.20216434935479" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M681.85 120.0 l-10.273632337001803 -3.2330293231133584 l5.063780867526952 -6.193393522590663 Z" fill="#A44125"/>
+<path d="M681.85 81.0 L638.795045141943 116.20216434935479" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M634.15 120.0 l5.209851469474852 -9.426422845704021 l5.063780867526952 6.193393522590663 Z" fill="#A44125"/>
+<rect x="413" y="37" width="150" height="42" rx="21" fill="#F0F5F5" stroke="#006D69" stroke-width="1"/>
+<text x="488" y="63.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#006D69">A</text>
+<circle cx="435" cy="58" r="15" fill="#006D69"/>
+<text x="435" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">0</text>
+<circle cx="541" cy="58" r="15" fill="#006D69"/>
+<text x="541" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">2</text>
+<rect x="583" y="37" width="150" height="42" rx="21" fill="#FDF0E6" stroke="#A44125" stroke-width="1"/>
+<text x="658" y="63.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#A44125">B</text>
+<circle cx="605" cy="58" r="15" fill="#A44125"/>
+<text x="605" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">1</text>
+<circle cx="711" cy="58" r="15" fill="#A44125"/>
+<text x="711" y="63.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">3</text>
+<rect x="413" y="122" width="150" height="42" rx="21" fill="#F0F5F5" stroke="#006D69" stroke-width="1"/>
+<text x="488" y="148.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#006D69">A</text>
+<circle cx="435" cy="143" r="15" fill="#006D69"/>
+<text x="435" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">0</text>
+<circle cx="541" cy="143" r="15" fill="#006D69"/>
+<text x="541" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">2</text>
+<rect x="583" y="122" width="150" height="42" rx="21" fill="#FDF0E6" stroke="#A44125" stroke-width="1"/>
+<text x="658" y="148.8" style="font-family:DejaVu Sans;font-size:15px;font-weight:700;text-anchor:middle;fill:#A44125">B</text>
+<circle cx="605" cy="143" r="15" fill="#A44125"/>
+<text x="605" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">1</text>
+<circle cx="711" cy="143" r="15" fill="#A44125"/>
+<text x="711" y="148.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">3</text>
+<text x="573" y="190" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#152E43">Trace  0      ·      Determinant  −1</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190">
+<rect x="0" y="0" width="184" height="190" fill="#F0F5F5"/>
+<text x="92" y="23" style="font-family:DejaVu Sans;font-size:16px;font-weight:400;text-anchor:middle;fill:#152E43">a ≡ 0  (mod 4)</text>
+<path d="M58.94768224888084 73.35060857362937 L79.0680130764549 108.44420885428181" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M82.05231775111916 113.64939142637063 l-8.443962839166295 -6.685767837038519 l6.9402434294517485 -3.979072899552336 Z" fill="#006D69"/>
+<path d="M125.05231775111916 73.35060857362937 L104.9319869235451 108.44420885428181" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M101.94768224888084 113.64939142637063 l1.5037194097145457 -10.664840736590854 l6.9402434294517485 3.979072899552336 Z" fill="#A44125"/>
+<circle cx="49" cy="56" r="17" fill="#006D69"/>
+<text x="49" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">R</text>
+<circle cx="135" cy="56" r="17" fill="#A44125"/>
+<text x="135" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">L</text>
+<circle cx="92" cy="131" r="17" fill="#435E6C"/>
+<text x="92" y="136.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">E</text>
+<text x="92" y="177" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#435E6C">0   Merge</text>
+<rect x="192" y="0" width="184" height="190" fill="#F0F5F5"/>
+<text x="284" y="23" style="font-family:DejaVu Sans;font-size:16px;font-weight:400;text-anchor:middle;fill:#152E43">a ≡ 1  (mod 4)</text>
+<path d="M241.0 76.0 L241.0 105.0" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M241.0 111.0 l-4.0 -10.0 l8.0 -0.0 Z" fill="#006D69"/>
+<path d="M327.0 76.0 L327.0 105.0" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M327.0 111.0 l-4.0 -10.0 l8.0 -0.0 Z" fill="#A44125"/>
+<circle cx="241" cy="56" r="17" fill="#006D69"/>
+<text x="241" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">R</text>
+<circle cx="327" cy="56" r="17" fill="#A44125"/>
+<text x="327" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">L</text>
+<circle cx="241" cy="131" r="17" fill="#006D69"/>
+<text x="241" y="136.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">R</text>
+<circle cx="327" cy="131" r="17" fill="#A44125"/>
+<text x="327" y="136.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">L</text>
+<text x="284" y="177" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#006D69">+1   Preserve</text>
+<rect x="384" y="0" width="184" height="190" fill="#F0F5F5"/>
+<text x="476" y="23" style="font-family:DejaVu Sans;font-size:16px;font-weight:400;text-anchor:middle;fill:#152E43">a ≡ 2  (mod 4)</text>
+<path d="M442.9476822488808 73.35060857362937 L463.0680130764549 108.44420885428181" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M466.0523177511192 113.64939142637063 l-8.443962839166295 -6.685767837038519 l6.9402434294517485 -3.979072899552336 Z" fill="#006D69"/>
+<path d="M509.0523177511192 73.35060857362937 L488.9319869235451 108.44420885428181" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M485.9476822488808 113.64939142637063 l1.5037194097145457 -10.664840736590854 l6.9402434294517485 3.979072899552336 Z" fill="#A44125"/>
+<circle cx="433" cy="56" r="17" fill="#006D69"/>
+<text x="433" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">R</text>
+<circle cx="519" cy="56" r="17" fill="#A44125"/>
+<text x="519" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">L</text>
+<circle cx="476" cy="131" r="17" fill="#435E6C"/>
+<text x="476" y="136.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">H</text>
+<text x="476" y="177" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#435E6C">0   Merge</text>
+<rect x="576" y="0" width="184" height="190" fill="#FDF2EB"/>
+<text x="668" y="23" style="font-family:DejaVu Sans;font-size:16px;font-weight:400;text-anchor:middle;fill:#152E43">a ≡ 3  (mod 4)</text>
+<path d="M640.0732283141897 69.1452572507468 L691.4048031915534 113.91116557402917" fill="none" stroke="#006D69" stroke-width="2.3"/><path d="M695.9267716858103 117.8547427492532 l-10.165665607244188 -3.557982962535466 l5.258102900298718 -6.029291325675863 Z" fill="#006D69"/>
+<path d="M695.9267716858103 69.1452572507468 L644.5951968084466 113.91116557402917" fill="none" stroke="#A44125" stroke-width="2.3"/><path d="M640.0732283141897 117.8547427492532 l4.90756270694547 -9.58727428821133 l5.258102900298718 6.029291325675863 Z" fill="#A44125"/>
+<circle cx="625" cy="56" r="17" fill="#006D69"/>
+<text x="625" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">R</text>
+<circle cx="711" cy="56" r="17" fill="#A44125"/>
+<text x="711" y="61.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">L</text>
+<circle cx="625" cy="131" r="17" fill="#006D69"/>
+<text x="625" y="136.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">R</text>
+<circle cx="711" cy="131" r="17" fill="#A44125"/>
+<text x="711" y="136.76" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:white">L</text>
+<text x="668" y="177" style="font-family:DejaVu Sans;font-size:16px;font-weight:700;text-anchor:middle;fill:#A44125">−1   Exchange</text>
+</svg>

@@ -6,6 +6,28 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 250 · The Enclosing Origin of Higher-Dimensional Arithmetic Representations
+
+[Lean project](Addendum250/README.md) · [Proof guide](Addendum250/PROOFS.md) · [Theorem index](Addendum250/THEOREMS.md) · [Axiom audit](Addendum250/records/axioms.txt) · [Checksums](Addendum250/SHA256SUMS)
+
+**[250 · The Enclosing Origin of Higher-Dimensional Arithmetic Representations](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-250-the-enclosing-origin-of-higher-dimensional-arithmetic-representations.md)** · [PDF](Addendum250/R2D-Addendum-250.pdf) · December 30, 2026
+
+A faithful linear action of the full group preserving a partition into $m$ independently reversible pairs requires exactly $m$ dimensions over the complex numbers. For the roots of $x^4=2$, the determinant recovers the sign in Addendum 248. The trace counts the fixed roots minus the fixed pairs.
+
+The 153 public Lean declarations include the dimension bound, the two coefficients in the quartic model and the finite versus global comparison under explicit arithmetic assumptions. [Three independent calculations](Addendum250/records/numerics.txt) agree at 52,372 odd indices, including the first 10,000 odd primes.
+
+## Addenda 248–249 · Arithmetic reciprocity and reversible distinctions
+
+[Lean project](Addenda248-249/README.md) · [Proof guide](Addenda248-249/PROOFS.md) · [Theorem index](Addenda248-249/THEOREMS.md) · [Axiom audit](Addenda248-249/records/axioms.txt) · [Checksums](Addenda248-249/SHA256SUMS)
+
+**[248 · Arithmetic Reciprocity Before Numerical Multiplicity](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-248-arithmetic-reciprocity-before-numerical-multiplicity.md)** · [PDF](Addenda248-249/R2D-Addendum-248.pdf) · December 30, 2026
+
+When every allowed transition admits all representatives of the two classes, changing how many ways each class can be realized preserves the common reversible readings. A distinguishable inverse with the same square as its replacement gives a four-position cycle and the arithmetic character modulo four.
+
+**[249 · Irreversible Enclosure and Reversible Arithmetic](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-249-irreversible-enclosure-and-reversible-arithmetic.md)** · [PDF](Addenda248-249/R2D-Addendum-249.pdf) · December 30, 2026
+
+A load can remain displaced after a molecular switch returns. The paper gives an exact test for a reversible four-position update on a retained distinction. The two papers share 151 public Lean declarations, including supporting lemmas. A [separate enumeration](Addenda248-249/records/partitions.txt) tests all 4,140 partitions of the eight-case example.
+
 ## Addendum 247 · Arithmetic Reciprocity and the Compatibility of Addition and Multiplication
 
 [Lean project](Addendum247/README.md) · [Proof guide](Addendum247/PROOFS.md) · [Theorem index](Addendum247/THEOREMS.md) · [Core audit](Addendum247/verification/core-axioms.txt) · [Mathlib audit](Addendum247/verification/mathlib-axioms.txt) · [Checksums](Addendum247/SHA256SUMS)

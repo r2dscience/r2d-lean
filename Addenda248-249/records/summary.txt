@@ -1,0 +1,13 @@
+Verified public theorem declarations: 151
+Private auxiliary theorems excluded from that total: 4
+  R2D.Passages: 37
+  R2D.Compensation: 42
+  R2D.Selections: 12
+  R2D.PrimeAction: 5
+  R2D.Direction: 19
+  R2D.Renewal: 22
+  R2D.Bridge: 7
+  R2D.Realizations: 7
+Public theorems using no axioms: 60
+Union of reported axioms: Classical.choice, Quot.sound, propext
+No unapproved axiom dependencies found.

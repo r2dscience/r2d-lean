@@ -1,0 +1,12 @@
+Cases: [(0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)]
+Permitted edges: 16
+Partitions tested: 4140
+Common reversible actions: 2
+Partitions: [(0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1)]
+Both induced actions are identity.
+Four-cycle control: 15 partitions, 3 reversible, 1 of exact order four.
+Cycle 3. Finest classes 3. With four-step closure 1.
+Cycle 4. Finest classes 4. With four-step closure 4.
+Cycle 6. Finest classes 6. With four-step closure 2.
+Cycle 8. Finest classes 8. With four-step closure 4.
+The merger algorithm and full enumeration agree on all five relations.

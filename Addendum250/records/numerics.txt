@@ -1,0 +1,8 @@
+All 8 signed permutations passed.
+Independent coefficient sequences: roots, eta product, signed theta sum.
+Matched all 10000 odd primes through 104743
+Matched all 52372 odd indices, including 1.
+Trace counts {-2: 1249, 0: 7514, 2: 1237}
+p = 17 fourth roots [] square roots [6, 11] trace -2 determinant 1
+p = 73 fourth roots [18, 25, 48, 55] square roots [32, 41] trace 2 determinant 1
+Simultaneous quadratic twist verified for 30 odd primes.
