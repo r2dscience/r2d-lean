@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 260 · What Are the Ones Beneath One Bit?
+
+[Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-260-what-are-the-ones-beneath-one-bit.md) · [Lean project](Addendum260/README.md) · [Main results](Addendum260/R2D/MainResult.lean) · [Proof guide](Addendum260/PROOFS.md) · [Theorem index](Addendum260/THEOREMS.md)
+
+A myosin head can remain detached while its relay helix changes shape. Which replacements count as preserving one answer? Two exhaustive, separated classes of replacements determine the bit up to reversal. The class sizes alone leave the pairing open. A projection from complete records recovers the earlier answers once the questions have been specified.
+
+The December 31, 2026 project [checks 82 named theorems and supporting lemmas](Addendum260/verification/verification.txt) in Lean 4.19.0. [Axiom audit](Addendum260/verification/axioms.txt) · [Independent checks](Addendum260/verification/examples.txt) · [Checksums](Addendum260/SHA256SUMS)
+
 ## Addendum 259 · From Boltzmann to the Absolute Shtuka
 
 [Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-259-from-boltzmann-to-the-absolute-shtuka.md) · [Illustrated PDF](Addendum259/R2D-Addendum-259.pdf) · [Lean project](Addendum259/README.md) · [Main results](Addendum259/R2D/MainResult.lean) · [Proof guide](Addendum259/PROOFS.md) · [Theorem index](Addendum259/THEOREMS.md)

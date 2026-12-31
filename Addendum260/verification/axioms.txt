@@ -1,0 +1,82 @@
+'R2D.Addendum260.Counts.two_representatives' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Counts.three_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.length_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.count_iff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.split_of_two' depends on axioms: [propext]
+'R2D.Addendum260.Counts.count_iff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.same_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.one_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.exact_full_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Counts.pull_closure' does not depend on any axioms
+'R2D.Addendum260.Counts.count_after_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.record_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.record_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.every_word_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.projects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.local_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.recursive_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.every_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.initial_record_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.MainResult.figure_as_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.stable_closure' does not depend on any axioms
+'R2D.Addendum260.Replacement.exact_stable' does not depend on any axioms
+'R2D.Addendum260.Replacement.least_equivalence' does not depend on any axioms
+'R2D.Addendum260.Replacement.Split.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.code_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.code_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.onto_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.exact_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.stable_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.unique_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.stable_iff_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.Split.unique_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Replacement.binary_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Reset.constant_on_fibers' does not depend on any axioms
+'R2D.Addendum260.Reset.within_coincide' does not depend on any axioms
+'R2D.Addendum260.Reset.no_recovery' does not depend on any axioms
+'R2D.Addendum260.Reset.child_projects' does not depend on any axioms
+'R2D.Addendum260.Reset.nesting' does not depend on any axioms
+'R2D.Addendum260.Reset.changes_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Reset.two_enclosures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Reset.no_split_unit' does not depend on any axioms
+'R2D.Addendum260.Reset.constant_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Reset.joint_projects' does not depend on any axioms
+'R2D.Addendum260.Reset.copy_exact' depends on axioms: [propext]
+'R2D.Addendum260.Selection.involution' depends on axioms: [propext]
+'R2D.Addendum260.Selection.breaks_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Selection.no_canonical_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Selection.balanced' does not depend on any axioms
+'R2D.Addendum260.Selection.different_replacements' does not depend on any axioms
+'R2D.Addendum260.Selection.crossed' does not depend on any axioms
+'R2D.Addendum260.Selection.no_count_rule' does not depend on any axioms
+'R2D.Addendum260.Selection.same_distribution' does not depend on any axioms
+'R2D.Addendum260.Selection.row_exact' does not depend on any axioms
+'R2D.Addendum260.Selection.row_surjective' does not depend on any axioms
+'R2D.Addendum260.Selection.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Selection.one_test' does not depend on any axioms
+'R2D.Addendum260.Tree.two_at_every_split' does not depend on any axioms
+'R2D.Addendum260.Tree.leaf_sum' does not depend on any axioms
+'R2D.Addendum260.Tree.leaves_eq_splits_add_one' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Tree.word_count' depends on axioms: [propext]
+'R2D.Addendum260.Tree.prefix_free' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Tree.no_duplicates' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Tree.leaves_le_pow' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Tree.full_branch_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Tree.maximal_iff_all_words_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Tree.figure_words' does not depend on any axioms
+'R2D.Addendum260.Tree.figure_counts' does not depend on any axioms
+'R2D.Addendum260.Tree.figure_split_sizes' does not depend on any axioms
+'R2D.Addendum260.Tree.complete_counts' depends on axioms: [propext]
+'R2D.Addendum260.Tree.four_versus_eight' does not depend on any axioms
+'R2D.Addendum260.Weights.prefixed' depends on axioms: [propext]
+'R2D.Addendum260.Weights.sum_join' depends on axioms: [propext]
+'R2D.Addendum260.Weights.mass_branch' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Weights.fair_mass' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum260.Weights.unit_word' depends on axioms: [propext]
+'R2D.Addendum260.Weights.fair_numerators' does not depend on any axioms
+'R2D.Addendum260.Weights.fair_mean' does not depend on any axioms
+'R2D.Addendum260.Weights.full_uniform_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Weights.path_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Weights.figure_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum260.Weights.uniform_records' does not depend on any axioms

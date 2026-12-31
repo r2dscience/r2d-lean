@@ -1,0 +1,7 @@
+64 four-point exchange graphs checked, including 19 with two components.
+14 onto binary readings checked. Three distinct unlabeled balanced partitions.
+256 patterns of positive copy numbers preserve two local classes.
+677 ordered binary plans of height at most four checked.
+Figure records ['00', '010', '011', '1'] with fair local probabilities ['1/4', '1/8', '1/8', '1/2']
+Fair local sampling: mean length 7/4. Uniform over leaves: mean length 9/4.
+All finite checks passed.

@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Build and all individual warning-as-error checks passed.
+Counts           11
+MainResult        9
+Replacement      14
+Reset            11
+Selection        12
+Tree             14
+Weights          11
+Total   82 named theorems and supporting lemmas.
+Every declaration passed #print axioms review. Only standard Lean logical axioms were allowed.
+Formal hypotheses are part of theorem statements. See PROOFS.md for scope.
