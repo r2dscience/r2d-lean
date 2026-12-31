@@ -22,4 +22,4 @@ A grid with 101 sites has 32 sites along its stepped edge. An occupant begins at
 
 5. Geometry before observation
 
-Two columns compare Markov statistics and quantum uncertainty. Before observation, the six arrangements in Figure 3B form stacks of one, four and one by the number filled on the left. Relative phase shapes the predicted fringe pattern. One microstate snapshot shows places one and three filled in the left panel and a single orange detector spot on the right panel. Over four clock ticks the left counts are one, zero, one and two. The positions of 1,024 simulated detections trace interference fringes while individual paths remain unresolved.
+Before observation, the six ways to fill two of four places fall into groups of one, four and one. Relative phase shapes the expected diffraction fringes. One snapshot shows places 1 and 3 filled. One detection leaves an orange spot. With one uniform exchange per tick, the bars show long-run weights of 1, 4 and 1 for 0, 1 and 2 filled places on the left. Distributions appear. Trajectories stay unresolved. On the right, 1,024 simulated detections trace the fringes. Patterns appear. Trajectories stay unresolved.

@@ -22,7 +22,9 @@ For the 101-site case the 32 listed sites exhaust the edge. Consecutive sites ad
 
 ## Figures 3B and 5 · Pictures and time
 
-[Exchange](R2D/Exchange.lean) checks the three snapshots and the four-tick continuation. The full-row count is conserved for an arbitrary history of swaps. The left reading alone determines the histogram of next left readings on the class with two filled places. Under the stated independent uniform selection at every tick, this is strong lumpability for the left count.
+[Exchange](R2D/Exchange.lean) checks the three snapshots in Figure 3B and one possible continuation. Every exchange preserves the full-row count. Under independent uniform selection at each tick, any two arrangements with the same left count give the same probabilities for the next left count. This is strong lumpability for the left count.
+
+In Figure 5, `left_multiplicities` counts the six arrangements by left reading. The resulting weights are 1, 4 and 1. The theorem `stationary_weights` checks all 24 pairs of an arrangement and an exchange choice. Their outcomes have weights 4, 16 and 4. The normalized distribution is unchanged. The [counting notes](Notes/Counting-notes.txt) derive the long-run weights from the transition table. Conditioning on a particular first reading asks a different question.
 
 | Question | Eligible cases | Cases giving one | Fraction |
 | --- | ---: | ---: | ---: |

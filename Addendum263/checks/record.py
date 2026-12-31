@@ -70,10 +70,25 @@ assert T[1]==[F(1,4),F(1,2),F(1,4)] and T[0]==T[2]==[0,1,0]
 w=counts(six)
 assert [sum(w[i]*T[i][j] for i in T) for j in range(3)]==w
 records=[g.get('data-row') for g in svg.iter() if 'data-row' in g.attrib]
-assert len(records)==11 and set(records[:6])==six
-assert records[6]==records[7] and records[7:]==['1010','0011','0110','1100']
-assert all(y in set(following(x)) for x,y in zip(records[7:],records[8:]))
-print("3B and 5: pictured sequence 1 0 1 2, stationary 4/6, returns 1/2 and 3/4, stay 1/4")
+assert len(records)==7 and set(records[:6])==six and records[6]=='1010'
+assert counts([y for x in six for y in following(x)])==[4*n for n in w]
+
+# Compare the drawn bars and their printed values with the independent count.
+chart=next(g for g in svg.iter() if g.get('id')=='long-run-distribution')
+bars=sorted((g for g in chart if 'data-weight' in g.attrib),key=lambda g:float(g.get('x')))
+assert [int(g.get('data-left-count')) for g in bars]==[0,1,2]
+assert [int(g.get('data-weight')) for g in bars]==w
+assert len({float(g.get('width')) for g in bars})==1 and float(bars[0].get('width'))>0
+assert len({float(g.get('y'))+float(g.get('height')) for g in bars})==1
+unit=float(bars[0].get('height'))
+assert unit>0 and [float(g.get('height')) for g in bars]==[unit*n for n in w]
+assert [g.get('aria-label') for g in chart if g.get('aria-label')]==[
+    label for i,n in enumerate(w) for label in (str(n),f'{i} on left')]
+captions=next(g for g in svg.iter() if g.get('id')=='paired-captions')
+assert [g.get('aria-label') for g in captions]==[
+    'Long-run weights · One exchange per tick','Distributions appear.','Trajectories stay unresolved.',
+    '1,024 simulated detections','Patterns appear.','Trajectories stay unresolved.']
+print("5: bars 1 4 1 for left counts 0 1 2, stationary 4/6, returns 1/2 and 3/4, stay 1/4")
 marks=[g for g in svg.iter() if g.get('id','').startswith('detector')]
 assert [len(g) for g in marks]==[1,1024]
 for g in marks:

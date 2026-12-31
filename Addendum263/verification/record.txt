@@ -2,5 +2,5 @@
 1 and 2: 1 4 6 4 1, squared area 32/9, joint centers 36 and 6
 3A: both exact endpoint tests agree on every pair. Counts 9, 101, 405.
 4: 32 distinct boundary sites, four identical distance profiles
-3B and 5: pictured sequence 1 0 1 2, stationary 4/6, returns 1/2 and 3/4, stay 1/4
+5: bars 1 4 1 for left counts 0 1 2, stationary 4/6, returns 1/2 and 3/4, stay 1/4
 5: expected relative profile at 601 coordinates and the 1 + 1024 simulated screens

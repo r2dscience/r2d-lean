@@ -122,13 +122,17 @@ The distance varies because we follow a stepped boundary. A varying record alone
 
 ## 263.6 One observation, one snapshot
 
-![Figure 5. Geometry before observation. The left count is 1, 0, 1, 2 over four ticks. One simulated detection and a set of 1,024 share the same phase-dependent geometry.](figures/Addendum263/R2D-05-Geometry-Before-Observation.png)
+![Figure 5. Geometry before observation. The bars show the long-run weights for zero, one and two filled places on the left. The diffraction pattern shows where 1,024 simulated detections landed.](figures/Addendum263/R2D-05-Geometry-Before-Observation.png)
 
 **Before observation.** On the left, group the six arrangements by how many places are filled in the left half. Zero, one and two have multiplicities 1, 4 and 1. On the right, the preparation and apparatus fix a phase relationship. For fixed amplitudes, relative phase shapes the expected fringes.
 
 **One observation.** Each picture is a microstate snapshot at its own boundary. On the left I see places 1 and 3 filled. On the right I see one orange spot. It tells me where the detector registered an event. It leaves the electron’s path unresolved.
 
-**Repeated observations.** The first three arrangements are the pictures from Figure 3B. Here I add one exchange per tick. I read 1, 0, 1, 2 on the left. On the right, the first dot remains among the 1,024 simulated detections. Together they reveal the fringes.
+**Repeated observations.** On the left, I choose one place on each side independently and uniformly, swap their contents and take a picture. That is one tick. I sort the pictures by how many places are filled on the left. The bars show the long-run weights **1, 4, 1**. Look back at the six arrangements above the bars. Four give me one on the left. Only one gives me zero and only one gives me two.
+
+On the right, I sort the detections by where they land. The first orange spot is still there among the 1,024 simulated detections. Together they trace the fringes.
+
+**What we call a distribution in statistics, we call a pattern in diffraction.** Both show how often each outcome occurs. The bars leave the order of the exchanges unresolved. The fringes leave the paths of the electrons unresolved.
 
 **The macrostate defines the geometry before the first snapshot.**
 
@@ -140,9 +144,9 @@ Change one condition in each column of Figure 5. What can we predict before the 
 
 ### What changes in one second?
 
-Four of the six arrangements have one filled place on the left. With equal weight for each arrangement, the chance of reading one is $4/6$.
+The middle bar in Figure 5 accounts for $4/6$ of the stationary distribution. If I see one filled place on the left now, how likely am I to see one again at the next tick?
 
-Let $X_n$ count the filled places on the left at tick $n$. Start with one per side. At each tick choose one place on each side independently and uniformly. Swap their contents. Two choices keep the count at one. The others give zero or two.
+Let $X_n$ count the filled places on the left at tick $n$. Start with one per side. Of the four equally likely exchanges, two keep the count at one. The others give zero or two. The chance of reading one again at the next tick is $2/4=1/2$.
 
 Every arrangement with one on the left gives the same odds. From zero or two, the next count must be one. The present count suffices to predict the next probabilities. This is the Markov property.
 
@@ -178,7 +182,7 @@ One occurrence to the record. The geometry already defined what could count as o
 
 **What is fixed?** The six arrangements are the entire class of four-place rows with two filled places. Repeating a picture changes the record length. A count of compatible arrangements still gives six. The two pairing rules in Figure 2 can even give identical normalized counts for each row separately while admitting different joint readings.
 
-**What is added?** The Markov calculation specifies a uniform choice of one place on each side at each tick. The two-tick calculation counts all sixteen possible pairs of choices. Twelve end with one filled place on the left. Four keep that count throughout. The clock determines how many choices occur in one second.
+**What is added?** The Markov calculation specifies a uniform choice of one place on each side at each tick. Across the six equally weighted arrangements and four choices per arrangement, the 24 exchanges give 4, 16 and 4 outcomes with zero, one and two filled places on the left. The weights **1, 4, 1** therefore persist after an exchange. Starting with one filled place on the left, the two-tick calculation counts all sixteen possible pairs of choices. Twelve end with one filled place on the left. Four keep that count throughout. The clock determines how many choices occur in one second.
 
 **What can be recovered?** If two compatible realizations have the same detector record and differ on a proposed distinction, every rule using that record alone must fail on at least one of them. This conditional statement about recovery does not assume a hidden electron path. The physical interpretation of phase and the observational boundary is given in [Addendum 101, §3](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-101-the-enclosing-relation-before-quantum-representation.html) and [Addendum 130, §§5–6](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.html).
 

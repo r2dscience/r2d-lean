@@ -58,9 +58,13 @@ The motion in Figure 4 is an explicitly assigned mathematical example of how to 
 
 The macrostate defines the geometry before the first observation. In Figure 1, six patterns occupy the middle stack. Figure 3B opens that stack to show each of its six arrangements. In Figure 5 we keep the whole fixed at two filled places and count those on the left. That choice groups the same six patterns into three stacks of heights 1, 4 and 1. Changing what we count changes the geometry we read, as in Figure 2.
 
-The first three pictures under repeated observations repeat the three patterns of Figure 3B in order. Here we add a rule and a clock. One possible sequence of exchanges gives 10|10, 00|11, 01|10 and 11|00. Each digit denotes one place, 1 means filled and the vertical line separates left from right. We read 1, 0, 1 and 2 on the left. The three original snapshots alone specify neither a transition rule nor the elapsed time.
+At each tick we exchange the contents of one place on each side. We then count how many places on the left are filled. The bars give the long-run weights for those readings under the uniform exchange rule below. A histogram keeps the counts and loses the order in which they occurred.
 
-In the diffraction example, the enclosing preparation and apparatus define the phase relationships. For fixed amplitudes the relative phase shapes the geometry of the expected fringes before a detector registers a single event. The upper curve shows that expectation. The lower screen shows the spatial distribution of simulated events.
+Distributions appear. Trajectories stay unresolved.
+
+In diffraction we count detections by position. For fixed amplitudes, the relative phase shapes the expected fringes before the first detection. The upper curve shows that expectation. The lower screen shows how 1,024 simulated detections are distributed across the detector. The first orange spot is still there.
+
+Patterns appear. Trajectories stay unresolved.
 
 In both examples one observation is a microstate snapshot at the chosen boundary. In the four-place example we resolve an arrangement. In diffraction we sample a compatible realization and record one detector outcome. Several compatible realizations can give the same detector record. That record alone cannot identify a unique underlying electron history.
 
@@ -72,7 +76,7 @@ The enclosing boundary fixes the total at two filled places. The six possible pa
 
     Θᵢ = binom(2, i) binom(2, 2−i),   giving 1, 4, 1.
 
-The clock supplies the sampling interval Δt. Choose one position on each side independently and uniformly, and exchange the contents once per regular tick. Include exchanges of two equal marks. The exchange rule is an assumption of this example. The four ticks in the figure show one possible sequence. The probabilities below compare alternatives for the next tick.
+The clock supplies the sampling interval Δt. Choose one position on each side independently and uniformly, and exchange the contents once per regular tick. Include exchanges of two equal marks. The exchange rule is an assumption of this example. Write the snapshot as 10|10, where 1 means filled, 0 means open and the vertical line separates left from right.
 
 Let Xₙ be the left count at tick n. The four possible choices from 10|10 give 00|11, 10|10, 10|10 and 11|00. The chances of the next reading depend only on the current left count. All four patterns with one on the left give the same probabilities, and both extreme patterns must lead to one. This establishes the Markov property for this read. Rows refer to the present count and columns to the next count.
 
@@ -81,7 +85,9 @@ Let Xₙ be the left count at tick n. The four possible choices from 10|10 give 
     1           1/4         1/2         1/4
     2            0           1           0
 
-The stationary weights of this exchange rule are (1, 4, 1)/6. The stationary weight at one is 4/6, while the probability of reading one again after a single tick from one is 1/2. The realized outcome is yet another distinction.
+The stationary weights for the three readings are (1, 4, 1)/6. Start with equal weight on the six arrangements. The four choices per arrangement give 24 equally weighted cases. After the exchange, 4 give zero on the left, 16 give one and 4 give two. Dividing by 24 recovers the same distribution.
+
+Why do the bars show long-run weights? Write pₙ for the probability of reading one at tick n. The table gives pₙ₊₁ = 1 − pₙ/2. At each tick the difference from 2/3 changes sign and halves in magnitude. The other two readings each have probability pₙ/4 at the next tick, approaching 1/6. The middle bar therefore has weight 4/6 in the limit. Starting at one, its weight after a single tick is 1/2.
 
 Time makes a measurable difference. Begin at tick zero with X₀ = 1. With one regularly scheduled exchange per second, one second gives one step and the probability of reading one is 1/2. With two regularly scheduled exchanges per second, it gives two steps. Sum over the three intermediate states.
 
