@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=53bp,right=53bp,top=63bp,bottom=57bp,headheight=16bp,headsep=14bp,footskip=30bp]{geometry}
+\usepackage{fontspec,amsmath,unicode-math,graphicx,booktabs,longtable,array,calc,xcolor,fancyhdr,titlesec,enumitem,needspace}
+\setmainfont{Noto Serif}
+\setsansfont{IBM Plex Sans}
+\setmonofont{DejaVu Sans Mono}[Scale=.84]
+\setmathfont[Scale=1.07]{Latin Modern Math}
+\definecolor{Ink}{HTML}{122F44}
+\definecolor{Blue}{HTML}{076967}
+\definecolor{Ochre}{HTML}{9A431C}
+\definecolor{Mist}{HTML}{EEF5F4}
+\definecolor{Gray}{HTML}{4B6171}
+\definecolor{Hair}{HTML}{B2C7C9}
+\usepackage[unicode=true,colorlinks=true,linkcolor=Blue,urlcolor=Blue,bookmarksopen=true,pdfauthor={Josh E. Baker},pdftitle={R²D Addendum @ID@ — @TITLE@}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand\headrule{\color{Hair}\hrule height .5pt}
+\renewcommand\footrule{\color{Hair}\hrule height .5pt\vspace{4pt}}
+\fancyhead[L]{\sffamily\bfseries\color{Blue} R²D \quad\color{Gray}\footnotesize MATHEMATICAL RESEARCH}
+\fancyhead[R]{\sffamily\color{Gray}\footnotesize @RUN@ \quad / \quad \textbf{@ID@}}
+\fancyfoot[L]{\sffamily\color{Gray}\footnotesize R²D canon \quad / \quad 30 December 2026 \quad / \quad \href{https://github.com/r2dscience/r2d-lean/blob/main/Addendum259/R2D/MainResult.lean}{Lean proofs}}
+\fancyfoot[R]{\sffamily\bfseries\color{Blue}\small @ID@ \quad / \quad \thepage}
+\setlength\parindent{0pt}\setlength\parskip{5pt plus 1pt minus 1pt}
+\lefthyphenmin=3\righthyphenmin=3\hyphenpenalty=1100\setlength{\emergencystretch}{3em}
+\setlist[itemize]{leftmargin=14bp,label=\textcolor{Blue}{\textbullet},topsep=3pt,itemsep=3pt}
+\setlist[enumerate]{leftmargin=20bp,topsep=4pt}
+\providecommand{\square}{\textcolor{Blue}{\rule{4pt}{4pt}}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\real}[1]{#1}
+\setcounter{secnumdepth}{-1}
+\titleformat{\subsection}{\sffamily\bfseries\color{Blue}\fontsize{14bp}{16.4bp}\selectfont}{}{0em}{}
+\titlespacing*{\subsection}{0bp}{9bp plus 1bp minus 1bp}{2bp}
+\renewcommand{\arraystretch}{1.19}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\newcommand{\introimage}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}
+\includegraphics[width=\linewidth]{#1}\par\vspace{2bp}
+{\sffamily\color{Gray}\raggedright\fontsize{9.4bp}{11.8bp}\selectfont #2\par}
+\end{minipage}\par}
+\begin{document}
+\color{Ink}\fontsize{@FS@bp}{@BL@bp}\selectfont
+\setlength\abovedisplayskip{7pt plus 2pt minus 1pt}\setlength\belowdisplayskip{7pt plus 1pt minus 1pt}
+\setlength\abovedisplayshortskip{4pt}\setlength\belowdisplayshortskip{5pt}
+{\sffamily\bfseries\color{Ochre}\fontsize{10bp}{12bp}\selectfont ADDENDUM @ID@\par}
+{\sffamily\bfseries\fontsize{23.3bp}{25.4bp}\selectfont\raggedright @BIGTITLE@\par}
+{\sffamily\fontsize{12.2bp}{15bp}\selectfont\raggedright\color{Gray}@SUB@\par}
+{\sffamily\fontsize{10bp}{12bp}\selectfont\color{Blue}\textbf{Josh E. Baker}\quad\color{Gray}30 December 2026\par}\vspace{3bp}
+

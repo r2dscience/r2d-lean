@@ -1,0 +1,150 @@
+'R2D.Addendum259.Bridge.both_readings' depends on axioms: [propext]
+'R2D.Addendum259.Bridge.joint_transport' depends on axioms: [propext]
+'R2D.Addendum259.Bridge.two_signals' depends on axioms: [propext]
+'R2D.Addendum259.Bridge.iter_id' does not depend on any axioms
+'R2D.Addendum259.Bridge.opposite_iterations' does not depend on any axioms
+'R2D.Addendum259.Bridge.trace_from_returns' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Bridge.product_table' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Bridge.same_local' depends on axioms: [propext]
+'R2D.Addendum259.Bridge.third_factor' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Bridge.five' does not depend on any axioms
+'R2D.Addendum259.Bridge.other_prime' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Bridge.label_read' does not depend on any axioms
+'R2D.Addendum259.Bridge.read_label' does not depend on any axioms
+'R2D.Addendum259.Bridge.quotient_remainder' does not depend on any axioms
+'R2D.Addendum259.Counts.enumeration' depends on axioms: [propext]
+'R2D.Addendum259.Counts.pairs' does not depend on any axioms
+'R2D.Addendum259.Counts.cells' does not depend on any axioms
+'R2D.Addendum259.Counts.two' does not depend on any axioms
+'R2D.Addendum259.Counts.independent' does not depend on any axioms
+'R2D.Addendum259.Counts.unique_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Counts.compose' depends on axioms: [propext]
+'R2D.Addendum259.Counts.single_bit' does not depend on any axioms
+'R2D.Addendum259.Counts.joint_bits' depends on axioms: [propext]
+'R2D.Addendum259.Counts.entropy' does not depend on any axioms
+'R2D.Addendum259.Counts.norm_equiv' does not depend on any axioms
+'R2D.Addendum259.Counts.from_values' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Counts.code_equal' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Counts.classify' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Enclosure.one_per_cell' does not depend on any axioms
+'R2D.Addendum259.Enclosure.addr_injective' does not depend on any axioms
+'R2D.Addendum259.Enclosure.opposite' depends on axioms: [propext]
+'R2D.Addendum259.Enclosure.forced' depends on axioms: [propext]
+'R2D.Addendum259.Enclosure.exists_unique_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Enclosure.transport' does not depend on any axioms
+'R2D.Addendum259.Enclosure.all_depths' depends on axioms: [propext]
+'R2D.Addendum259.Enclosure.table' does not depend on any axioms
+'R2D.Addendum259.Enclosure.no_fixed' depends on axioms: [propext]
+'R2D.Addendum259.Enclosure.twice' depends on axioms: [propext]
+'R2D.Addendum259.Enclosure.iter_two' depends on axioms: [propext]
+'R2D.Addendum259.Enclosure.computation_iff' does not depend on any axioms
+'R2D.Addendum259.Enclosure.class_map_unique' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Enclosure.no_singleton_rule' does not depend on any axioms
+'R2D.Addendum259.Enclosure.sign_injective' does not depend on any axioms
+'R2D.Addendum259.Enclosure.switch_injective' does not depend on any axioms
+'R2D.Addendum259.Enclosure.switch_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Enclosure.flip_step' does not depend on any axioms
+'R2D.Addendum259.Enclosure.physical_trace' does not depend on any axioms
+'R2D.Addendum259.FF.digits_index' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.index_digits' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.nonsquare' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_add_assoc' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_add_comm' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_distrib' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_distrib_right' depends on axioms: [propext]
+'R2D.Addendum259.FF.add_comm' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.add_assoc' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.add_zero' depends on axioms: [propext]
+'R2D.Addendum259.FF.add_neg' depends on axioms: [propext]
+'R2D.Addendum259.FF.mul_comm' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.mul_assoc' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.distrib' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.FF.mul_one' depends on axioms: [propext]
+'R2D.Addendum259.FF.nontrivial' depends on axioms: [propext]
+'R2D.Addendum259.FF.norm_zero_iff' depends on axioms: [propext]
+'R2D.Addendum259.FF.mul_inv' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_add' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_mul' depends on axioms: [propext]
+'R2D.Addendum259.FF.scalar_injective' depends on axioms: [propext]
+'R2D.Addendum259.FF.roots_two' depends on axioms: [propext]
+'R2D.Addendum259.FF.roots_three' depends on axioms: [propext]
+'R2D.Addendum259.FF.seventh_power' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_scalar' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_twice' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_add' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_mul' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_fixed' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_root2' depends on axioms: [propext]
+'R2D.Addendum259.FF.frob_root3' depends on axioms: [propext]
+'R2D.Addendum259.FF.root_signs' depends on axioms: [propext]
+'R2D.Addendum259.FF.encode_roots' depends on axioms: [propext]
+'R2D.Addendum259.FF.decode_encode' depends on axioms: [propext]
+'R2D.Addendum259.FF.encode_injective' depends on axioms: [propext]
+'R2D.Addendum259.FF.encode_decode' depends on axioms: [propext]
+'R2D.Addendum259.FF.all_pairs' depends on axioms: [propext]
+'R2D.Addendum259.FF.conjugacy' depends on axioms: [propext]
+'R2D.Addendum259.FF.all_steps' depends on axioms: [propext]
+'R2D.Addendum259.FF.read_all_steps' depends on axioms: [propext]
+'R2D.Addendum259.Local.periodic' depends on axioms: [propext]
+'R2D.Addendum259.Local.chi8_mul' depends on axioms: [propext]
+'R2D.Addendum259.Local.chi12_mul' depends on axioms: [propext]
+'R2D.Addendum259.Local.chi8_units' depends on axioms: [propext]
+'R2D.Addendum259.Local.chi12_units' depends on axioms: [propext]
+'R2D.Addendum259.Local.quadratic' depends on axioms: [propext]
+'R2D.Addendum259.Local.primitive8' depends on axioms: [propext]
+'R2D.Addendum259.Local.primitive12' depends on axioms: [propext]
+'R2D.Addendum259.Local.value_at_seven' does not depend on any axioms
+'R2D.Addendum259.Local.base_roots' depends on axioms: [propext]
+'R2D.Addendum259.Local.root_traces' does not depend on any axioms
+'R2D.Addendum259.Local.char_power' does not depend on any axioms
+'R2D.Addendum259.Local.seven_powers' depends on axioms: [propext]
+'R2D.Addendum259.Local.signals' depends on axioms: [propext]
+'R2D.Addendum259.Local.signal_coefficients' depends on axioms: [propext]
+'R2D.Addendum259.Local.zero_product' depends on axioms: [propext]
+'R2D.Addendum259.Local.product_step' depends on axioms: [propext]
+'R2D.Addendum259.Local.inverse_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Local.reciprocal_unique' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Local.local_factors' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Local.observed_factors' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.MainResult.no_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.MainResult.passive_and_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Records.changes' does not depend on any axioms
+'R2D.Addendum259.Records.product' does not depend on any axioms
+'R2D.Addendum259.Records.induced' does not depend on any axioms
+'R2D.Addendum259.Records.full_record' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Records.compatible_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Records.record_bit' does not depend on any axioms
+'R2D.Addendum259.Records.partner_twice' does not depend on any axioms
+'R2D.Addendum259.Records.paired' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Records.different_members' does not depend on any axioms
+'R2D.Addendum259.Records.same_at_A' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Records.law' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Records.every_test' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Records.distinct_flags_same_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Records.one_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Records.diagonal_table' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum259.Records.diagonal_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Records.balanced_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.all_states' does not depend on any axioms
+'R2D.Addendum259.Reference.swap_involution' does not depend on any axioms
+'R2D.Addendum259.Reference.step_involution' does not depend on any axioms
+'R2D.Addendum259.Reference.quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.zero_cut_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.different_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.simultaneous' depends on axioms: [Quot.sound]
+'R2D.Addendum259.Reference.both_fixed' does not depend on any axioms
+'R2D.Addendum259.Reference.exchange_BC' does not depend on any axioms
+'R2D.Addendum259.Reference.exchanges' does not depend on any axioms
+'R2D.Addendum259.Reference.third_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.swap_table' does not depend on any axioms
+'R2D.Addendum259.Reference.recover' does not depend on any axioms
+'R2D.Addendum259.Reference.flag_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.exchange_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Reference.finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum259.Thresholds.grid' does not depend on any axioms
+'R2D.Addendum259.Thresholds.moved_grid' depends on axioms: [propext]
+'R2D.Addendum259.Thresholds.all_thresholds' does not depend on any axioms
+'R2D.Addendum259.Thresholds.within_class' does not depend on any axioms
+'R2D.Addendum259.Thresholds.row_reference' depends on axioms: [propext]
+'R2D.Addendum259.Thresholds.column_reference' depends on axioms: [propext]
+'R2D.Addendum259.Thresholds.chart_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]

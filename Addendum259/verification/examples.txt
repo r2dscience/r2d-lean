@@ -1,0 +1,5 @@
+Three balanced partitions, one allowed map among 256, 18 single-swap tests passed.
+Column and agreement have identical record counts for lengths 1 through 33.
+Seventh powers checked on all 49 elements and all four ordered root pairs.
+p = 7, character values (1, -1, -1), local products checked through degree 32.
+p = 5, character values (-1, -1, 1), local products checked through degree 32.

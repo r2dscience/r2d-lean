@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 259 · From Boltzmann to the Absolute Shtuka
+
+[Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-259-from-boltzmann-to-the-absolute-shtuka.md) · [Illustrated PDF](Addendum259/R2D-Addendum-259.pdf) · [Lean project](Addendum259/README.md) · [Main results](Addendum259/R2D/MainResult.lean) · [Proof guide](Addendum259/PROOFS.md) · [Theorem index](Addendum259/THEOREMS.md)
+
+A two-switch update and Frobenius at 7 act alike on four positions. Two different readings give the same complete signal from A and the same distribution of records under uniform sampling. Under the stated chart laws, single exchanges recover which positions count together. The comparison concerns the finite reference used in the proposed absolute shtuka.
+
+The December 30, 2026 project [checks 150 named theorems and supporting lemmas](Addendum259/verification/verification.txt) in Lean 4.19.0. [Axiom audit](Addendum259/verification/axioms.txt) · [Independent checks](Addendum259/verification/examples.txt) · [Checksums](Addendum259/SHA256SUMS)
+
 ## Addenda 251–258 · Enclosing multiplicity and the absolute shtuka
 
 [Collected papers](Addenda251-258/R2D-Addenda-251-258.pdf) · [Lean project](Addenda251-258/README.md) · [Proof guide](Addenda251-258/PROOFS.md) · [Theorem index](Addenda251-258/THEOREMS.md) · [Axiom audit](Addenda251-258/verification/axioms.txt) · [Checksums](Addenda251-258/SHA256SUMS)

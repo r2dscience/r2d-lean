@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Build and all individual warning-as-error checks passed.
+Bridge           14
+Counts           14
+Enclosure        19
+Frobenius        40
+LocalFactors     21
+MainResult        2
+Records          17
+Reference        16
+Thresholds        7
+Total   150 named theorems and supporting lemmas.
+Every declaration passed #print axioms review. Only standard Lean logical axioms were allowed.
+Formal hypotheses are part of theorem statements. See PROOFS.md for scope.
