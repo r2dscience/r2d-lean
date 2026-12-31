@@ -1,0 +1,4 @@
+Figure 262.1 linked. PNG and SVG match the supplied versions.
+Seven rows and all running counts passed. Full record (6, 0). Endpoints (0, 0).
+Two nine-observation records have the same head sequence. Their counts are (6, 0) and (6, 2).
+Checked 1152 ordered selections of sample positions across the three records.

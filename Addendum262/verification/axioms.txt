@@ -1,0 +1,26 @@
+'R2D.Addendum262.two_muscle_states' does not depend on any axioms
+'R2D.Addendum262.two_head_states_in_each' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.figure_once' does not depend on any axioms
+'R2D.Addendum262.two_within_two' does not depend on any axioms
+'R2D.Addendum262.replacement_at_fixed_muscle' depends on axioms: [propext]
+'R2D.Addendum262.cycle_samples' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.cycle_counts' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.sustained_contraction' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.cycle_return' depends on axioms: [propext]
+'R2D.Addendum262.three_cycles' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.endpoint_undercount' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.flanked_counts' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.no_head_only_rule' does not depend on any axioms
+'R2D.Addendum262.changes_le_length' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.zero_iff_constant' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.repeat_observation' depends on axioms: [propext]
+'R2D.Addendum262.changes_append_one' depends on axioms: [propext]
+'R2D.Addendum262.step_triangle' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.skip_sample' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.changes_sublist' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.transitions_sublist' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.window_samples' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.constant_edges' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.identical_head_records' depends on axioms: [propext]
+'R2D.Addendum262.different_muscle_counts' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum262.two_windows_obstruction' depends on axioms: [propext, Quot.sound]

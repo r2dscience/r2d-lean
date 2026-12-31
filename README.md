@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 262 · Two States Within Two States
+
+[Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-262-two-states-within-two-states.md) · [Lean project](Addendum262/README.md) · [Counting changes](Addendum262/R2D/Trace.lean) · [Myosin and muscle](Addendum262/R2D/Muscle.lean) · [Observation windows](Addendum262/R2D/Windows.lean) · [Proof guide](Addendum262/PROOFS.md) · [Theorem index](Addendum262/THEOREMS.md)
+
+Josh Baker describes how his muscle experiments led him to R²D. The worked example follows one myosin head through three attachments and detachments during one sustained contraction. Lean checks six changes of binding state and zero changes of muscle condition. It also shows why a rule that reads only the head sequence cannot recover the muscle count when two allowed records have the same head sequence and different muscle counts.
+
+The December 31, 2026 project [checks 26 named theorems and supporting lemmas](Addendum262/verification/verification.txt) in Lean 4.19.0. [Axiom audit](Addendum262/verification/axioms.txt) · [Record and figure checks](Addendum262/verification/record.txt) · [Checksums](Addendum262/SHA256SUMS)
+
 ## Addendum 261 · What Are You Counting?
 
 [Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-261-what-are-you-counting.md) · [Lean project](Addendum261/README.md) · [Counting the circles](Addendum261/R2D/Figure.lean) · [Muscle states](Addendum261/R2D/Muscle.lean) · [Hill’s equation](Addendum261/R2D/Hill.lean) · [Proof guide](Addendum261/PROOFS.md) · [Theorem index](Addendum261/THEOREMS.md)
