@@ -1,0 +1,180 @@
+R²D BEFORE CONTINUITY
+Counting notes for Figures 1, 2, 3A, 3B, 4 and 5
+
+1. Multiplicity before the circle
+
+For a row of 2m open or filled marks, let k be the number of filled marks minus m. The multiplicity is Wₘ(k) = binom(2m, m + k). At coordinate x = k/√m use height Wₘ(k)/Wₘ(0) and width 1/√m. The combined area is
+
+    Iₘ = 4ᵐ / [√m · binom(2m, m)].
+
+At m = 2 this gives I₂² = 32/9. In the limit the relative multiplicity is exp(−x²). The square of the area tends to π. This particular scaling gives the central height one. A probability density would have its total area set to one.
+
+2. Same counts, different geometries
+
+The separate rows each admit 16 patterns in the four-place example. All pairings admit 16² joint assignments. Copying admits 16. The separate lists stay fixed while the enclosing compatibility changes. Even the normalized marginal distributions agree under uniform counting of the admitted assignments.
+
+For independent pairings the limiting relative multiplicity is exp(−x²) exp(−y²). Its equal-value contours satisfy x² + y² = constant. Copying gives y = x. Equality of the separate multiplicities does not fix the joint multiplicity.
+
+3A. Distinctions Before Continuity
+
+In R²D the enclosing boundary defines the distinctions available to serve as measures. The area in this example is the area assigned to the entire set of compatible count pairs. The diagram makes the representation explicit by giving every pair one equal square. If the enclosing area is A and it distinguishes N such pairs, each receives area A/N. Its side defines the ruler step ε = √(A/N). Neither a universal length unit nor a physical calibration follows from N alone.
+
+For two independently admitted rows, keep each pair (k, ℓ) of centered counts for which
+
+    Wₘ(k) Wₘ(ℓ) ≥ Wₘ(0)² / e.
+
+This counts each qualifying pair once. The rows of marks give the following exact results.
+
+Places per row     m     Number of pairs N     One step at fixed A
+             4     2              9             √(A/9)
+            64    32            101             √(A/101)
+           256   128            405             √(A/405)
+
+The natural scaled comparison of Addendum 198 assigns each site area 1/m, so the combined area N/m approaches π. The illustrated shapes are rescaled to the same area A to compare the rulers. The limit of the selected equal-area shapes is a disk of radius √(A/π). The same total area can represent different classifications. The enclosure specifies which count pairs qualify, and the square representation specifies how their measures are compared.
+
+3B. Snapshots of multiplicity
+
+“Microstates do not fluctuate” expresses the R²D interpretation in Addendum 112. A microstate here is one compatible pattern. The statement concerns what the records establish at the enclosing boundary. Actual detector readings can vary, and dynamics can be studied at a boundary that resolves them.
+
+Use the four places from Figure 1. At the enclosing boundary, the question is how many places are filled. At the resolving boundary, the question is which places are filled. We resolve one arrangement in each picture and classify it at the enclosing boundary. Exactly six arrangements give the answer two.
+
+    Possible arrangements W = 6
+    Snapshots in the example = 3
+    Filled places in each snapshot = 2
+
+The snapshots show positions {1,3}, {3,4} and {2,3}. They sample different members of the same class. This illustrates the distinction in Addendum 112 §§2–4. In R²D, treating the three records as a continuously fluctuating subordinate object introduces a trajectory that the records themselves do not supply. Repeated samples can also give the same picture.
+
+4. A rough edge, an exact rule
+
+For m = 32, the 101 sites include exactly 32 with at least one missing horizontal or vertical neighbor. Visit these edge sites in counterclockwise order, starting at (5, 0). The first eight sites in grid units are
+
+    (5, 0), (5, 1), (5, 2), (4, 3), (4, 4), (3, 4), (2, 5), (1, 5).
+
+Rotating those sites by one, two and three quarter turns gives the full path. The plotted value is k² + ℓ² in grid units. Divide by 32 to use the natural scaled coordinates of Addendum 198, or multiply by A/101 for the fixed-area comparison in Figure 3A. The order of visits is a rule chosen for this illustration. The geometry allows a variable distance under deterministic motion. Whether an actual system follows a deterministic or stochastic rule requires further evidence.
+
+The motion in Figure 4 is an explicitly assigned mathematical example of how to follow the boundary. It is independent of the three sampled configurations in Figure 3B.
+
+5. Geometry before observation
+
+The macrostate defines the geometry before the first observation. In Figure 1, six patterns occupy the middle stack. Figure 3B opens that stack to show each of its six arrangements. In Figure 5 we keep the whole fixed at two filled places and count those on the left. That choice groups the same six patterns into three stacks of heights 1, 4 and 1. Changing what we count changes the geometry we read, as in Figure 2.
+
+The first three pictures under repeated observations repeat the three patterns of Figure 3B in order. Here we add a rule and a clock. One possible sequence of exchanges gives 10|10, 00|11, 01|10 and 11|00. Each digit denotes one place, 1 means filled and the vertical line separates left from right. We read 1, 0, 1 and 2 on the left. The three original snapshots alone specify neither a transition rule nor the elapsed time.
+
+In the diffraction example, the enclosing preparation and apparatus define the phase relationships. For fixed amplitudes the relative phase shapes the geometry of the expected fringes before a detector registers a single event. The upper curve shows that expectation. The lower screen shows the spatial distribution of simulated events.
+
+In both examples one observation is a microstate snapshot at the chosen boundary. In the four-place example we resolve an arrangement. In diffraction we sample a compatible realization and record one detector outcome. Several compatible realizations can give the same detector record. That record alone cannot identify a unique underlying electron history.
+
+5a. Left column • Markov statistics
+
+The whole defines what counts as a possible state before any transition probabilities are assigned. This figure adapts the 10 + 90 exchange construction of Addendum 107 §§4–5 to the four places in Figure 3B.
+
+The enclosing boundary fixes the total at two filled places. The six possible patterns all have that same reading. A second boundary counts only the left two places. For a left count i, the number of compatible patterns of the whole is
+
+    Θᵢ = binom(2, i) binom(2, 2−i),   giving 1, 4, 1.
+
+The clock supplies the sampling interval Δt. Choose one position on each side independently and uniformly, and exchange the contents once per regular tick. Include exchanges of two equal marks. The exchange rule is an assumption of this example. The four ticks in the figure show one possible sequence. The probabilities below compare alternatives for the next tick.
+
+Let Xₙ be the left count at tick n. The four possible choices from 10|10 give 00|11, 10|10, 10|10 and 11|00. The chances of the next reading depend only on the current left count. All four patterns with one on the left give the same probabilities, and both extreme patterns must lead to one. This establishes the Markov property for this read. Rows refer to the present count and columns to the next count.
+
+    Xₙ      Xₙ₊₁ = 0    Xₙ₊₁ = 1    Xₙ₊₁ = 2
+    0            0           1           0
+    1           1/4         1/2         1/4
+    2            0           1           0
+
+The stationary weights of this exchange rule are (1, 4, 1)/6. The stationary weight at one is 4/6, while the probability of reading one again after a single tick from one is 1/2. The realized outcome is yet another distinction.
+
+Time makes a measurable difference. Begin at tick zero with X₀ = 1. With one regularly scheduled exchange per second, one second gives one step and the probability of reading one is 1/2. With two regularly scheduled exchanges per second, it gives two steps. Sum over the three intermediate states.
+
+    P(X₂ = 1 | X₀ = 1) = (1/4)(1) + (1/2)(1/2) + (1/4)(1) = 3/4.
+
+A return via zero or two counts as reading one again. The probability of staying at one throughout both steps is only 1/4. The comparison changes the exchange schedule while preserving the per-exchange rule. It does not re-label the same elapsed interval or assume a continuous-time Poisson clock. State counts alone determine neither a clock rate nor a completed physical cycle.
+
+5b. Right column • Quantum uncertainty in R²D
+
+Part III §1.11 describes a limit on joint readability at the observing boundary B. At the quantum horizon,
+
+    ℛ_B(ρ) = 1       recurrence is readable
+    ℛ_B(λ_sub) = 0   the associated subordinate geometry is not jointly readable.
+
+Here one and zero indicate whether the distinction is recoverable at B. They are neither probabilities nor measured values of frequency or length. A detector registration creates a new local distinction. Its location belongs to the detector record. Projecting that position backward into a continuous trajectory would add a distinction the record does not supply.
+
+In the electron diffraction illustration from Addendum 130 §§5–6, the preparation and apparatus define the compatible outcomes. With N recorded events, the occupancy fraction for detector region i is cᵢ/N. More events can clarify a phase-sensitive pattern. They leave the apparatus and its set of readable distinctions unchanged.
+
+For two coherent contributions with fixed amplitude profiles A₁ and A₂, the intensity in the phase representation is
+
+    I = A₁² + A₂² + 2 A₁ A₂ cos(Δφ).
+
+The upper curve uses dimensionless horizontal position x from −1 to 1, relative phase Δφ(x) = 6πx and a common smooth envelope. The plotted relative intensity has a peak of one.
+
+    I(x) = [0.51 + 0.49 cos(6πx)] exp(−1.37x²).
+
+The screens use the same horizontal coordinates as the curve. The first mark, highlighted in orange, is placed at (0.32, −0.24) and retained in the larger set. The other 1,023 marks are simulated with density proportional to I(x) exp(−0.82y²) on the square −1 ≤ x, y ≤ 1. The screen compresses the vertical dimension. The two screens share the same first registration. The simulation illustrates a distribution of registrations. It contains no trajectories or experimental data.
+
+Addendum 185 §§8–9 supplies a precise test. Let q be the complete surviving record and u the distinction in question. If two compatible realizations give the same q but different u, no rule on q alone can recover u in every case. This is stronger than saying that a finite data set is noisy. It does not assert a pre-existing classical path.
+
+The position–momentum inequality belongs to the subsequent quantum representation. As explained in Addendum 75 §§58–64, translation structure and the action scale enter that result. The readability indicators alone do not imply the numerical bound.
+
+Canon references
+
+Addendum 81, §35. A comparison of molecular visits with detector clicks.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-081-repeated-subordinate-closure-occurs-before-quantum-interference.html#the-clicks-do-not-create-the-compatibility-landscape
+
+Addendum 101, §§3–4. Relative phase and enclosing recurrence.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-101-the-enclosing-relation-before-quantum-representation.html#interference-is-a-representation-of-enclosing-recurrence
+
+Addendum 99, §§4–6. From compatible realizations to detector outcomes.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-099-born-rule-consistency-without-primitive-quantum-causation.html#measurement-defines-a-new-enclosing-relation
+
+Addendum 167, §1. Multiplicity and the classification of compatible realizations.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-167-multiplicity-before-geometry.html
+
+Addendum 198, §§1–2. Gaussian scaling and the threshold count.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-198-pi-before-radius.html
+
+Addendum 206, §§1–2. Four places and two independent comparisons.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-206-pi-before-geometry.html
+
+Addendum 207, §2. Multiplicity, occurrence and occupancy.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-207-occupancy-before-observation.html
+
+Addendum 84, §6. The boundary defines its ruler.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-084-paradox-as-boundary-projection.html#coastline-the-boundary-defines-its-ruler
+
+Addendum 105, §12. Sampling and apparent randomness.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-105-the-observational-inversion.html#repeated-observation-converts-multiplicity-into-apparent-randomness
+
+Addendum 107, §3. The transition rule requires a state classification.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-107-possibilities-pull-probabilities-do-not-push.html#the-transition-kernel-dependency-theorem
+
+Addendum 112, §§2–4. Sampled multiplicity and the family of resampling rules.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-112-sampled-multiplicity-before-thermal-fluctuations.html#possibility-precedes-the-sample
+
+Addendum 128, §11. Thermodynamic snapshots and quantum readability.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-128-the-hidden-torus-and-the-enclosing-well.html#thermodynamic-snapshots-and-quantum-readability
+
+Part IV, §7.38. Uncertainty in the phase representation.
+https://r2dscience.github.io/r2d-canon-publication/canon/part-iv.html#uncertainty-follows-from-the-phase-representation-not-from-primitive-randomness-alone
+
+Addendum 207, §13. The physical identification of the action scale and the uncertainty bound.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-207-occupancy-before-observation.html#where-does-the-unit-of-action-enter
+
+Addendum 107, §§4–5. Exchange counts, clock choice and the Markov property.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-107-possibilities-pull-probabilities-do-not-push.html#the-exact-1090-exchange-construction
+
+Addendum 125, §10. Counting transitions and completed returns.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-125-native-occurrence-before-completed-closure-statistics.html#markov-statistics-as-a-subsequent-projection
+
+Part III, §1.11. The quantum readability horizon.
+https://r2dscience.github.io/r2d-canon-publication/canon/part-iii.html#the-quantum-side-horizon
+
+Part IV, §§7.32–33. Measurement creates a detector distinction.
+https://r2dscience.github.io/r2d-canon-publication/canon/part-iv.html#measurement-is-a-new-enclosing-distinction
+
+Addendum 130, §§5–6. Recurrence and individual-electron diffraction.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.html#the-quantum-readability-horizon
+
+Addendum 185, §§8–9. The recovery test and the two horizons.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-185-recursive-replacement-finite-resolving-power-and-the-two-readability-horizons.html#what-the-surviving-relationship-can-tell-me
+
+Addendum 75, §§60–64. Translation and the limits of path assignment.
+https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-075-boundary-preserving-translation-occurs-before-quantum-momentum.html#r2d-does-not-interpret-this-as-hidden-path-ignorance

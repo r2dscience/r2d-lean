@@ -1,0 +1,52 @@
+import Analytic
+import Profile
+import GridBridge
+
+#print axioms R2D.Geometry.Analytic.rowArea_formula
+#print axioms R2D.Geometry.Analytic.rowArea_squared
+#print axioms R2D.Geometry.Analytic.four_place_area
+#print axioms R2D.Geometry.Analytic.wallis_scaling
+#print axioms R2D.Geometry.Analytic.count_limit
+#print axioms R2D.Geometry.Analytic.bell_area
+#print axioms R2D.Geometry.Analytic.bell_area_squared
+#print axioms R2D.Geometry.Analytic.limit_matches_bell
+#print axioms R2D.Geometry.Analytic.bell_product
+#print axioms R2D.Geometry.Analytic.equal_contours
+#print axioms R2D.Geometry.Analytic.threshold_disk
+#print axioms R2D.Geometry.Analytic.threshold_bracket
+#print axioms R2D.Geometry.Analytic.threshold_of_agreement
+#print axioms R2D.Geometry.Analytic.cell_partition
+#print axioms R2D.Geometry.Analytic.ruler_decreases
+#print axioms R2D.Geometry.Analytic.ruler_limit
+#print axioms R2D.Geometry.Analytic.coherent_sum
+#print axioms R2D.Geometry.Analytic.intensity_nonnegative
+#print axioms R2D.Geometry.Analytic.phase_reversal
+#print axioms R2D.Geometry.Analytic.complementary_intensities
+#print axioms R2D.Geometry.Analytic.constructive
+#print axioms R2D.Geometry.Analytic.destructive
+#print axioms R2D.Geometry.Analytic.opposite_phases
+#print axioms R2D.Geometry.Profile.peak_pos
+#print axioms R2D.Geometry.Profile.adjacent_multiplicity
+#print axioms R2D.Geometry.Profile.odd_sum
+#print axioms R2D.Geometry.Profile.binomial_ratio_step
+#print axioms R2D.Geometry.Profile.binomial_log_telescope
+#print axioms R2D.Geometry.Profile.deficit_bounds
+#print axioms R2D.Geometry.Profile.fraction_tends_zero
+#print axioms R2D.Geometry.Profile.eventually_interior
+#print axioms R2D.Geometry.Profile.normalized_bounds
+#print axioms R2D.Geometry.Profile.deficit_limit
+#print axioms R2D.Geometry.Profile.profile_limit
+#print axioms R2D.Geometry.Profile.product_limit
+#print axioms R2D.Geometry.Profile.eventually_disk
+#print axioms R2D.Geometry.Profile.absolute_offset
+#print axioms R2D.Geometry.Profile.signed_profile_limit
+#print axioms R2D.Geometry.Profile.signed_eventually_disk
+#print axioms R2D.Geometry.Bridge.exact_e_membership
+#print axioms R2D.Geometry.Bridge.certified_count
+#print axioms R2D.Geometry.Bridge.figure_three_a
+#print axioms R2D.Geometry.Bridge.choose_factors
+#print axioms R2D.Geometry.Bridge.rising_pos
+#print axioms R2D.Geometry.Bridge.relative_eq
+#print axioms R2D.Geometry.Bridge.weight_test
+#print axioms R2D.Geometry.Bridge.exact_figure_rule
+#print axioms R2D.Geometry.Bridge.limiting_verdict

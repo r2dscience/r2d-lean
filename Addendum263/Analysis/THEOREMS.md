@@ -1,0 +1,60 @@
+# Real analysis and exact grid theorem index
+
+[Proof guide](../PROOFS.md) · [Finite project](../THEOREMS.md)
+
+## Analytic · 23 declarations
+
+- [R2D.Geometry.Analytic.rowArea_formula](Analytic.lean#L30)
+- [R2D.Geometry.Analytic.rowArea_squared](Analytic.lean#L36)
+- [R2D.Geometry.Analytic.four_place_area](Analytic.lean#L41)
+- [R2D.Geometry.Analytic.wallis_scaling](Analytic.lean#L45)
+- [R2D.Geometry.Analytic.count_limit](Analytic.lean#L62)
+- [R2D.Geometry.Analytic.bell_area](Analytic.lean#L73)
+- [R2D.Geometry.Analytic.bell_area_squared](Analytic.lean#L76)
+- [R2D.Geometry.Analytic.limit_matches_bell](Analytic.lean#L80)
+- [R2D.Geometry.Analytic.bell_product](Analytic.lean#L87)
+- [R2D.Geometry.Analytic.equal_contours](Analytic.lean#L90)
+- [R2D.Geometry.Analytic.threshold_disk](Analytic.lean#L94)
+- [R2D.Geometry.Analytic.threshold_bracket](Analytic.lean#L98)
+- [R2D.Geometry.Analytic.threshold_of_agreement](Analytic.lean#L106)
+- [R2D.Geometry.Analytic.cell_partition](Analytic.lean#L125)
+- [R2D.Geometry.Analytic.ruler_decreases](Analytic.lean#L131)
+- [R2D.Geometry.Analytic.ruler_limit](Analytic.lean#L136)
+- [R2D.Geometry.Analytic.coherent_sum](Analytic.lean#L144)
+- [R2D.Geometry.Analytic.intensity_nonnegative](Analytic.lean#L150)
+- [R2D.Geometry.Analytic.phase_reversal](Analytic.lean#L155)
+- [R2D.Geometry.Analytic.complementary_intensities](Analytic.lean#L160)
+- [R2D.Geometry.Analytic.constructive](Analytic.lean#L165)
+- [R2D.Geometry.Analytic.destructive](Analytic.lean#L169)
+- [R2D.Geometry.Analytic.opposite_phases](Analytic.lean#L174)
+
+## Profile · 16 declarations
+
+- [R2D.Geometry.Profile.peak_pos](Profile.lean#L24)
+- [R2D.Geometry.Profile.adjacent_multiplicity](Profile.lean#L29)
+- [R2D.Geometry.Profile.odd_sum](Profile.lean#L33)
+- [R2D.Geometry.Profile.binomial_ratio_step](Profile.lean#L41)
+- [R2D.Geometry.Profile.binomial_log_telescope](Profile.lean#L57)
+- [R2D.Geometry.Profile.deficit_bounds](Profile.lean#L74)
+- [R2D.Geometry.Profile.fraction_tends_zero](Profile.lean#L103)
+- [R2D.Geometry.Profile.eventually_interior](Profile.lean#L113)
+- [R2D.Geometry.Profile.normalized_bounds](Profile.lean#L120)
+- [R2D.Geometry.Profile.deficit_limit](Profile.lean#L128)
+- [R2D.Geometry.Profile.profile_limit](Profile.lean#L141)
+- [R2D.Geometry.Profile.product_limit](Profile.lean#L151)
+- [R2D.Geometry.Profile.eventually_disk](Profile.lean#L161)
+- [R2D.Geometry.Profile.absolute_offset](Profile.lean#L175)
+- [R2D.Geometry.Profile.signed_profile_limit](Profile.lean#L184)
+- [R2D.Geometry.Profile.signed_eventually_disk](Profile.lean#L190)
+
+## GridBridge · 9 declarations
+
+- [R2D.Geometry.Bridge.exact_e_membership](GridBridge.lean#L19)
+- [R2D.Geometry.Bridge.certified_count](GridBridge.lean#L29)
+- [R2D.Geometry.Bridge.figure_three_a](GridBridge.lean#L32)
+- [R2D.Geometry.Bridge.choose_factors](GridBridge.lean#L39)
+- [R2D.Geometry.Bridge.rising_pos](GridBridge.lean#L50)
+- [R2D.Geometry.Bridge.relative_eq](GridBridge.lean#L60)
+- [R2D.Geometry.Bridge.weight_test](GridBridge.lean#L69)
+- [R2D.Geometry.Bridge.exact_figure_rule](GridBridge.lean#L78)
+- [R2D.Geometry.Bridge.limiting_verdict](GridBridge.lean#L87)

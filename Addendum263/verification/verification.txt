@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Build and all individual warning-as-error checks passed.
+Exchange         16
+Grid             24
+Multiplicity     12
+Observation      12
+Total   64 named theorems and supporting lemmas.
+Every finite declaration passed #print axioms review. Only standard Lean logical axioms were allowed.
+Formal hypotheses are part of theorem statements. See PROOFS.md for scope.

@@ -1,0 +1,25 @@
+R²D before continuity
+
+1. Multiplicity before the circle
+
+Four places can each hold an open or filled mark. All 16 arrangements are grouped by the number of filled marks, from zero to four. The stacks have heights 1, 4, 6, 4, 1. Six different patterns give the same answer of two. For 2m places, divide each height by the highest one, center the peak at zero and use spacing 1/√m. The square of the scaled area is 32/9 for four places. In the limit the stacks approach the bell exp(−x²). Its area squared is π. We counted possibilities before any trial.
+
+2. Same counts, different geometries
+
+Two rows of four marks each have the same separate counts, 1, 4, 6, 4, 1. Two grids plot filled marks in the first row against filled marks in the second. Each dot represents one pair of patterns. Allowing every pairing gives 256 dots across 25 cells. Requiring the second row to copy the first leaves 16 dots along five diagonal cells. For long rows, the independent counts give circular contours of equal relative multiplicity. Copying restricts the counts to a line. The allowed pairings define the joint geometry.
+
+3A. Distinctions Before Continuity
+
+An enclosing area A admits N count pairs. Represent each pair by one equal square of area A/N. One ruler step is the side of that square, the square root of (A/N). Three shapes with the same total area contain 9, 101 and 405 squares. One square and one matching interval on the ruler below each figure are highlighted in copper. As the number of distinguishable pairs grows, the ruler becomes finer. The limiting outline of this count is a circle.
+
+3B. Snapshots of multiplicity
+
+The R²D subtitle reads “Microstates do not fluctuate.” Six arrangements of two filled and two open marks lie inside one boundary. Each arrangement gives the same macrostate reading of two filled places. Three separate snapshots show places 1 and 3 filled, places 3 and 4 filled, then places 2 and 3 filled. Each snapshot samples one compatible microstate. The three records show no path between samples. The enclosing multiplicity stays six.
+
+4. A rough edge, an exact rule
+
+A grid with 101 sites has 32 sites along its stepped edge. An occupant begins at the middle of the right-hand side, then moves counterclockwise to the next edge site every tick. The squared distance from the center in grid units is 25, 26, 29, 25, 32, 25, 29, 26. The pattern repeats four times per lap. All 32 visits follow a fixed rule. The finite geometry accounts for the variation in distance.
+
+5. Geometry before observation
+
+Two columns compare Markov statistics and quantum uncertainty. Before observation, the six arrangements in Figure 3B form stacks of one, four and one by the number filled on the left. Relative phase shapes the predicted fringe pattern. One microstate snapshot shows places one and three filled in the left panel and a single orange detector spot on the right panel. Over four clock ticks the left counts are one, zero, one and two. The positions of 1,024 simulated detections trace interference fringes while individual paths remain unresolved.

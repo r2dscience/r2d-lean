@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 263 · Geometry Before Observation
+
+[Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-263-geometry-before-observation.md) · [Lean project](Addendum263/README.md) · [Six figures](Addendum263/addenda/figures/Addendum263) · [Proof guide](Addendum263/PROOFS.md) · [Finite theorem index](Addendum263/THEOREMS.md) · [Analysis index](Addendum263/Analysis/THEOREMS.md)
+
+Six arrangements realize the same macrostate. The illustrated addendum follows them from a multiplicity count to a clocked exchange, then compares the result with a phase-sensitive detector record. The two Lean 4.19.0 projects verify **112 named theorems and supporting lemmas**, including the binomial area limit, the finite grid counts, the Markov probabilities and the interference identity.
+
+[64 finite results](Addendum263/verification/verification.txt) · [48 analytic results](Addendum263/Analysis/verification/verification.txt) · [Independent checks](Addendum263/verification/record.txt) · [Checksums](Addendum263/SHA256SUMS)
+
 ## Addendum 262 · Two States Within Two States
 
 [Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-262-two-states-within-two-states.md) · [Lean project](Addendum262/README.md) · [Counting changes](Addendum262/R2D/Trace.lean) · [Myosin and muscle](Addendum262/R2D/Muscle.lean) · [Observation windows](Addendum262/R2D/Windows.lean) · [Proof guide](Addendum262/PROOFS.md) · [Theorem index](Addendum262/THEOREMS.md)

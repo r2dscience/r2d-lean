@@ -1,0 +1,66 @@
+'R2D.Geometry.Exchange.arrangements_complete' depends on axioms: [propext]
+'R2D.Geometry.Exchange.six_arrangements' does not depend on any axioms
+'R2D.Geometry.Exchange.left_multiplicities' does not depend on any axioms
+'R2D.Geometry.Exchange.three_snapshots' does not depend on any axioms
+'R2D.Geometry.Exchange.four_choices' depends on axioms: [propext]
+'R2D.Geometry.Exchange.exchange_preserves_total' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Exchange.exchange_closed' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Exchange.record_preserves_total' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Exchange.pictured_record' does not depend on any axioms
+'R2D.Geometry.Exchange.four_selections_from_snapshot' does not depend on any axioms
+'R2D.Geometry.Exchange.transition_table' does not depend on any axioms
+'R2D.Geometry.Exchange.left_count_markov' does not depend on any axioms
+'R2D.Geometry.Exchange.stationary_weights' does not depend on any axioms
+'R2D.Geometry.Exchange.one_tick_half' does not depend on any axioms
+'R2D.Geometry.Exchange.two_ticks_return_and_stay' does not depend on any axioms
+'R2D.Geometry.Exchange.three_different_questions' does not depend on any axioms
+'R2D.Geometry.Grid.falling_eq' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.rising_eq' depends on axioms: [propext]
+'R2D.Geometry.Grid.binomial_ratio' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.transpose' does not depend on any axioms
+'R2D.Geometry.Grid.step_in' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.inward' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.within' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.enlarge' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.axis_mem' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.box_mem' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.grid_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Grid.exact_grid' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.four_places' does not depend on any axioms
+'R2D.Geometry.Grid.sixty_four_places' does not depend on any axioms
+'R2D.Geometry.Grid.two_hundred_fifty_six_places' does not depend on any axioms
+'R2D.Geometry.Grid.finer_ruler_squared' does not depend on any axioms
+'R2D.Geometry.Grid.all_mem' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.edge_coverage' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.thirty_two_sites' does not depend on any axioms
+'R2D.Geometry.Grid.readings' does not depend on any axioms
+'R2D.Geometry.Grid.visit_edge' depends on axioms: [propext, Quot.sound]
+'R2D.Geometry.Grid.returns' depends on axioms: [propext]
+'R2D.Geometry.Grid.counterclockwise_steps' depends on axioms: [propext]
+'R2D.Geometry.Grid.exact_variation' depends on axioms: [propext]
+'R2D.Geometry.Multiplicity.total_pairs' depends on axioms: [propext]
+'R2D.Geometry.Multiplicity.joint_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Multiplicity.copy_counts' depends on axioms: [propext]
+'R2D.Geometry.Multiplicity.same_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Multiplicity.row_space' depends on axioms: [propext]
+'R2D.Geometry.Multiplicity.five_stacks' does not depend on any axioms
+'R2D.Geometry.Multiplicity.area_squared_four_places' does not depend on any axioms
+'R2D.Geometry.Multiplicity.independent_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Multiplicity.copy_center' does not depend on any axioms
+'R2D.Geometry.Multiplicity.copy_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Multiplicity.same_projections_different_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R2D.Geometry.Multiplicity.repeat_one_picture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Observation.one_more_event' depends on axioms: [propext]
+'R2D.Geometry.Observation.repeat_registration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Observation.recovered_eq' does not depend on any axioms
+'R2D.Geometry.Observation.unresolved' does not depend on any axioms
+'R2D.Geometry.Observation.processing_cannot_recover' does not depend on any axioms
+'R2D.Geometry.Observation.repeated_identical_records' does not depend on any axioms
+'R2D.Geometry.Observation.incomplete_total' does not depend on any axioms
+'R2D.Geometry.Observation.same_ends_different_middle' does not depend on any axioms
+'R2D.Geometry.Observation.half_turn_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Observation.half_turn_changes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Observation.reinforcement_reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Geometry.Observation.one_spot_does_not_identify_profile' does not depend on any axioms
