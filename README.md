@@ -6,6 +6,14 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addendum 261 · What Are You Counting?
+
+[Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-261-what-are-you-counting.md) · [Lean project](Addendum261/README.md) · [Counting the circles](Addendum261/R2D/Figure.lean) · [Muscle states](Addendum261/R2D/Muscle.lean) · [Hill’s equation](Addendum261/R2D/Hill.lean) · [Proof guide](Addendum261/PROOFS.md) · [Theorem index](Addendum261/THEOREMS.md)
+
+This educational addendum applies the canon’s counting rule to a diagram in which one red circle counts once inside the blue boundary and encloses three green circles of its own. It then compares myosin mechanochemistry with A. V. Hill’s description of muscle. The Lean proofs check the nested counts, the consequences of the reported myosin populations and the algebra of Hill’s equation under the stated calibration.
+
+The December 31, 2026 project [checks 45 named theorems and supporting lemmas](Addendum261/verification/verification.txt) in Lean 4.19.0. [Axiom audit](Addendum261/verification/axioms.txt) · [Figure checks](Addendum261/verification/figure.txt) · [Checksums](Addendum261/SHA256SUMS)
+
 ## Addendum 260 · What Are the Ones Beneath One Bit?
 
 [Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-260-what-are-the-ones-beneath-one-bit.md) · [Lean project](Addendum260/README.md) · [Main results](Addendum260/R2D/MainResult.lean) · [Proof guide](Addendum260/PROOFS.md) · [Theorem index](Addendum260/THEOREMS.md)

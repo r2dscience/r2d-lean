@@ -1,0 +1,45 @@
+'R2D.Addendum261.fiber_size' depends on axioms: [propext]
+'R2D.Addendum261.enumeration_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.rename' depends on axioms: [propext]
+'R2D.Addendum261.one_identity' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum261.length_extend' depends on axioms: [propext]
+'R2D.Addendum261.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.once_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.through_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.per_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.reds_once' does not depend on any axioms
+'R2D.Addendum261.Figure.greens_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.dots_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.blue_counts_five' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum261.Figure.red_counts_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.green_counts_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.all_greens' depends on axioms: [propext]
+'R2D.Addendum261.Figure.dots_per_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.all_dots' depends on axioms: [propext]
+'R2D.Addendum261.Figure.each_red_has_three_and_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.change_dot' does not depend on any axioms
+'R2D.Addendum261.Figure.change_green' does not depend on any axioms
+'R2D.Addendum261.Figure.red_does_not_select_green' depends on axioms: [propext]
+'R2D.Addendum261.Figure.figure_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.exchange_twice' depends on axioms: [propext]
+'R2D.Addendum261.Figure.exchange_preserves_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.red_unchanged' depends on axioms: [propext]
+'R2D.Addendum261.Figure.same_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.sizes_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Figure.different_pair' depends on axioms: [propext]
+'R2D.Addendum261.Figure.sizes_do_not_decide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Addendum261.Hill.power_split' does not depend on any axioms
+'R2D.Addendum261.Hill.hill_form' does not depend on any axioms
+'R2D.Addendum261.Hill.use_calibration' does not depend on any axioms
+'R2D.Addendum261.Hill.isometric' does not depend on any axioms
+'R2D.Addendum261.Hill.hill_nat' depends on axioms: [propext]
+'R2D.Addendum261.Muscle.two_conditions' does not depend on any axioms
+'R2D.Addendum261.Muscle.total_percent' does not depend on any axioms
+'R2D.Addendum261.Muscle.shift' does not depend on any axioms
+'R2D.Addendum261.Muscle.full_support' does not depend on any axioms
+'R2D.Addendum261.Muscle.same_alternatives' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum261.Muscle.two_orientations_in_each' depends on axioms: [propext, Quot.sound]
+'R2D.Addendum261.Muscle.no_single_answer' does not depend on any axioms
+'R2D.Addendum261.Muscle.condition_does_not_select_orientation' does not depend on any axioms
+'R2D.Addendum261.Muscle.orientation_does_not_identify_condition' does not depend on any axioms
+'R2D.Addendum261.Muscle.proportions_differ_despite_same_count' depends on axioms: [propext, Quot.sound]
