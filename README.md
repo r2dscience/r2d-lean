@@ -6,6 +6,20 @@ An enclosing identity can persist through replacement even when its occupied exp
 
 **[Read the eight-page report](PartI/R2D-Six-Postulates.pdf)** · [Follow the proofs](PartI/SixPostulates.md) · [Browse the theorem index](Index.md) · [Check the release](#verify-locally)
 
+## Addenda 264–266 · Enclosing multiplicity and the Ising model
+
+[Lean project](Addenda264-266/README.md) · [Proof guide](Addenda264-266/PROOFS.md) · [Theorem index](Addenda264-266/THEOREMS.md) · [Axiom audit](Addenda264-266/verification/axioms.log) · [Coefficient check](Addenda264-266/verification/authors-comparison.log) · [Checksums](Addenda264-266/SHA256SUMS)
+
+The three papers of January 1, 2027 follow a single comparison from the count of compatible replacements to the Ising Hamiltonian and the pressure polynomials. The interaction geometry is specified. The Lean 4.19.0 project checks **152 public theorems and supporting lemmas**. The counts below group each declaration by its source module.
+
+| Canon paper | Lean source | Theorems and lemmas |
+| --- | --- | ---: |
+| [264 · What Makes Two Replacements Interact?](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-264-what-makes-two-replacements-interact.md) | [A264](Addenda264-266/R2D/A264.lean) · [Support](Addenda264-266/R2D/Support.lean) · [Inversion](Addenda264-266/R2D/Inversion.lean) | 34 |
+| [265 · The Ising Hamiltonian from Enclosing Multiplicity](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-265-the-ising-hamiltonian-from-enclosing-multiplicity.md) | [A265](Addenda264-266/R2D/A265.lean) · [Exchange](Addenda264-266/R2D/Exchange.lean) · [Energy](Addenda264-266/R2D/Energy.lean) | 49 |
+| [266 · The Arithmetic of Enclosing Multiplicity](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-266-the-arithmetic-of-enclosing-multiplicity.md) | [Filter](Addenda264-266/R2D/Filter.lean) · [Division](Addenda264-266/R2D/Division.lean) · [Arithmetic](Addenda264-266/R2D/Arithmetic.lean) · [Rows](Addenda264-266/R2D/Rows.lean) · [Moment](Addenda264-266/R2D/Moment.lean) · [Tail](Addenda264-266/R2D/Tail.lean) · [Limit](Addenda264-266/R2D/Limit.lean) | 69 |
+
+The rooted computation reproduces all 168 coefficients through order twelve. Lean verifies the integer identities from the computed density rows and proves convergence under the stated bounds. The [proof guide](Addenda264-266/PROOFS.md) identifies the analytic arguments supplied in the manuscripts.
+
 ## Addendum 263 · Geometry Before Observation
 
 [Canon paper](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-263-geometry-before-observation.md) · [Lean project](Addendum263/README.md) · [Six figures](Addendum263/addenda/figures/Addendum263) · [Proof guide](Addendum263/PROOFS.md) · [Finite theorem index](Addendum263/THEOREMS.md) · [Analysis index](Addendum263/Analysis/THEOREMS.md)

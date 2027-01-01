@@ -1,0 +1,152 @@
+'R2D.A264.recover_correct' depends on axioms: [propext]
+'R2D.A264.sufficient_iff' depends on axioms: [propext]
+'R2D.A264.profile_after_steps' does not depend on any axioms
+'R2D.A264.comparison_at_anchor' depends on axioms: [propext, Quot.sound]
+'R2D.A264.choices_rule' depends on axioms: [propext, Quot.sound]
+'R2D.A264.W_power' depends on axioms: [propext, Quot.sound]
+'R2D.A264.group_open' depends on axioms: [propext, Quot.sound]
+'R2D.A264.group_exponent' depends on axioms: [propext, Quot.sound]
+'R2D.A264.exponent_balance' depends on axioms: [propext, Quot.sound]
+'R2D.A264.cross_power' depends on axioms: [propext, Quot.sound]
+'R2D.A264.PowerRule.rescale' depends on axioms: [propext, Quot.sound]
+'R2D.A264.PowerRule.detect' depends on axioms: [propext, Quot.sound]
+'R2D.A264.interaction_iff' depends on axioms: [propext, Quot.sound]
+'R2D.A264.some_background_iff' depends on axioms: [propext, Quot.sound]
+'R2D.A264.peer_test_rule' depends on axioms: [propext]
+'R2D.A264.admits_iff_peer_test' depends on axioms: [propext, Quot.sound]
+'R2D.A264.shared_example' depends on axioms: [propext]
+'R2D.A264.separate_example' depends on axioms: [propext]
+'R2D.A264.three_site_example' depends on axioms: [propext]
+'R2D.A264.same_total_cancel' depends on axioms: [propext]
+'R2D.A264.adjacent_totals' depends on axioms: [propext, Quot.sound]
+'R2D.A264.geometric_residual' depends on axioms: [propext, Quot.sound]
+'R2D.A264.symmetric_residual' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Ratio.Same.refl' does not depend on any axioms
+'R2D.A265.Ratio.Same.symm' does not depend on any axioms
+'R2D.A265.Ratio.Same.trans' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Ratio.Same.mul' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Ratio.unit_left' depends on axioms: [propext]
+'R2D.A265.Ratio.unit_right' depends on axioms: [propext]
+'R2D.A265.Count.cross_symm' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.cross_nonedge' does not depend on any axioms
+'R2D.A265.Count.cross_drop' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.edge_constant' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.all_cross' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.gain_formula' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.factorization' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.uniform_sites' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.uniform_links' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.uniform_bonds' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.uniform_factorization' depends on axioms: [propext, Quot.sound]
+'R2D.A265.degree_append' depends on axioms: [propext, Quot.sound]
+'R2D.A265.crossings_cons' depends on axioms: [propext, Quot.sound]
+'R2D.A265.total_internal' depends on axioms: [propext, Quot.sound]
+'R2D.A265.crossings_append' depends on axioms: [propext, Quot.sound]
+'R2D.A265.internal_append' depends on axioms: [propext, Quot.sound]
+'R2D.A265.regular_sum' depends on axioms: [propext]
+'R2D.A265.six_incidence' depends on axioms: [propext, Quot.sound]
+'R2D.A265.half_boundary' depends on axioms: [propext, Quot.sound]
+'R2D.A265.boundary_change' depends on axioms: [propext, Quot.sound]
+'R2D.A265.cubic_weight' depends on axioms: [propext, Quot.sound]
+'R2D.A265.spin_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.A265.Ratio.Same.cancel' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Uniform.gain' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Uniform.locality' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Uniform.site' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Uniform.edge' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.uniform_iff' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Uniform.cross_all' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Factorized.gain_formula' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.Factorized.cross_all' depends on axioms: [propext, Quot.sound]
+'R2D.A265.Count.factorized_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Arithmetic.eval_minus' depends on axioms: [propext, Quot.sound]
+'R2D.Arithmetic.eval_scale' depends on axioms: [propext]
+'R2D.Arithmetic.eval_clear' depends on axioms: [propext, Quot.sound]
+'R2D.Arithmetic.eval_transformAux' depends on axioms: [propext, Quot.sound]
+'R2D.Arithmetic.certified' depends on axioms: [propext, Quot.sound]
+'R2D.Arithmetic.length_minus' depends on axioms: [propext, Quot.sound]
+'R2D.Arithmetic.length_clear' depends on axioms: [propext, Quot.sound]
+'R2D.Division.eval_cons' does not depend on any axioms
+'R2D.Division.quotient_length' depends on axioms: [propext]
+'R2D.Division.divide_once' depends on axioms: [propext, Quot.sound]
+'R2D.Division.expansion' depends on axioms: [propext, Quot.sound]
+'R2D.Division.remove_factors' depends on axioms: [propext, Quot.sound]
+'R2D.Division.pressure_division' depends on axioms: [propext, Quot.sound]
+'R2D.A265.LogScale.idempotent_zero' does not depend on any axioms
+'R2D.A265.LogScale.times_zero' depends on axioms: [propext]
+'R2D.A265.LogScale.log_one' depends on axioms: [propext]
+'R2D.A265.LogScale.log_power' depends on axioms: [propext]
+'R2D.A265.LogScale.collect' depends on axioms: [propext, Quot.sound]
+'R2D.A265.LogScale.ising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Exchange.path_invariant' depends on axioms: [propext, Quot.sound]
+'R2D.Exchange.fixed_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Exchange.agree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Exchange.common_scale' depends on axioms: [propext, Quot.sound]
+'R2D.Exchange.fixed_total_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Filter.mismatch_bound' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.mismatch_eq_zero' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.filter_large' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.false_positive' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.exact_modulus_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.least_seven' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.euler_on_range' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.euler_filter' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.passAll_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Filter.unique_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Filter.partition_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Filter.slot_joined' depends on axioms: [propext]
+'R2D.Filter.bond_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Filter.telescope' depends on axioms: [propext]
+'R2D.Filter.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Filter.seven_phase_gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Inversion.mobius_add' depends on axioms: [propext, Quot.sound]
+'R2D.Inversion.zeta_sub' depends on axioms: [propext, Quot.sound]
+'R2D.Inversion.mobius_zeta' depends on axioms: [propext, Quot.sound]
+'R2D.Inversion.zeta_mobius' depends on axioms: [propext, Quot.sound]
+'R2D.Inversion.recover' depends on axioms: [propext, Quot.sound]
+'R2D.Inversion.realizable_iff' depends on axioms: [propext, Quot.sound]
+'R2D.Limit.compare' depends on axioms: [propext, Quot.sound]
+'R2D.Limit.bounded_limit' depends on axioms: [propext, Quot.sound]
+'R2D.Limit.pressure_limit' depends on axioms: [propext, Quot.sound]
+'R2D.Moment.step' depends on axioms: [propext, Quot.sound]
+'R2D.Moment.pointwise' depends on axioms: [propext, Quot.sound]
+'R2D.Moment.exists_scale' depends on axioms: [propext, Quot.sound]
+'R2D.Moment.term_bound' depends on axioms: [propext, Quot.sound]
+'R2D.Moment.sum_bound' depends on axioms: [propext, Quot.sound]
+'R2D.Moment.moment_bound' depends on axioms: [propext, Quot.sound]
+'R2D.Rows.row1' does not depend on any axioms
+'R2D.Rows.size1' does not depend on any axioms
+'R2D.Rows.row2' does not depend on any axioms
+'R2D.Rows.size2' does not depend on any axioms
+'R2D.Rows.row3' does not depend on any axioms
+'R2D.Rows.size3' does not depend on any axioms
+'R2D.Rows.row4' does not depend on any axioms
+'R2D.Rows.size4' does not depend on any axioms
+'R2D.Rows.row5' does not depend on any axioms
+'R2D.Rows.size5' does not depend on any axioms
+'R2D.Rows.row6' does not depend on any axioms
+'R2D.Rows.size6' does not depend on any axioms
+'R2D.Rows.row7' does not depend on any axioms
+'R2D.Rows.size7' does not depend on any axioms
+'R2D.Rows.row8' does not depend on any axioms
+'R2D.Rows.size8' does not depend on any axioms
+'R2D.Rows.row9' does not depend on any axioms
+'R2D.Rows.size9' does not depend on any axioms
+'R2D.Rows.row10' does not depend on any axioms
+'R2D.Rows.size10' does not depend on any axioms
+'R2D.Rows.row11' does not depend on any axioms
+'R2D.Rows.size11' does not depend on any axioms
+'R2D.Rows.row12' does not depend on any axioms
+'R2D.Rows.size12' does not depend on any axioms
+'R2D.Support.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Support.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Support.minimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R2D.Support.reciprocal' does not depend on any axioms
+'R2D.Support.hidden_reading' does not depend on any axioms
+'R2D.Tail.integer_gap' depends on axioms: [propext, Quot.sound]
+'R2D.Tail.clear_root_square' depends on axioms: [propext, Quot.sound]
+'R2D.Tail.compare_roots' depends on axioms: [propext, Quot.sound]
+'R2D.Tail.root_decreases' depends on axioms: [propext, Quot.sound]
+'R2D.Tail.one_step' depends on axioms: [propext, Quot.sound]
+'R2D.Tail.power_le' does not depend on any axioms
+'R2D.Tail.finite_tail' depends on axioms: [propext, Quot.sound]

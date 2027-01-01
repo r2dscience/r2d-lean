@@ -1,0 +1,321 @@
+R2D.A264.recover_correct {X R T : Type} [DecidableEq R] {read : X → R} {F : X → T → Nat}
+  (same : ∀ (x y : X), read x = read y → R2D.A264.SameProfile F x y) (xs : List X) (x : X) (hx : x ∈ xs) (t : T) :
+  R2D.A264.recover read F (read x) t xs = F x t
+R2D.A264.sufficient_iff {X R T : Type} [DecidableEq R] (read : X → R) (F : X → T → Nat) (xs : List X)
+  (cover : ∀ (x : X), x ∈ xs) : R2D.A264.Sufficient read F ↔ ∀ (x y : X), read x = read y → R2D.A264.SameProfile F x y
+R2D.A264.profile_after_steps {X T A : Type} (F : X → T → Nat) (step : X → A → X) (prepend : A → T → T)
+  (prefix_ok : ∀ (x : X) (a : A) (t : T), F (step x a) t = F x (prepend a t)) (w : List A) {x y : X}
+  (h : R2D.A264.SameProfile F x y) : R2D.A264.SameProfile F (List.foldl step x w) (List.foldl step y w)
+R2D.A264.comparison_at_anchor {X : Type} (c₀ c₁ : X → Nat) (r : X) (hr : 0 < c₀ r) :
+  (∀ (x y : X), c₀ x * c₁ y = c₁ x * c₀ y) ↔ ∀ (x : X), c₀ r * c₁ x = c₁ r * c₀ x
+R2D.A264.choices_rule {S : Type} (x : S → Bool) (H : List S) : R2D.A264.choices x H = if H.all x = true then 6 else 1
+R2D.A264.W_power {S : Type} (groups : List (List S)) (x : S → Bool) :
+  R2D.A264.W groups x = 6 ^ R2D.A264.openCount groups x
+R2D.A264.group_open {S : Type} [DecidableEq S] {i j : S} (hij : i ≠ j) (x : S → Bool) (a b : Bool) (H : List S) :
+  H.all (R2D.A264.setPair i j x a b) =
+    ((!decide (i ∈ H) || a) && (!decide (j ∈ H) || b) && H.all (R2D.A264.setPair i j x true true))
+R2D.A264.group_exponent {S : Type} [DecidableEq S] {i j : S} (hij : i ≠ j) (x : S → Bool) (H : List S) :
+  ((if H.all (R2D.A264.setPair i j x false false) = true then 1 else 0) +
+      if H.all (R2D.A264.setPair i j x true true) = true then 1 else 0) =
+    (if R2D.A264.active i j x H = true then 1 else 0) +
+      ((if H.all (R2D.A264.setPair i j x false true) = true then 1 else 0) +
+        if H.all (R2D.A264.setPair i j x true false) = true then 1 else 0)
+R2D.A264.exponent_balance {S : Type} [DecidableEq S] (groups : List (List S)) {i j : S} (hij : i ≠ j) (x : S → Bool) :
+  R2D.A264.openCount groups (R2D.A264.setPair i j x false false) +
+      R2D.A264.openCount groups (R2D.A264.setPair i j x true true) =
+    R2D.A264.sharedCount groups i j x +
+      (R2D.A264.openCount groups (R2D.A264.setPair i j x false true) +
+        R2D.A264.openCount groups (R2D.A264.setPair i j x true false))
+R2D.A264.cross_power {S : Type} [DecidableEq S] (groups : List (List S)) {i j : S} (hij : i ≠ j) (x : S → Bool) :
+  R2D.A264.PowerRule (R2D.A264.cells groups i j x) (R2D.A264.sharedCount groups i j x)
+R2D.A264.PowerRule.rescale {T : Bool → Bool → Nat} {n : Nat} (hT : R2D.A264.PowerRule T n) (p q : Bool → Nat) :
+  R2D.A264.PowerRule (fun a b => p a * q b * T a b) n
+R2D.A264.PowerRule.detect {T : Bool → Bool → Nat} {n : Nat} (hT : R2D.A264.PowerRule T n)
+  (pos : ∀ (a b : Bool), 0 < T a b) : R2D.A264.Interact T ↔ 0 < n
+R2D.A264.interaction_iff {S : Type} [DecidableEq S] (groups : List (List S)) {i j : S} (hij : i ≠ j) (x : S → Bool) :
+  R2D.A264.Interact (R2D.A264.cells groups i j x) ↔
+    ∃ H, H ∈ groups ∧ i ∈ H ∧ j ∈ H ∧ H.all (R2D.A264.setPair i j x true true) = true
+R2D.A264.some_background_iff {S : Type} [DecidableEq S] (groups : List (List S)) {i j : S} (hij : i ≠ j) :
+  (∃ x, R2D.A264.Interact (R2D.A264.cells groups i j x)) ↔ ∃ H, H ∈ groups ∧ i ∈ H ∧ j ∈ H
+R2D.A264.peer_test_rule (x : Bool) (d : Fin 6) : R2D.A264.peerTest x d = (d == 0 || x)
+R2D.A264.admits_iff_peer_test {S : Type} (x : S → Bool) (H : List S) (d : Fin 6) :
+  R2D.A264.admits x H d = H.all fun i => R2D.A264.peerTest (x i) d
+R2D.A264.shared_example : R2D.A264.table (R2D.A264.cells [[0, 1]] 0 1 fun x => false) = [1, 1, 1, 6]
+R2D.A264.separate_example : R2D.A264.table (R2D.A264.cells [[0], [1]] 0 1 fun x => false) = [1, 6, 6, 36]
+R2D.A264.three_site_example :
+  let G := [[0, 1], [0, 1], [1, 2], [0, 1, 2]];
+  R2D.A264.table (R2D.A264.cells G 0 2 fun x => false) = [1, 1, 1, 1] ∧
+    R2D.A264.table (R2D.A264.cells G 0 2 fun x => true) = [1, 6, 36, 1296]
+R2D.A264.same_total_cancel (a b c d g : Nat) (hg : 0 < g) : g * a * d = g * b * c ↔ a * d = b * c
+R2D.A264.adjacent_totals (G : Nat → Nat) (N : Nat) (positive : ∀ (k : Nat), k ≤ N → 0 < G k)
+  (exchange : ∀ (k : Nat), k + 2 ≤ N → G k * G (k + 2) = G (k + 1) * G (k + 1)) (k : Nat) (hk : k < N) :
+  G 0 * G (k + 1) = G 1 * G k
+R2D.A264.geometric_residual (G : Nat → Nat) (N : Nat) (positive : ∀ (k : Nat), k ≤ N → 0 < G k)
+  (exchange : ∀ (k : Nat), k + 2 ≤ N → G k * G (k + 2) = G (k + 1) * G (k + 1)) (k : Nat) (hk : k ≤ N) :
+  G 0 ^ k * G k = G 0 * G 1 ^ k
+R2D.A264.symmetric_residual (G : Nat → Nat) (N : Nat) (positive : ∀ (k : Nat), k ≤ N → 0 < G k)
+  (exchange : ∀ (k : Nat), k + 2 ≤ N → G k * G (k + 2) = G (k + 1) * G (k + 1))
+  (symm : ∀ (k : Nat), k ≤ N → G (N - k) = G k) (k : Nat) (hk : k ≤ N) : G k = G 0
+R2D.A265.Ratio.Same.refl (x : R2D.A265.Ratio) : x.Same x
+R2D.A265.Ratio.Same.symm {x y : R2D.A265.Ratio} (h : x.Same y) : y.Same x
+R2D.A265.Ratio.Same.trans {x y z : R2D.A265.Ratio} (h : x.Same y) (k : y.Same z) : x.Same z
+R2D.A265.Ratio.Same.mul {a b c d : R2D.A265.Ratio} (h : a.Same b) (k : c.Same d) : (a.mul c).Same (b.mul d)
+R2D.A265.Ratio.unit_left (a : R2D.A265.Ratio) : (R2D.A265.Ratio.one.mul a).Same a
+R2D.A265.Ratio.unit_right (a : R2D.A265.Ratio) : (a.mul R2D.A265.Ratio.one).Same a
+R2D.A265.Count.cross_symm {V : Type} (c : R2D.A265.Count V) (i j : V) (s : List V) :
+  (c.cross i j s).Same (c.cross j i s)
+R2D.A265.Count.cross_nonedge {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G) (i j : V)
+  (s : List V) (hij : i ≠ j) (hi : ¬i ∈ s) (hj : ¬j ∈ s) (hs : s.Nodup) (hn : G.edge i j = false) :
+  (c.cross i j s).Same R2D.A265.Ratio.one
+R2D.A265.Count.cross_drop {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G) (i j k : V)
+  (s : List V) (hij : i ≠ j) (hi : ¬i ∈ k :: s) (hj : ¬j ∈ k :: s) (hs : (k :: s).Nodup) (hn : G.edge i k = false) :
+  (c.cross i j (k :: s)).Same (c.cross i j s)
+R2D.A265.Count.edge_constant {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G) (i j : V)
+  (s : List V) (hij : i ≠ j) (hi : ¬i ∈ s) (hj : ¬j ∈ s) (hs : s.Nodup) (he : G.edge i j = true) :
+  (c.cross i j s).Same (c.cross i j [])
+R2D.A265.Count.all_cross {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G) (i j : V)
+  (s : List V) (hij : i ≠ j) (hi : ¬i ∈ s) (hj : ¬j ∈ s) (hs : s.Nodup) : (c.cross i j s).Same (c.bond G i j)
+R2D.A265.Count.gain_formula {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G) (i : V)
+  (s : List V) (hi : ¬i ∈ s) (hs : s.Nodup) : (c.gain i s).Same ((c.site i).mul (c.links G i s))
+R2D.A265.Count.factorization {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G) (s : List V)
+  (hs : s.Nodup) : (c.relative s).Same ((c.sites s).mul (c.bonds G s))
+R2D.A265.Count.uniform_sites {V : Type} (c : R2D.A265.Count V) {a : R2D.A265.Ratio} (ha : ∀ (i : V), (c.site i).Same a)
+  (s : List V) : (c.sites s).Same (a.power s.length)
+R2D.A265.Count.uniform_links {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} {b : R2D.A265.Ratio}
+  (hb : ∀ (i j : V), G.edge i j = true → (c.cross i j []).Same b) (i : V) (s : List V) :
+  (c.links G i s).Same (b.power (R2D.A265.Count.degreeIn G i s))
+R2D.A265.Count.uniform_bonds {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} {b : R2D.A265.Ratio}
+  (hb : ∀ (i j : V), G.edge i j = true → (c.cross i j []).Same b) (s : List V) :
+  (c.bonds G s).Same (b.power (R2D.A265.Count.edgeCount G s))
+R2D.A265.Count.uniform_factorization {V : Type} (c : R2D.A265.Count V) {G : R2D.A265.Geometry V} (loc : c.Local G)
+  (a b : R2D.A265.Ratio) (ha : ∀ (i : V), (c.site i).Same a)
+  (hb : ∀ (i j : V), G.edge i j = true → (c.cross i j []).Same b) (s : List V) (hs : s.Nodup) :
+  (c.relative s).Same ((a.power s.length).mul (b.power (R2D.A265.Count.edgeCount G s)))
+R2D.A265.degree_append {V : Type} (G : R2D.A265.Geometry V) (i : V) (s t : List V) :
+  R2D.A265.Count.degreeIn G i (s ++ t) = R2D.A265.Count.degreeIn G i s + R2D.A265.Count.degreeIn G i t
+R2D.A265.crossings_cons {V : Type} (G : R2D.A265.Geometry V) (i : V) (s t : List V) :
+  R2D.A265.crossings G s (i :: t) = R2D.A265.Count.degreeIn G i s + R2D.A265.crossings G s t
+R2D.A265.total_internal {V : Type} (G : R2D.A265.Geometry V) (s : List V) :
+  R2D.A265.crossings G s s = 2 * R2D.A265.Count.edgeCount G s
+R2D.A265.crossings_append {V : Type} (G : R2D.A265.Geometry V) (s t u : List V) :
+  R2D.A265.crossings G s (t ++ u) = R2D.A265.crossings G s t + R2D.A265.crossings G s u
+R2D.A265.internal_append {V : Type} (G : R2D.A265.Geometry V) (s t : List V) :
+  R2D.A265.Count.edgeCount G (s ++ t) =
+    R2D.A265.Count.edgeCount G s + R2D.A265.Count.edgeCount G t + R2D.A265.crossings G s t
+R2D.A265.regular_sum {V : Type} (G : R2D.A265.Geometry V) (s t : List V) (d : Nat)
+  (hd : ∀ (i : V), i ∈ s → R2D.A265.Count.degreeIn G i t = d) : R2D.A265.crossings G s t = d * s.length
+R2D.A265.six_incidence {V : Type} (G : R2D.A265.Geometry V) (s t : List V)
+  (hd : ∀ (i : V), i ∈ s → R2D.A265.Count.degreeIn G i (s ++ t) = 6) :
+  6 * s.length = 2 * R2D.A265.Count.edgeCount G s + R2D.A265.crossings G s t
+R2D.A265.half_boundary {V : Type} (G : R2D.A265.Geometry V) (s t : List V)
+  (hd : ∀ (i : V), i ∈ s → R2D.A265.Count.degreeIn G i (s ++ t) = 6) :
+  R2D.A265.crossings G s t = 2 * (3 * s.length - R2D.A265.Count.edgeCount G s)
+R2D.A265.boundary_change (a b : R2D.A265.Ratio) (m e p : Nat) (h : e + p = 3 * m) :
+  ((a.power m).mul (b.power e)).Same (((a.mul (b.power 3)).power m).mul (b.inv.power p))
+R2D.A265.cubic_weight {V : Type} (G : R2D.A265.Geometry V) (c : R2D.A265.Count V) (loc : c.Local G)
+  (a b : R2D.A265.Ratio) (ha : ∀ (i : V), (c.site i).Same a)
+  (hb : ∀ (i j : V), G.edge i j = true → (c.cross i j []).Same b) (s t : List V) (hs : s.Nodup)
+  (hd : ∀ (i : V), i ∈ s → R2D.A265.Count.degreeIn G i (s ++ t) = 6) :
+  (c.relative s).Same (((a.mul (b.power 3)).power s.length).mul (b.inv.power (R2D.A265.crossings G s t / 2)))
+R2D.A265.spin_coefficients {V : Type} (G : R2D.A265.Geometry V) (s t : List V)
+  (hd : ∀ (i : V), i ∈ s → R2D.A265.Count.degreeIn G i (s ++ t) = 6) :
+  4 * ↑s.length = -2 * (R2D.A265.spinSum s t - ↑(s ++ t).length) ∧
+    4 * ↑(R2D.A265.Count.edgeCount G s) =
+      R2D.A265.bondSum G s t - ↑(R2D.A265.Count.edgeCount G (s ++ t)) - 6 * (R2D.A265.spinSum s t - ↑(s ++ t).length)
+R2D.A265.Ratio.Same.cancel {x y u v : R2D.A265.Ratio} (h : (x.mul y).Same (u.mul v)) (e : y.Same v) : x.Same u
+R2D.A265.Count.Uniform.gain {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} {a b : R2D.A265.Ratio}
+  (w : R2D.A265.Count.Uniform G c a b) (i : V) (s : List V) (hi : ¬i ∈ s) (hs : s.Nodup) :
+  (c.gain i s).Same (a.mul (b.power (R2D.A265.Count.degreeIn G i s)))
+R2D.A265.Count.Uniform.locality {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} {a b : R2D.A265.Ratio}
+  (w : R2D.A265.Count.Uniform G c a b) : c.Local G
+R2D.A265.Count.Uniform.site {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} {a b : R2D.A265.Ratio}
+  (w : R2D.A265.Count.Uniform G c a b) (i : V) : (c.site i).Same a
+R2D.A265.Count.Uniform.edge {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} {a b : R2D.A265.Ratio}
+  (w : R2D.A265.Count.Uniform G c a b) (i j : V) (he : G.edge i j = true) : (c.cross i j []).Same b
+R2D.A265.Count.uniform_iff {V : Type} (G : R2D.A265.Geometry V) (c : R2D.A265.Count V) (a b : R2D.A265.Ratio) :
+  R2D.A265.Count.Uniform G c a b ↔
+    c.Local G ∧ (∀ (i : V), (c.site i).Same a) ∧ ∀ (i j : V), G.edge i j = true → (c.cross i j []).Same b
+R2D.A265.Count.Uniform.cross_all {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} {a b : R2D.A265.Ratio}
+  (w : R2D.A265.Count.Uniform G c a b) (i j : V) (s : List V) (hij : i ≠ j) (hi : ¬i ∈ s) (hj : ¬j ∈ s) (hs : s.Nodup) :
+  (c.cross i j s).Same (if G.edge i j = true then b else R2D.A265.Ratio.one)
+R2D.A265.Count.Factorized.gain_formula {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} (f : c.Factorized G)
+  (i : V) (s : List V) (hi : ¬i ∈ s) (hs : s.Nodup) : (c.gain i s).Same ((c.site i).mul (c.links G i s))
+R2D.A265.Count.Factorized.cross_all {V : Type} {G : R2D.A265.Geometry V} {c : R2D.A265.Count V} (f : c.Factorized G)
+  (i j : V) (s : List V) (hij : i ≠ j) (hi : ¬i ∈ s) (hj : ¬j ∈ s) (hs : s.Nodup) : (c.cross i j s).Same (c.bond G i j)
+R2D.A265.Count.factorized_iff {V : Type} (G : R2D.A265.Geometry V) (c : R2D.A265.Count V) : c.Factorized G ↔ c.Local G
+R2D.Arithmetic.eval_minus (y : Int) (p q : R2D.Arithmetic.Poly) :
+  R2D.Arithmetic.eval y (R2D.Arithmetic.minus p q) = R2D.Arithmetic.eval y p - R2D.Arithmetic.eval y q
+R2D.Arithmetic.eval_scale (y c : Int) (p : R2D.Arithmetic.Poly) :
+  R2D.Arithmetic.eval y (R2D.Arithmetic.scale c p) = c * R2D.Arithmetic.eval y p
+R2D.Arithmetic.eval_clear (y : Int) (n : Nat) (p : R2D.Arithmetic.Poly) :
+  R2D.Arithmetic.eval y (R2D.Arithmetic.clearRow n p) = (1 - y) ^ n * R2D.Arithmetic.eval y p
+R2D.Arithmetic.eval_transformAux (n m : Nat) (ds : List R2D.Arithmetic.Poly) (p : R2D.Arithmetic.Poly) (y : Int) :
+  R2D.Arithmetic.eval y (R2D.Arithmetic.transformAux n m ds p) =
+    R2D.Arithmetic.eval y p - R2D.Arithmetic.densitySum y n m ds
+R2D.Arithmetic.certified (d : List R2D.Arithmetic.Poly) (p : R2D.Arithmetic.Poly) (n : Nat)
+  (h : R2D.Arithmetic.transform n d = R2D.Arithmetic.clearRow n p) (y : Int) :
+  (1 - y) ^ n * R2D.Arithmetic.eval y p =
+    R2D.Arithmetic.binom (2 * n - 1) (n - 1) - R2D.Arithmetic.densitySum y n 1 (List.take n d)
+R2D.Arithmetic.length_minus (p q : R2D.Arithmetic.Poly) :
+  List.length (R2D.Arithmetic.minus p q) = max (List.length p) (List.length q)
+R2D.Arithmetic.length_clear (n : Nat) (p : R2D.Arithmetic.Poly) :
+  List.length (R2D.Arithmetic.clearRow n p) = List.length p + n
+R2D.Division.eval_cons (a : Int) (p : List Int) (y : Int) : R2D.Division.eval (a :: p) y = a + y * R2D.Division.eval p y
+R2D.Division.quotient_length (p : List Int) : (R2D.Division.quotient p).length = p.length - 1
+R2D.Division.divide_once (p : List Int) (y : Int) :
+  R2D.Division.eval p y = R2D.Division.eval p 1 + (1 - y) * R2D.Division.eval (R2D.Division.quotient p) y
+R2D.Division.expansion (N : Nat) (p : List Int) (len : p.length ≤ N) (y : Int) :
+  R2D.Division.eval p y = R2D.Division.eval (List.map (R2D.Division.coeff p) (List.range N)) (1 - y)
+R2D.Division.remove_factors (n : Nat) (p : List Int) (vanish : ∀ (k : Nat), k < n → R2D.Division.coeff p k = 0) :
+  ∃ q, q.length ≤ p.length - n ∧ ∀ (y : Int), R2D.Division.eval p y = (1 - y) ^ n * R2D.Division.eval q y
+R2D.Division.pressure_division (n : Nat) (p : List Int) (len : p.length ≤ 3 * n + 1)
+  (vanish : ∀ (k : Nat), k < n → R2D.Division.coeff p k = 0) :
+  ∃ q, q.length ≤ 2 * n + 1 ∧ ∀ (y : Int), R2D.Division.eval p y = (1 - y) ^ n * R2D.Division.eval q y
+R2D.A265.LogScale.idempotent_zero {A : Type} [Add A] [Zero A] [Neg A] (L : R2D.A265.LogScale A) (u : A)
+  (h : u + u = u) : u = 0
+R2D.A265.LogScale.times_zero {A : Type} [Add A] [Zero A] [Neg A] (L : R2D.A265.LogScale A) (u : A) : L.times 0 u = 0
+R2D.A265.LogScale.log_one {A : Type} [Add A] [Zero A] [Neg A] (L : R2D.A265.LogScale A) : L.log R2D.A265.Ratio.one = 0
+R2D.A265.LogScale.log_power {A : Type} [Add A] [Zero A] [Neg A] (L : R2D.A265.LogScale A) (u : R2D.A265.Ratio)
+  (n : Nat) : L.log (u.power n) = L.times (↑n) (L.log u)
+R2D.A265.LogScale.collect {A : Type} [Add A] [Zero A] [Neg A] (L : R2D.A265.LogScale A) (u v : A) (x y : Int) :
+  L.times (-2 * x) u + L.times (y - 6 * x) v = L.times y v + L.times (-2 * x) (u + L.times 3 v)
+R2D.A265.LogScale.ising {A : Type} [Add A] [Zero A] [Neg A] (L : R2D.A265.LogScale A) {V : Type}
+  (G : R2D.A265.Geometry V) (c : R2D.A265.Count V) (loc : c.Local G) (a b : R2D.A265.Ratio)
+  (ha : ∀ (i : V), (c.site i).Same a) (hb : ∀ (i j : V), G.edge i j = true → (c.cross i j []).Same b) (s t : List V)
+  (hs : (s ++ t).Nodup) (hd : ∀ (i : V), i ∈ s → R2D.A265.Count.degreeIn G i (s ++ t) = 6) :
+  L.times 4 (L.log (c.relative s)) =
+    L.times (R2D.A265.bondSum G s t - ↑(R2D.A265.Count.edgeCount G (s ++ t))) (L.log b) +
+      L.times (-2 * (R2D.A265.spinSum s t - ↑(s ++ t).length)) (L.log (a.mul (b.power 3)))
+R2D.Exchange.path_invariant {X : Type} (C : R2D.Exchange.Tables X) {move : X → X → Prop} (h : R2D.Exchange.Agree C move)
+  {x y : X} (p : R2D.Exchange.Path move x y) : (R2D.Exchange.residual C x).Same (R2D.Exchange.residual C y)
+R2D.Exchange.fixed_total {X : Type} (C : R2D.Exchange.Tables X) {move : X → X → Prop} {total : X → Nat}
+  (conn : R2D.Exchange.Connected move total) (h : R2D.Exchange.Agree C move) :
+  ∃ G, ∀ (x : X), C.W x * (G (total x)).den = (G (total x)).num * C.A x
+R2D.Exchange.agree_iff {X : Type} (C : R2D.Exchange.Tables X) {move : X → X → Prop} {total : X → Nat}
+  (conn : R2D.Exchange.Connected move total) (conserve : ∀ (x y : X), move x y → total x = total y) :
+  R2D.Exchange.Agree C move ↔ ∃ G, ∀ (x : X), C.W x * (G (total x)).den = (G (total x)).num * C.A x
+R2D.Exchange.common_scale (G : Nat → R2D.A265.Ratio) (N : Nat) :
+  ∃ D, 0 < D ∧ ∃ g, (∀ (k : Nat), 0 < g k) ∧ ∀ (k : Nat), k ≤ N → (G k).num * D = g k * (G k).den
+R2D.Exchange.fixed_total_integer {X : Type} (C : R2D.Exchange.Tables X) {move : X → X → Prop} {total : X → Nat}
+  (conn : R2D.Exchange.Connected move total) (h : R2D.Exchange.Agree C move) (N : Nat)
+  (bound : ∀ (x : X), total x ≤ N) :
+  ∃ D, 0 < D ∧ ∃ g, (∀ (k : Nat), 0 < g k) ∧ ∀ (x : X), C.W x * D = g (total x) * C.A x
+R2D.Filter.mismatch_bound (s : Bool) (xs : List Bool) : (R2D.Filter.mismatch s xs).natAbs ≤ xs.length
+R2D.Filter.mismatch_eq_zero (s : Bool) (xs : List Bool) : R2D.Filter.mismatch s xs = 0 ↔ xs = List.replicate xs.length s
+R2D.Filter.filter_large (s : Bool) (xs : List Bool) (q : Nat) (hq : xs.length < q) :
+  R2D.Filter.mismatch s xs % ↑q = 0 ↔ xs = List.replicate xs.length s
+R2D.Filter.false_positive (d q : Nat) (pos : 0 < q) (small : q ≤ d) :
+  ∃ xs, xs.length = d ∧ R2D.Filter.mismatch false xs % ↑q = 0 ∧ xs ≠ List.replicate d false
+R2D.Filter.exact_modulus_iff (d q : Nat) (pos : 0 < q) : R2D.Filter.ExactModulus d q ↔ d < q
+R2D.Filter.least_seven : R2D.Filter.ExactModulus 6 7 ∧ ∀ (q : Nat), 0 < q → q ≤ 6 → ¬R2D.Filter.ExactModulus 6 q
+R2D.Filter.euler_on_range (r : Int) (h : r.natAbs ≤ 6) : R2D.Filter.eulerNumerator r = if r = 0 then 518400 else 0
+R2D.Filter.euler_filter (s : Bool) (xs : List Bool) (h : xs.length = 6) :
+  R2D.Filter.eulerNumerator (R2D.Filter.mismatch s xs) = if xs = List.replicate 6 s then 518400 else 0
+R2D.Filter.passAll_iff {V : Type} (vertices : List V) (covers : ∀ (v : V), v ∈ vertices) (s : V → Bool)
+  (x : V → R2D.Filter.Row) : R2D.Filter.passAll vertices s x = true ↔ x = R2D.Filter.joined s
+R2D.Filter.unique_survivor {V : Type} (vertices : List V) (covers : ∀ (v : V), v ∈ vertices) (s : V → Bool)
+  (rows : List (V → R2D.Filter.Row)) (unique : rows.Nodup) (present : R2D.Filter.joined s ∈ rows) :
+  List.filter (R2D.Filter.passAll vertices s) rows = [R2D.Filter.joined s]
+R2D.Filter.partition_collapse {V : Type} (vertices : List V) (covers : ∀ (v : V), v ∈ vertices)
+  (sites : List (V → Bool)) (rows : List (V → R2D.Filter.Row)) (unique : rows.Nodup)
+  (present : ∀ (s : V → Bool), s ∈ sites → R2D.Filter.joined s ∈ rows) (wt : (V → Bool) → (V → R2D.Filter.Row) → Nat) :
+  R2D.Filter.splitPartition vertices sites rows wt = (List.map (fun s => wt s (R2D.Filter.joined s)) sites).sum
+R2D.Filter.slot_joined {V : Type} (s : V → Bool) (p : V × Fin 6) : R2D.Filter.slot (R2D.Filter.joined s) p = s p.fst
+R2D.Filter.bond_partition {V : Type} (a b : Nat) (vertices : List V) (covers : ∀ (v : V), v ∈ vertices)
+  (bonds : List (R2D.Filter.Bond V)) (sites : List (V → Bool)) (rows : List (V → R2D.Filter.Row)) (unique : rows.Nodup)
+  (present : ∀ (s : V → Bool), s ∈ sites → R2D.Filter.joined s ∈ rows) :
+  R2D.Filter.splitPartition vertices sites rows (R2D.Filter.splitWeight a b vertices bonds) =
+    (List.map (fun s => a ^ R2D.Filter.marked vertices s * b ^ R2D.Filter.internal bonds s) sites).sum
+R2D.Filter.telescope {K : Type} [Add K] [Mul K] [Zero K] [OfNat K 1] {z : Int → K} {q : Nat}
+  (laws : R2D.Filter.PhaseLaws z q) (r : Int) (n : Nat) :
+  z r * R2D.Filter.phaseSum z r n + 1 = R2D.Filter.phaseSum z r n + z (↑n * r)
+R2D.Filter.phase_sum {K : Type} [Add K] [Mul K] [Zero K] [OfNat K 1] {z : Int → K} {q : Nat}
+  (laws : R2D.Filter.PhaseLaws z q) (r : Int) :
+  R2D.Filter.phaseSum z r q = if r % ↑q = 0 then R2D.Filter.unitSum K q else 0
+R2D.Filter.seven_phase_gluing {K : Type} [Add K] [Mul K] [Zero K] [OfNat K 1] {z : Int → K}
+  (laws : R2D.Filter.PhaseLaws z 7) (s : Bool) (xs : List Bool) (len : xs.length = 6) :
+  R2D.Filter.phaseSum z (R2D.Filter.mismatch s xs) 7 = if xs = List.replicate 6 s then R2D.Filter.unitSum K 7 else 0
+R2D.Inversion.mobius_add (d : Nat) (f g : R2D.Inversion.Mask d → Int) (u : R2D.Inversion.Mask d) :
+  R2D.Inversion.mobius d (fun t => f t + g t) u = R2D.Inversion.mobius d f u + R2D.Inversion.mobius d g u
+R2D.Inversion.zeta_sub (d : Nat) (f g : R2D.Inversion.Mask d → Int) (u : R2D.Inversion.Mask d) :
+  R2D.Inversion.zeta d (fun t => f t - g t) u = R2D.Inversion.zeta d f u - R2D.Inversion.zeta d g u
+R2D.Inversion.mobius_zeta (d : Nat) (m : R2D.Inversion.Mask d → Int) (u : R2D.Inversion.Mask d) :
+  R2D.Inversion.mobius d (R2D.Inversion.zeta d m) u = m u
+R2D.Inversion.zeta_mobius (d : Nat) (k : R2D.Inversion.Mask d → Int) (u : R2D.Inversion.Mask d) :
+  R2D.Inversion.zeta d (R2D.Inversion.mobius d k) u = k u
+R2D.Inversion.recover (d : Nat) (m k : R2D.Inversion.Mask d → Int)
+  (h : ∀ (u : R2D.Inversion.Mask d), k u = R2D.Inversion.zeta d m u) (u : R2D.Inversion.Mask d) :
+  m u = R2D.Inversion.mobius d k u
+R2D.Inversion.realizable_iff (d : Nat) (k : R2D.Inversion.Mask d → Int) :
+  (∃ m, ∀ (u : R2D.Inversion.Mask d), k u = R2D.Inversion.zeta d (fun t => Int.ofNat (m t)) u) ↔
+    ∀ (u : R2D.Inversion.Mask d), 0 ≤ R2D.Inversion.mobius d k u
+R2D.Limit.compare {A : Type} [LE A] [Add A] [Sub A] [Zero A] (ord : R2D.Limit.OrderLaws A) {p f err : Nat → A}
+  (h : R2D.Limit.Stable p f err) {n m : Nat} (hn : 0 < n) (hm : 0 < m) : p n - err n ≤ p m
+R2D.Limit.bounded_limit {A : Type} [LE A] [Add A] [Sub A] [Zero A] (ord : R2D.Limit.OrderLaws A) {p f err : Nat → A}
+  (h : R2D.Limit.Stable p f err) : ∃ x, ∀ (n : Nat), 0 < n → x ≤ p n ∧ p n ≤ x + err n
+R2D.Limit.pressure_limit {A : Type} [LE A] [Add A] [Sub A] [Zero A] (ord : R2D.Limit.OrderLaws A) {p f err : Nat → A}
+  (h : R2D.Limit.Stable p f err) (d : R2D.Limit.Decays err) :
+  ∃ x, (∀ (n : Nat), 0 < n → x ≤ p n ∧ p n ≤ x + err n) ∧ R2D.Limit.Tends p x ∧ R2D.Limit.Tends f x
+R2D.Moment.step (a b n : Nat) (h : a ≤ b) : a * (b + (n + 1) * (b - a)) ≤ b * (b + n * (b - a))
+R2D.Moment.pointwise (a b n : Nat) (h : a ≤ b) : a ^ n * ((n + 1) * b - n * a) ≤ b ^ (n + 1)
+R2D.Moment.exists_scale (A : List Nat) (b n : Nat) (hb : 0 < b) (rangeA : ∀ (a : Nat), a ∈ A → a ≤ b) :
+  ∃ D, 0 < D ∧ R2D.Moment.ExactScale A b n D
+R2D.Moment.term_bound (a b n D : Nat) (hb : 0 < b) (h : a ≤ b) (hd : (n + 1) * b - n * a ∣ D * b) :
+  D * a ^ n ≤ b ^ n * R2D.Moment.scaledTerm b n D a
+R2D.Moment.sum_bound (A : List Nat) (b n D : Nat) (hb : 0 < b) (hs : R2D.Moment.ExactScale A b n D) :
+  D * R2D.Moment.powerSum A n ≤ b ^ n * R2D.Moment.scaledSum A b n D
+R2D.Moment.moment_bound (A : List Nat) (V b n D : Nat) (hb : 0 < b) (hD : 0 < D) (hs : R2D.Moment.ExactScale A b n D)
+  (resolvent : (n + 1) * R2D.Moment.scaledSum A b n D ^ 2 ≤ (D * V) ^ 2) :
+  (n + 1) * R2D.Moment.powerSum A n ^ 2 ≤ (V * b ^ n) ^ 2
+R2D.Rows.row1 : R2D.Arithmetic.transform 1 R2D.Rows.density = R2D.Arithmetic.clearRow 1 R2D.Rows.p1
+R2D.Rows.size1 : List.length R2D.Rows.p1 = 3 ∧ List.getLast? R2D.Rows.p1 = some 1
+R2D.Rows.row2 : R2D.Arithmetic.transform 2 R2D.Rows.density = R2D.Arithmetic.clearRow 2 R2D.Rows.p2
+R2D.Rows.size2 : List.length R2D.Rows.p2 = 5 ∧ List.getLast? R2D.Rows.p2 = some 7
+R2D.Rows.row3 : R2D.Arithmetic.transform 3 R2D.Rows.density = R2D.Arithmetic.clearRow 3 R2D.Rows.p3
+R2D.Rows.size3 : List.length R2D.Rows.p3 = 7 ∧ List.getLast? R2D.Rows.p3 = some 64
+R2D.Rows.row4 : R2D.Arithmetic.transform 4 R2D.Rows.density = R2D.Arithmetic.clearRow 4 R2D.Rows.p4
+R2D.Rows.size4 : List.length R2D.Rows.p4 = 9 ∧ List.getLast? R2D.Rows.p4 = some 651
+R2D.Rows.row5 : R2D.Arithmetic.transform 5 R2D.Rows.density = R2D.Arithmetic.clearRow 5 R2D.Rows.p5
+R2D.Rows.size5 : List.length R2D.Rows.p5 = 11 ∧ List.getLast? R2D.Rows.p5 = some 7031
+R2D.Rows.row6 : R2D.Arithmetic.transform 6 R2D.Rows.density = R2D.Arithmetic.clearRow 6 R2D.Rows.p6
+R2D.Rows.size6 : List.length R2D.Rows.p6 = 13 ∧ List.getLast? R2D.Rows.p6 = some 78904
+R2D.Rows.row7 : R2D.Arithmetic.transform 7 R2D.Rows.density = R2D.Arithmetic.clearRow 7 R2D.Rows.p7
+R2D.Rows.size7 : List.length R2D.Rows.p7 = 15 ∧ List.getLast? R2D.Rows.p7 = some 909434
+R2D.Rows.row8 : R2D.Arithmetic.transform 8 R2D.Rows.density = R2D.Arithmetic.clearRow 8 R2D.Rows.p8
+R2D.Rows.size8 : List.length R2D.Rows.p8 = 17 ∧ List.getLast? R2D.Rows.p8 = some 10690323
+R2D.Rows.row9 : R2D.Arithmetic.transform 9 R2D.Rows.density = R2D.Arithmetic.clearRow 9 R2D.Rows.p9
+R2D.Rows.size9 : List.length R2D.Rows.p9 = 19 ∧ List.getLast? R2D.Rows.p9 = some 127579807
+R2D.Rows.row10 : R2D.Arithmetic.transform 10 R2D.Rows.density = R2D.Arithmetic.clearRow 10 R2D.Rows.p10
+R2D.Rows.size10 : List.length R2D.Rows.p10 = 21 ∧ List.getLast? R2D.Rows.p10 = some 1540944687
+R2D.Rows.row11 : R2D.Arithmetic.transform 11 R2D.Rows.density = R2D.Arithmetic.clearRow 11 R2D.Rows.p11
+R2D.Rows.size11 : List.length R2D.Rows.p11 = 23 ∧ List.getLast? R2D.Rows.p11 = some 18794572864
+R2D.Rows.row12 : R2D.Arithmetic.transform 12 R2D.Rows.density = R2D.Arithmetic.clearRow 12 R2D.Rows.p12
+R2D.Rows.size12 : List.length R2D.Rows.p12 = 25 ∧ List.getLast? R2D.Rows.p12 = some 231097626540
+R2D.Support.necessary {V : Type} (R : (V → Bool) → R2D.A265.Ratio) (S : V → Prop) (hS : R2D.Support.Determines R S)
+  (j : V) (hj : R2D.Support.Essential R j) : S j
+R2D.Support.sufficient {V : Type} (R : (V → Bool) → R2D.A265.Ratio) (L : List V) (x y : V → Bool)
+  (outside : ∀ (j : V), ¬j ∈ L → x j = y j) (agree : ∀ (j : V), R2D.Support.Essential R j → x j = y j) :
+  (R x).Same (R y)
+R2D.Support.minimal_iff {V : Type} (R : (V → Bool) → R2D.A265.Ratio) (L : List V) (all : ∀ (j : V), j ∈ L)
+  (S : V → Prop) : R2D.Support.Determines R S ↔ ∀ (j : V), R2D.Support.Essential R j → S j
+R2D.Support.reciprocal (w00 w01 w10 w11 : Nat) : w00 * w11 = w01 * w10 ↔ w00 * w11 = w10 * w01
+R2D.Support.hidden_reading : 1 * 1 = 1 * 1 ∧ 36 * 1296 = 216 * 216 ∧ (1 + 36) * (1 + 1296) = (1 + 216) * (1 + 216) + 900
+R2D.Tail.integer_gap (k : Nat) :
+  (k + 1) * (2 * (k + 1) * (2 * (k + 1))) = k * ((2 * (k + 1) + 1) * (2 * (k + 1) + 1)) + (3 * k + 4)
+R2D.Tail.clear_root_square {K : Type} [LE K] [Add K] [Mul K] (A : R2D.Tail.Laws K) (R : Nat → K)
+  (roots : R2D.Tail.InvRoot A R) (j k r : Nat) (hj : 0 < j) :
+  A.num (j * k) * (A.num r * R j * (A.num r * R j)) = A.num (k * (r * r))
+R2D.Tail.compare_roots {K : Type} [LE K] [Add K] [Mul K] (A : R2D.Tail.Laws K) (R : Nat → K)
+  (roots : R2D.Tail.InvRoot A R) (j k r t : Nat) (hj : 0 < j) (hk : 0 < k) (h : k * (r * r) ≤ j * (t * t)) :
+  A.num r * R j ≤ A.num t * R k
+R2D.Tail.root_decreases {K : Type} [LE K] [Add K] [Mul K] (A : R2D.Tail.Laws K) (R : Nat → K)
+  (roots : R2D.Tail.InvRoot A R) (k : Nat) (hk : 0 < k) : R (k + 1) ≤ R k
+R2D.Tail.one_step {K : Type} [LE K] [Add K] [Mul K] (A : R2D.Tail.Laws K) (R : Nat → K) (roots : R2D.Tail.InvRoot A R)
+  (k : Nat) (hk : 0 < k) (M c : K) (mom : M ≤ R (k + 2)) (term : A.num (2 * (k + 1)) * c ≤ M) : c + R (k + 1) ≤ R k
+R2D.Tail.power_le {K : Type} [LE K] [Add K] [Mul K] (A : R2D.Tail.Laws K) (s : K) (hs : s ≤ A.num 1) (p q : Nat) :
+  R2D.Tail.powers A s (p + q) ≤ R2D.Tail.powers A s p
+R2D.Tail.finite_tail {K : Type} [LE K] [Add K] [Mul K] (A : R2D.Tail.Laws K) (R : Nat → K)
+  (roots : R2D.Tail.InvRoot A R) (s : K) (hs : s ≤ A.num 1) (M c : Nat → K) (N len : Nat) (hN : 0 < N)
+  (mom : ∀ (n : Nat), N < n → n ≤ N + len → M n ≤ R (n + 1))
+  (term : ∀ (n : Nat), N < n → n ≤ N + len → A.num (2 * n) * c n ≤ M n) :
+  R2D.Tail.block A s c N len + R2D.Tail.powers A s (N + 1) * R (N + len) ≤ R2D.Tail.powers A s (N + 1) * R N

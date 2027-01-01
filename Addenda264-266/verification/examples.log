@@ -1,0 +1,5 @@
+264.1 and 264.4. Both direction tables and all 216 triples passed.
+264.2 and 264.3. Three-site counts [64, 48, 48, 40] and cross ratio 10/9.
+264.5. All eight group counts and three reconstructions passed.
+266.1. Periodic lattice of side four. Pair counts by half-boundary {5: 192, 6: 1824}
+266.2. All 128 local filters agreed.

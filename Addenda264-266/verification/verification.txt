@@ -1,0 +1,18 @@
+R²D Addenda 264–266
+January 1, 2027
+
+Lean 4.19.0, standard library only
+Clean Lake build with warnings as errors passed.
+13 modules, 152 public theorem declarations, including supporting lemmas
+34 in A264, Support and Inversion
+49 in A265, Exchange and Energy
+69 in Filter, Division, Arithmetic, Rows, Moment, Tail and Limit
+
+The 152 statement checks and axiom dependency checks passed.
+Only propext, Classical.choice and Quot.sound occurred.
+The table certificates use kernel reduction on integer lists.
+The computed density and pressure rows reproduced R2D/Rows.lean.
+All 168 coefficients through order twelve matched the external reference.
+The finite examples passed.
+
+See PROOFS.md for the exact hypotheses and remaining written arguments.
